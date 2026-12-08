@@ -1,0 +1,29 @@
+{
+  "transient_id": "GRB130521A",
+  "alias": [],
+  "ra": 87.5592,
+  "dec": 14.4524,
+  "T0": "2013-05-21T22:49:16Z",
+  "T0_ref": null,
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Swift/BAT",
+  "redshift": null,
+  "tag": [],
+  "pos_error": 96.0,
+  "pos_ref": "GCN 14693",
+  "redshift_type": null,
+  "redshift_ref": null,
+  "comment": null,
+  "sub_tag": [],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "bot_created": true,
+    "src": "gcn_llm_extract",
+    "t0_basis": "meta_trigger",
+    "t0_note": "t0 为 meta trigger-time（真实触发时刻）"
+  },
+  "articles": [],
+  "host_galaxy": null
+}

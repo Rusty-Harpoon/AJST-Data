@@ -1,0 +1,273 @@
+{
+  "transient_id": "GRB180720B",
+  "alias": [
+    "BAT 848890",
+    "GRB180720598"
+  ],
+  "ra": 0.5291251676,
+  "dec": -2.9188237149,
+  "T0": "2018-07-20T14:21:44.593440Z",
+  "T0_ref": "external/swift_bat\uff08Swift/BAT \u5b98\u65b9\u76ee\u5f55\uff09trigger_time=2018-07-20T14:21:44.593440Z\uff08trigger 848890\uff0c\u5feb\u7167 normalized.jsonl\uff09\uff1bGCN 22973\uff08BAT \u89e6\u53d1\u901a\u544a\uff09\u6574\u79d2 14:21:44 UT \u540c\u79d2\u5370\u8bc1\uff1b\u89e6\u53d1\u4eea\u5668\u51b2\u7a81\u6309\u63d0\u793a\u8bcd \u00a73.2\u300c\u6709 Swift \u5219\u4ee5 Swift \u4e3a\u51c6\u300d\uff1aSwift/BAT \u76ee\u5f55\u503c\u4f18\u5148\u4e8e Fermi/GBM 14:21:39.65\uff08GCN 22981\uff1bexternal/fermi_gbm FERMIGBRST 14:21:39.654\uff09\u3002\u5148\u4f8b\uff1aGRB141102A\uff08#reviewed\uff0c\u540c\u4e00 Swift/GBM \u53cc\u89e6\u53d1\u53d6 swift_bat \u76ee\u5f55\u4e9a\u79d2\u503c\uff09",
+  "T0_offset": -3.816,
+  "T0_offset_ref": "external/swift_bat summary_burst_durations.txt\uff1aT100_start=-3.816 s\uff08PL \u6a21\u578b\u53d1\u5c04\u7a97\u8d77\u70b9\uff0c\u76f8\u5bf9 BAT \u89e6\u53d1\uff1bGRB230123A/GRB131024A \u540c\u6b3e\u5148\u4f8b\uff09\uff1bGCN 22998 \u4ea6\u8f7d\u300cburst emission starts around ~T-20 s\u300d\uff08\u7ea6\u503c\uff0c\u4e0d\u7528\u4e8e\u5b9a\u6807\uff09",
+  "Trigger_Instrument": "Fermi/GBM",
+  "redshift": 0.654,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 3.5,
+  "pos_ref": "Swift-XRT \u8f68\u9053\u7cbe\u5316\u5b9a\u4f4d\uff08UKSSDC XRT live catalogue\uff0cEvans+2009\uff1bexternal/swift_xrt_live \u5feb\u7167 RA 0.5291251676 Dec -2.9188237149\uff0c3.5\u2033\uff0c90%\uff09\uff1bGCN 22984\uff08XRT refined\uff0c0.5286 -2.9189\uff0c3.5\u2033 90%\uff09",
+  "redshift_type": "spec",
+  "redshift_ref": "GCN 22996\uff08VLT/X-shooter \u5438\u6536\u7ebf Fe II/Mg II \u7b49 z=0.654\uff0cVreeswijk+2018\uff09\uff1bexternal/swift_bat redshift=0.654 \u4e92\u8bc1",
+  "comment": "\u8eab\u4efd\uff1aGRB 180720B = Swift/BAT trigger 848890\uff08GCN 22973\uff0c\u66f4\u6b63\u901a\u544a 22975\uff09= Fermi/GBM trigger 553789304 / bn180720598\uff08GCN 22981\uff09= Fermi-LAT \u63a2\u6d4b\uff08GCN 22980\uff0cRA/Dec 0.58 -2.95\uff09\uff1b\u56db\u8def\u4e92\u8bc1\u4e00\u81f4\u3002T0 \u5386\u53f2\uff1a\u539f\u503c 2018-07-20T14:21:39.650000Z\uff08Fermi/GBM \u89e6\u53d1\uff0cGCN 22981\uff09\uff0c\u672c\u5ba1\u6838\u6539\u7528 Swift/BAT \u5b98\u65b9\u76ee\u5f55\u89e6\u53d1\u65f6\u523b\uff08\u5dee +4.943440 s\uff09\uff0c\u65e7\u503c\u7559\u6863\u5907\u67e5\uff1b\u5176\u4ed6\u4eea\u5668\u89e6\u53d1\u65f6\u523b\uff1aKonus-Wind T0=14:21:45.261 UT\uff08GCN 23011\uff09\u3001CALET/CGBM 14:21:40.948 UTC\uff08GCN 23042\uff09\u3001MAXI/GSC \u89e6\u53d1\u4e8e GBM \u89e6\u53d1\u540e 396 s\uff08GCN 22993\uff09\u3001INTEGRAL SPI/ACS 14:21:40 UT\uff08GCN 22985 \u8f6c\u8ff0\uff09\u3002\u5b9a\u4f4d\u5386\u53f2\uff1a\u539f\u503c RA 0.529167 Dec -2.933333\uff08BAT onboard\uff0cGCN 22973\uff0c3\u2032 90%\uff09\uff0c\u6539\u7528 Swift-XRT \u7cbe\u5316\u4f4d\uff083.5\u2033 90%\uff09\uff1benhanced \u4f4d\u672a\u6d4b\u5b9a\uff08xrt_positions \u9875 0 overlaps\uff09\uff1b\u5149\u5b66\u5bf9\u5e94\u4f53\u5929\u6d4b\u4f4d\u5907\u67e5\uff1aGCN 22976\uff08LCO\uff0cRA 00:02:06.87 Dec -02:55:05.2\uff0c~1\u2033\uff09\u3001GCN 23020\uff08ISON\uff0c00:02:06.792 -02:55:04.99\uff0c\u00b10.5\u2033/\u5750\u6807\uff09\u3001GCN 23037\uff08AMI-LA \u5c04\u7535\uff0c00:02:07.02 -02:55:02.224\uff09\uff1b\u672c\u6e90\u672a\u68c0\u7d22\u5230\u5df2\u53d1\u8868\u6587\u732e\u7ed9\u51fa\u66f4\u4f18\u7684\u5929\u6d4b\u4f4d\uff08Rhodes+2020 \u65e0\u65b0\u4f4d\uff09\u3002\u7ea2\u79fb\uff1az=0.654\uff08VLT/X-shooter \u5438\u6536\u7ebf\u542b fine-structure\uff0cGCN 22996\uff0c\u7ea2\u79fb\u5f52\u5c5e\u53ef\u9760\uff09\u3002\u5206\u7c7b\uff1algrb\uff08GBM t90=48.8969\u00b10.362051 s\uff0c50-300 keV\uff0cexternal/fermi_gbm FERMIGBRST\uff1bBAT t90=108.4\u00b13.7 s\uff0c15-350 keV\uff0cexternal/swift_bat\uff1b\u6309\u76ee\u5f55 t90 \u5224 lgrb\uff09\uff1bFermi-LAT \u6709\u63a2\u6d4b\uff08GCN 22980\uff0c\u6700\u9ad8 5 GeV \u5149\u5b50\u4e8e GBM \u89e6\u53d1\u540e 137 s\uff09\u3002alias \u8bc1\u636e\uff1a\u65b0\u589e\u300cBAT 848890\u300d\uff08GCN 22973/22975 \u539f\u6587 trigger=848890\uff0cexternal/swift_bat name_alt\uff09\uff1b\u65b0\u589e\u300cGRB180720598\u300d\uff08GCN 22981 \u539f\u6587\u7528\u540d\u300ctrigger 553789304 / 180720598\u300d\uff0cexternal/fermi_gbm FERMIGBRST name_alt\uff0c\u4efb\u52a1\u65e5\u540d\u62fc\u63a5\u5f62\uff0c\u6309\u8bc1\u636e\u4e32\u8c41\u514d\uff09\u3002\u6d4b\u5149\u68c0\u7d22\u7559\u8bc1\uff082026-12-05\uff09\uff1a\u4ed3\u5185 gcn/archive \u5168\u6587\u68c0\u7d22 180720B/848890 \u547d\u4e2d 46 \u7bc7\uff0822973-23073 \u4e3a\u4e3b\uff0c\u5176\u4e2d\u5149\u5b66/\u5c04\u7535\u5b9e\u6d4b\u503c 16 \u7bc7\uff09\uff0c\u5df2\u9010\u7bc7\u5f00\u5377\uff1bexternal/rssgrbag \u65e0\u8bb0\u5f55\uff08Chandra & Frail 2012\uff0c\u65e9\u4e8e\u672c\u6e90\uff09\uff1bexternal/grbsn_webtool/SourceData \u65e0\u672c\u6e90\uff08\u90bb\u8fd1 GRB180728A-SN2018fip \u975e\u672c\u6e90\uff09\uff1bexternal/uvot_grb \u65e0 848890\uff1bGCN \u7ad9\u4e0e\u4ed3\u5185\u5feb\u7167\u540c\u6e90\uff1bADS/SciX API \u65e0\u51ed\u636e\uff08api.scixplorer.org \u65e0 token \u5b9e\u6d4b\u4e0d\u53ef\u7528\uff09\uff0c\u5df2\u6309 search-limited \u767b\u8bb0 audit/unverified.tsv\uff0c\u4e0d\u636e\u6b64\u4e0b\u300c\u65e0\u6587\u732e\u300d\u7ed3\u8bba\uff1b\u5df2\u53d1\u8868\u6587\u732e\u590d\u6838\uff1aRhodes+2020\uff08MNRAS 496, 3326\uff09\u8868 4 AMI-LA 15.5 GHz \u4e94\u5386\u5143\u5df2\u5165\u5e93\uff08VoR \u53cd\u722c\uff0carXiv:2004.01538 \u5df2\u63a5\u6536\u7a3f TeX \u8868\u683c\u76f4\u8bfb\uff09\uff1bFraija+2019\uff08arXiv:1905.13572\uff09\u4ec5\u6a21\u578b\u53c2\u6570\u8868\u3001\u65e0\u65b0\u539f\u59cb\u6d4b\u5149\uff1b\u65b0\u589e 13 \u884c\uff08Rhodes2020\u00d75\u3001GCN23023 MASTER\u00d74\u3001GCN23033 KAIT\u00d74\uff09\u3002X \u5c04\u7ebf\u884c\uff0810keV\uff0c3205 \u884c\uff0cUKSSDC Swift Burst Analyser\uff09\uff1a\u4e0d\u6539\u4e0d\u5220\u4e0d\u589e\u3001source \u4fdd\u6301\u5168\u7a7a\uff1b\u672c\u6b21\u6539 T0 \u540e\u6309\u300c\u4fdd time\u3001\u91cd\u7b97 mjd\u300d\u5bf9\u9f50\uff08\u8be5\u5757 time \u672c\u7cfb BAT \u89e6\u53d1\u5386\u5143\u539f\u751f\u503c\uff1a\u9996 bin 90.922 s \u4e0e GCN 22984\u300cfrom 90 s after the BAT trigger\u300d\u53ca external/swiftgrbba xrt_first_obs=86.45 s \u543b\u5408\uff0c\u82e5\u6309 GBM \u5386\u5143\u5219\u9996 bin \u65e9\u4e8e XRT \u5f00\u59cb\u89c2\u6d4b\uff0c\u77db\u76fe\uff09\uff0cmjd := T0+time \u9010\u884c\u91cd\u7b97\uff089 \u4f4d\u5c0f\u6570\uff09\uff0c\u884c\u6570\u884c\u5e8f\u4e0e\u5176\u4f59\u5217\u4e00\u5f8b\u672a\u52a8\u3002X \u5c04\u7ebf\u6570\u636e\u53e6\u89c1 GCN 22993\uff08MAXI\uff09\u300123041\uff08NuSTAR\uff09\uff1aX \u5c04\u7ebf\uff0c\u6682\u4e0d\u5904\u7406\u3002Dainotti2024 \u8f6c\u5f15\u884c\u7684\u7cfb\u7edf\u6027\u6807\u8bb0\u95ee\u9898\u89c1 PR \u5f85\u51b3\u2461\uff08mag_system=Vega \u8bef\u6807\u3001\u671b\u8fdc\u955c\u8bef\u6807 COAST\u3001\u63a2\u6d4b\u884c upperlimit=y\uff09\u3002params \u53ea\u8bfb\u62a5\u544a\uff1aeiso=3.6e56\u00b11e52\u3001lp_iso=1.2e56\u00b11e52\uff08src liang2023\uff09\u4e0e GBM fluence 2.985e-4 erg/cm2\uff08GCN 22981\uff09\u63a8\u5f97\u7684 Eiso\u22483.5e54 erg\uff08z=0.654\uff09\u5dee\u7ea6 100 \u500d\uff0c\u7591\u4f3c\u5355\u4f4d/\u53e3\u5f84\u9519\u8bef\uff0c\u6309 v2.37 \u89c4\u5219\u4e0d\u52a8\u3001\u62a5\u7ef4\u62a4\u8005\u590d\u6838\uff08PR \u5f85\u51b3\u2460\uff09\u3002\uff08bot ETL \u65f6\u95f4\u8f74\u5bb6\u65cf\u5907\u67e5\uff1a\u672c\u6e90 GBM/BAT \u53cc\u5386\u5143\u5dee 4.943440 s\uff0cX \u5c04\u7ebf\u5757 mjd \u539f\u6309 GBM \u5386\u5143\u63a8\u51fa\u3001\u5df2\u968f T0 \u6539\u6b63\u7edf\u4e00\u3002\uff09",
+  "sub_tag": [
+    "lgrb",
+    "Fermi-LAT"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": "90",
+  "extra_data": {
+    "params": {
+      "alpha": {
+        "err": [
+          0.01,
+          0.01
+        ],
+        "src": "liang2023",
+        "v": -1.11
+      },
+      "eiso": {
+        "err": [
+          10000000000000000000000000000000000000000000000000000,
+          10000000000000000000000000000000000000000000000000000
+        ],
+        "src": "liang2023",
+        "v": 360000000000000000000000000000000000000000000000000000
+      },
+      "ep_rest": {
+        "err": [
+          33.08,
+          34.734
+        ],
+        "src": "liang2023",
+        "v": 1128.03
+      },
+      "epeak_obs": {
+        "err": [
+          9.4507599,
+          9.4507599
+        ],
+        "src": "fermi_gbm",
+        "v": 647.37842
+      },
+      "grb_type": {
+        "src": "minaev2020",
+        "v": "II"
+      },
+      "lp_iso": {
+        "err": [
+          10000000000000000000000000000000000000000000000000000,
+          10000000000000000000000000000000000000000000000000000
+        ],
+        "src": "liang2023",
+        "v": 120000000000000000000000000000000000000000000000000000
+      },
+      "spec_class": {
+        "src": "liang2023",
+        "v": "Band"
+      },
+      "t90_obs": {
+        "err": 0.362051,
+        "src": "fermi_gbm",
+        "v": 48.8969
+      },
+      "t90_rest": {
+        "err": 0.21889419588875456,
+        "src": "fermi_gbm",
+        "v": 29.56281741233374
+      },
+      "variability": {
+        "err": 0.005,
+        "src": "guidorzi2025",
+        "v": 0.315
+      }
+    },
+    "params_computed": "2026-11-04",
+    "audit": {
+      "status": "reviewed",
+      "auditor": "Rusty-Harpoon@Zcode(A)",
+      "date": "2026-12-05"
+    }
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2019ApJ...884...61D,\n       author = {{Duan}, Ming-Ya and {Wang}, Xiang-Gao},\n        title = \"{Origin for the Prompt Spectral Evolution Characteristics and High Energy Emission during the X-Ray Flare in GRB 180720B}\",\n      journal = {\\apj},\n     keywords = {629, 1119, 731, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2019,\n        month = oct,\n       volume = {884},\n       number = {1},\n          eid = {61},\n        pages = {61},\n          doi = {10.3847/1538-4357/ab3c6e},\narchivePrefix = {arXiv},\n       eprint = {1912.10611},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2019ApJ...884...61D},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Duan+2019",
+      "source": "bot",
+      "title": "Origin for the Prompt Spectral Evolution Characteristics and High Energy Emission during the X-Ray Flare in GRB 180720B",
+      "url": "https://ui.adsabs.harvard.edu/abs/2019ApJ...884...61D"
+    },
+    {
+      "bibtex": "@ARTICLE{2019ApJ...884..117W,\n       author = {{Wang}, Xiang-Yu and {Liu}, Ruo-Yu and {Zhang}, Hai-Ming and {Xi}, Shao-Qiang and {Zhang}, Bing},\n        title = \"{Synchrotron Self-Compton Emission from External Shocks as the Origin of the Sub-TeV Emission in GRB 180720B and GRB 190114C}\",\n      journal = {\\apj},\n     keywords = {gamma-ray burst: general, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2019,\n        month = oct,\n       volume = {884},\n       number = {2},\n          eid = {117},\n        pages = {117},\n          doi = {10.3847/1538-4357/ab426c},\narchivePrefix = {arXiv},\n       eprint = {1905.11312},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2019ApJ...884..117W},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Wang+2019",
+      "source": "bot",
+      "title": "Synchrotron Self-Compton Emission from External Shocks as the Origin of the Sub-TeV Emission in GRB 180720B and GRB 190114C",
+      "url": "https://ui.adsabs.harvard.edu/abs/2019ApJ...884..117W"
+    },
+    {
+      "bibtex": "@ARTICLE{2019ApJ...885...29F,\n       author = {{Fraija}, N. and {Dichiara}, S. and {Pedreira}, A.~C. Caligula do E.~S. and {Galvan-Gamez}, A. and {Becerra}, R.~L. and {Montalvo}, A. and {Montero}, J. and {Betancourt Kamenetskaia}, B. and {Zhang}, B.~B.},\n        title = \"{Modeling the Observations of GRB 180720B: from Radio to Sub-TeV Gamma-Rays}\",\n      journal = {\\apj},\n     keywords = {acceleration of particles, gamma-ray burst: individual: GRB 180720B, ISM: general, magnetic fields, radiation mechanisms: non-thermal, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2019,\n        month = nov,\n       volume = {885},\n       number = {1},\n          eid = {29},\n        pages = {29},\n          doi = {10.3847/1538-4357/ab3e4b},\narchivePrefix = {arXiv},\n       eprint = {1905.13572},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2019ApJ...885...29F},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Fraija+2019",
+      "source": "bot",
+      "title": "Modeling the Observations of GRB 180720B: from Radio to Sub-TeV Gamma-Rays",
+      "url": "https://ui.adsabs.harvard.edu/abs/2019ApJ...885...29F"
+    },
+    {
+      "bibtex": "@ARTICLE{2019Natur.575..464A,\n       author = {{Abdalla}, H. and {Adam}, R. and {Aharonian}, F. and {Ait Benkhali}, F. and {Ang{\\\"u}ner}, E.~O. and {Arakawa}, M. and {Arcaro}, C. and {Armand}, C. and {Ashkar}, H. and {Backes}, M. and {Barbosa Martins}, V. and {Barnard}, M. and {Becherini}, Y. and {Berge}, D. and {Bernl{\\\"o}hr}, K. and {Bissaldi}, E. and {Blackwell}, R. and {B{\\\"o}ttcher}, M. and {Boisson}, C. and {Bolmont}, J. and {Bonnefoy}, S. and {Bregeon}, J. and {Breuhaus}, M. and {Brun}, F. and {Brun}, P. and {Bryan}, M. and {B{\\\"u}chele}, M. and {Bulik}, T. and {Bylund}, T. and {Capasso}, M. and {Caroff}, S. and {Carosi}, A. and {Casanova}, S. and {Cerruti}, M. and {Chand}, T. and {Chandra}, S. and {Chen}, A. and {Colafrancesco}, S. and {Cury{\\l}o}, M. and {Davids}, I.~D. and {Deil}, C. and {Devin}, J. and {deWilt}, P. and {Dirson}, L. and {Djannati-Ata{\\\"\\i}}, A. and {Dmytriiev}, A. and {Donath}, A. and {Doroshenko}, V. and {Dyks}, J. and {Egberts}, K. and {Emery}, G. and {Ernenwein}, J.-P. and {Eschbach}, S. and {Feijen}, K. and {Fegan}, S. and {Fiasson}, A. and {Fontaine}, G. and {Funk}, S. and {F{\\\"u}{\\ss}ling}, M. and {Gabici}, S. and {Gallant}, Y.~A. and {Gat{\\'e}}, F. and {Giavitto}, G. and {Giunti}, L. and {Glawion}, D. and {Glicenstein}, J.~F. and {Gottschall}, D. and {Grondin}, M.-H. and {Hahn}, J. and {Haupt}, M. and {Heinzelmann}, G. and {Henri}, G. and {Hermann}, G. and {Hinton}, J.~A. and {Hofmann}, W. and {Hoischen}, C. and {Holch}, T.~L. and {Holler}, M. and {Horns}, D. and {Huber}, D. and {Iwasaki}, H. and {Jamrozy}, M. and {Jankowsky}, D. and {Jankowsky}, F. and {Jardin-Blicq}, A. and {Jung-Richardt}, I. and {Kastendieck}, M.~A. and {Katarzy{\\'n}ski}, K. and {Katsuragawa}, M. and {Katz}, U. and {Khangulyan}, D. and {Kh{\\'e}lifi}, B. and {King}, J. and {Klepser}, S. and {Klu{\\'z}niak}, W. and {Komin}, Nu. and {Kosack}, K. and {Kostunin}, D. and {Kreter}, M. and {Lamanna}, G. and {Lemi{\\`e}re}, A. and {Lemoine-Goumard}, M. and {Lenain}, J.-P. and {Leser}, E. and {Levy}, C. and {Lohse}, T. and {Lypova}, I. and {Mackey}, J. and {Majumdar}, J. and {Malyshev}, D. and {Marandon}, V. and {Marcowith}, A. and {Mares}, A. and {Mariaud}, C. and {Mart{\\'\\i}-Devesa}, G. and {Marx}, R. and {Maurin}, G. and {Meintjes}, P.~J. and {Mitchell}, A.~M.~W. and {Moderski}, R. and {Mohamed}, M. and {Mohrmann}, L. and {Moore}, C. and {Moulin}, E. and {Muller}, J. and {Murach}, T. and {Nakashima}, S. and {de Naurois}, M. and {Ndiyavala}, H. and {Niederwanger}, F. and {Niemiec}, J. and {Oakes}, L. and {O'Brien}, P. and {Odaka}, H. and {Ohm}, S. and {de Ona Wilhelmi}, E. and {Ostrowski}, M. and {Oya}, I. and {Panter}, M. and {Parsons}, R.~D. and {Perennes}, C. and {Petrucci}, P.-O. and {Peyaud}, B. and {Piel}, Q. and {Pita}, S. and {Poireau}, V. and {Priyana Noel}, A. and {Prokhorov}, D.~A. and {Prokoph}, H. and {P{\\\"u}hlhofer}, G. and {Punch}, M. and {Quirrenbach}, A. and {Raab}, S. and {Rauth}, R. and {Reimer}, A. and {Reimer}, O. and {Remy}, Q. and {Renaud}, M. and {Rieger}, F. and {Rinchiuso}, L. and {Romoli}, C. and {Rowell}, G. and {Rudak}, B. and {Ruiz-Velasco}, E. and {Sahakian}, V. and {Sailer}, S. and {Saito}, S. and {Sanchez}, D.~A. and {Santangelo}, A. and {Sasaki}, M. and {Schlickeiser}, R. and {Sch{\\\"u}ssler}, F. and {Schulz}, A. and {Schutte}, H.~M. and {Schwanke}, U. and {Schwemmer}, S. and {Seglar-Arroyo}, M. and {Senniappan}, M. and {Seyffert}, A.~S. and {Shafi}, N. and {Shiningayamwe}, K. and {Simoni}, R. and {Sinha}, A. and {Sol}, H. and {Specovius}, A. and {Spir-Jacob}, M. and {Stawarz}, {\\L}. and {Steenkamp}, R. and {Stegmann}, C. and {Steppa}, C. and {Takahashi}, T. and {Tavernier}, T. and {Taylor}, A.~M. and {Terrier}, R. and {Tiziani}, D. and {Tluczykont}, M. and {Trichard}, C. and {Tsirou}, M. and {Tsuji}, N. and {Tuffs}, R.},\n        title = \"{A very-high-energy component deep in the {\\ensuremath{\\gamma}}-ray burst afterglow}\",\n      journal = {\\nat},\n     keywords = {Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2019,\n        month = nov,\n       volume = {575},\n       number = {7783},\n        pages = {464-467},\n          doi = {10.1038/s41586-019-1743-9},\narchivePrefix = {arXiv},\n       eprint = {1911.08961},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2019Natur.575..464A},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Abdalla+2019",
+      "source": "bot",
+      "title": "A very-high-energy component deep in the ensuremathgamma-ray burst afterglow",
+      "url": "https://ui.adsabs.harvard.edu/abs/2019Natur.575..464A"
+    },
+    {
+      "bibtex": "@ARTICLE{2020A&A...636A..55R,\n       author = {{Ronchi}, M. and {Fumagalli}, F. and {Ravasio}, M.~E. and {Oganesyan}, G. and {Toffano}, M. and {Salafia}, O.~S. and {Nava}, L. and {Ascenzi}, S. and {Ghirlanda}, G. and {Ghisellini}, G.},\n        title = \"{Rise and fall of the high-energy afterglow emission of GRB 180720B}\",\n      journal = {\\aap},\n     keywords = {{\\ensuremath{\\gamma}}-ray burst: general, radiation mechanisms: non-thermal, relativistic processes, acceleration of particles, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2020,\n        month = apr,\n       volume = {636},\n          eid = {A55},\n        pages = {A55},\n          doi = {10.1051/0004-6361/201936765},\narchivePrefix = {arXiv},\n       eprint = {1909.10531},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2020A&A...636A..55R},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Ronchi+2020",
+      "source": "bot",
+      "title": "Rise and fall of the high-energy afterglow emission of GRB 180720B",
+      "url": "https://ui.adsabs.harvard.edu/abs/2020A&A...636A..55R"
+    },
+    {
+      "bibtex": "@ARTICLE{2020ApJ...895L..41S,\n       author = {{Sahu}, Sarira and {Fort{\\'\\i}n}, Carlos E. L{\\'o}pez},\n        title = \"{Origin of Sub-TeV Afterglow Emission from Gamma-Ray Bursts GRB 190114C and GRB 180720B}\",\n      journal = {\\apjl},\n     keywords = {Particle astrophysics, Blazars, Gamma-ray bursts, Relativistic jets, 96, 164, 629, 1390, Astrophysics - High Energy Astrophysical Phenomena, High Energy Physics - Phenomenology},\n         year = 2020,\n        month = jun,\n       volume = {895},\n       number = {2},\n          eid = {L41},\n        pages = {L41},\n          doi = {10.3847/2041-8213/ab93da},\narchivePrefix = {arXiv},\n       eprint = {2005.12383},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2020ApJ...895L..41S},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Sahu+2020",
+      "source": "bot",
+      "title": "Origin of Sub-TeV Afterglow Emission from Gamma-Ray Bursts GRB 190114C and GRB 180720B",
+      "url": "https://ui.adsabs.harvard.edu/abs/2020ApJ...895L..41S"
+    },
+    {
+      "bibtex": "@ARTICLE{2020MNRAS.496.3326R,\n       author = {{Rhodes}, L. and {van der Horst}, A.~J. and {Fender}, R. and {Monageng}, I.~M. and {Anderson}, G.~E. and {Antoniadis}, J. and {Bietenholz}, M.~F. and {B{\\\"o}ttcher}, M. and {Bright}, J.~S. and {Green}, D.~A. and {Kouveliotou}, C. and {Kramer}, M. and {Motta}, S.~E. and {Wijers}, R.~A.~M.~J. and {Williams}, D.~R.~A. and {Woudt}, P.~A.},\n        title = \"{Radio afterglows of very high-energy gamma-ray bursts 190829A and 180720B}\",\n      journal = {\\mnras},\n     keywords = {gamma-ray burst: individual: GRB 190829A, radio continuum: transients, gamma-ray burst: individual: GRB 180720B, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2020,\n        month = aug,\n       volume = {496},\n       number = {3},\n        pages = {3326-3335},\n          doi = {10.1093/mnras/staa1715},\narchivePrefix = {arXiv},\n       eprint = {2004.01538},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2020MNRAS.496.3326R},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Rhodes+2020",
+      "source": "bot",
+      "title": "Radio afterglows of very high-energy gamma-ray bursts 190829A and 180720B",
+      "url": "https://ui.adsabs.harvard.edu/abs/2020MNRAS.496.3326R"
+    },
+    {
+      "bibtex": "@ARTICLE{2021ApJ...908L..36Z,\n       author = {{Zhang}, B. Theodore and {Murase}, Kohta and {Yuan}, Chengchao and {Kimura}, Shigeo S. and {M{\\'e}sz{\\'a}ros}, Peter},\n        title = \"{External Inverse-Compton Emission Associated with Extended and Plateau Emission of Short Gamma-Ray Bursts: Application to GRB 160821B}\",\n      journal = {\\apjl},\n     keywords = {Gamma-ray bursts, Gamma-ray sources, Gamma-ray astronomy, High energy astrophysics, Relativistic jets, Gravitational wave astronomy, Non-thermal radiation sources, 629, 633, 628, 739, 1390, 675, 1119, Astrophysics - High Energy Astrophysical Phenomena, Astrophysics - Solar and Stellar Astrophysics},\n         year = 2021,\n        month = feb,\n       volume = {908},\n       number = {2},\n          eid = {L36},\n        pages = {L36},\n          doi = {10.3847/2041-8213/abe0b0},\narchivePrefix = {arXiv},\n       eprint = {2012.09143},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2021ApJ...908L..36Z},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Zhang+2021",
+      "source": "bot",
+      "title": "External Inverse-Compton Emission Associated with Extended and Plateau Emission of Short Gamma-Ray Bursts: Application to GRB 160821B",
+      "url": "https://ui.adsabs.harvard.edu/abs/2021ApJ...908L..36Z"
+    },
+    {
+      "bibtex": "@ARTICLE{2021ApJ...920...53C,\n       author = {{Chen}, Jia-Ming and {Peng}, Zhao-Yang and {Du}, Tan-Tan and {Yin}, Yue and {Wu}, Hui},\n        title = \"{GRB 180720B: A GRB with Interesting Spectral Characteristics}\",\n      journal = {\\apj},\n     keywords = {Gamma-ray bursts, 629},\n         year = 2021,\n        month = oct,\n       volume = {920},\n       number = {1},\n          eid = {53},\n        pages = {53},\n          doi = {10.3847/1538-4357/ac14b8},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2021ApJ...920...53C},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Chen+2021",
+      "source": "bot",
+      "title": "GRB 180720B: A GRB with Interesting Spectral Characteristics",
+      "url": "https://ui.adsabs.harvard.edu/abs/2021ApJ...920...53C"
+    },
+    {
+      "bibtex": "@ARTICLE{2022A&A...657A.111H,\n       author = {{He}, Xin-Bo and {Tam}, Pak-Hin Thomas and {Long}, Guang-Bo and {Sarathi Pal}, Partha and {Zhang}, Yong and {Zhang}, Li-Jun},\n        title = \"{Searching for an additional high-energy component in Fermi-LAT GRB afterglows}\",\n      journal = {\\aap},\n     keywords = {gamma rays: stars, radiation mechanisms: non-thermal, relativistic processes, gamma-ray burst: general, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2022,\n        month = jan,\n       volume = {657},\n          eid = {A111},\n        pages = {A111},\n          doi = {10.1051/0004-6361/202040039},\narchivePrefix = {arXiv},\n       eprint = {2109.05177},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2022A&A...657A.111H},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "He+2022",
+      "source": "bot",
+      "title": "Searching for an additional high-energy component in Fermi-LAT GRB afterglows",
+      "url": "https://ui.adsabs.harvard.edu/abs/2022A&A...657A.111H"
+    },
+    {
+      "bibtex": "@ARTICLE{2022ApJ...939...62R,\n       author = {{Rueda}, J.~A. and {Li}, Liang and {Moradi}, R. and {Ruffini}, R. and {Sahakyan}, N. and {Wang}, Y.},\n        title = \"{On the X-Ray, Optical, and Radio Afterglows of the BdHN I GRB 180720B Generated by Synchrotron Emission}\",\n      journal = {\\apj},\n     keywords = {Gamma-ray bursts, 629, Astrophysics - High Energy Astrophysical Phenomena, General Relativity and Quantum Cosmology},\n         year = 2022,\n        month = nov,\n       volume = {939},\n       number = {2},\n          eid = {62},\n        pages = {62},\n          doi = {10.3847/1538-4357/ac94c9},\narchivePrefix = {arXiv},\n       eprint = {2204.00579},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2022ApJ...939...62R},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Rueda+2022",
+      "source": "bot",
+      "title": "On the X-Ray, Optical, and Radio Afterglows of the BdHN I GRB 180720B Generated by Synchrotron Emission",
+      "url": "https://ui.adsabs.harvard.edu/abs/2022ApJ...939...62R"
+    },
+    {
+      "bibtex": "@ARTICLE{2023PhRvD.107d3020V,\n       author = {{Vovk}, Ievgen},\n        title = \"{Search of the pair echo signatures in the high-energy light curve of GRB190114C}\",\n      journal = {\\prd},\n     keywords = {Astrophysics - High Energy Astrophysical Phenomena, Astrophysics - Cosmology and Nongalactic Astrophysics},\n         year = 2023,\n        month = feb,\n       volume = {107},\n       number = {4},\n          eid = {043020},\n        pages = {043020},\n          doi = {10.1103/PhysRevD.107.043020},\narchivePrefix = {arXiv},\n       eprint = {2301.08432},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2023PhRvD.107d3020V},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Vovk+2023",
+      "source": "bot",
+      "title": "Search of the pair echo signatures in the high-energy light curve of GRB190114C",
+      "url": "https://ui.adsabs.harvard.edu/abs/2023PhRvD.107d3020V"
+    },
+    {
+      "bibtex": "@ARTICLE{2023ApJ...945...10L,\n       author = {{Li}, Liang and {Rueda}, J.~A. and {Moradi}, R. and {Wang}, Y. and {Xue}, S.~S. and {Ruffini}, R.},\n        title = \"{Self-similarities and Power Laws in the Time-resolved Spectra of GRB 190114C, GRB 130427A, GRB 160509A, and GRB 160625B}\",\n      journal = {\\apj},\n     keywords = {Gamma-ray bursts, 629, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2023,\n        month = mar,\n       volume = {945},\n       number = {1},\n          eid = {10},\n        pages = {10},\n          doi = {10.3847/1538-4357/acb20b},\narchivePrefix = {arXiv},\n       eprint = {1910.12615},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2023ApJ...945...10L},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Li+2023",
+      "source": "bot",
+      "title": "Self-similarities and Power Laws in the Time-resolved Spectra of GRB 190114C, GRB 130427A, GRB 160509A, and GRB 160625B",
+      "url": "https://ui.adsabs.harvard.edu/abs/2023ApJ...945...10L"
+    },
+    {
+      "bibtex": "@ARTICLE{2023MNRAS.520..839K,\n       author = {{Klinger}, Marc and {Tak}, Donggeun and {Taylor}, Andrew M. and {Zhu}, Sylvia J.},\n        title = \"{Probing the multiwavelength emission scenario of GRB 190114C}\",\n      journal = {\\mnras},\n     keywords = {gamma-ray bursts, radiation mechanisms: non-thermal, acceleration of particles, methods: data analysis, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2023,\n        month = mar,\n       volume = {520},\n       number = {1},\n        pages = {839-849},\n          doi = {10.1093/mnras/stad142},\narchivePrefix = {arXiv},\n       eprint = {2206.11148},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2023MNRAS.520..839K},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Klinger+2023",
+      "source": "bot",
+      "title": "Probing the multiwavelength emission scenario of GRB 190114C",
+      "url": "https://ui.adsabs.harvard.edu/abs/2023MNRAS.520..839K"
+    },
+    {
+      "bibtex": "@ARTICLE{2023PhRvD.107f3030D,\n       author = {{Da Vela}, P. and {Mart{\\'\\i}-Devesa}, G. and {Saturni}, F.~G. and {Veres}, P. and {Stamerra}, A. and {Longo}, F.},\n        title = \"{Intergalactic magnetic field studies by means of {\\ensuremath{\\gamma}} -ray emission from GRB 190114C}\",\n      journal = {\\prd},\n     keywords = {Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2023,\n        month = mar,\n       volume = {107},\n       number = {6},\n          eid = {063030},\n        pages = {063030},\n          doi = {10.1103/PhysRevD.107.063030},\narchivePrefix = {arXiv},\n       eprint = {2303.03137},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2023PhRvD.107f3030D},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "DaVela+2023",
+      "source": "bot",
+      "title": "Intergalactic magnetic field studies by means of ensuremathgamma -ray emission from GRB 190114C",
+      "url": "https://ui.adsabs.harvard.edu/abs/2023PhRvD.107f3030D"
+    },
+    {
+      "bibtex": "@ARTICLE{2023ApJ...955L..10H,\n       author = {{Huang}, Yi-Yun and {Dai}, Cui-Yuan and {Zhang}, Hai-Ming and {Liu}, Ruo-Yu and {Wang}, Xiang-Yu},\n        title = \"{Constraints on the Intergalactic Magnetic Field Strength from {\\ensuremath{\\gamma}}-Ray Observations of GRB 221009A}\",\n      journal = {\\apjl},\n     keywords = {Gamma-ray bursts, High energy astrophysics, Intergalactic medium, Magnetic fields, 629, 739, 813, 994, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2023,\n        month = sep,\n       volume = {955},\n       number = {1},\n          eid = {L10},\n        pages = {L10},\n          doi = {10.3847/2041-8213/acf66a},\narchivePrefix = {arXiv},\n       eprint = {2306.05970},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2023ApJ...955L..10H},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Huang+2023",
+      "source": "bot",
+      "title": "Constraints on the Intergalactic Magnetic Field Strength from ensuremathgamma-Ray Observations of GRB 221009A",
+      "url": "https://ui.adsabs.harvard.edu/abs/2023ApJ...955L..10H"
+    },
+    {
+      "bibtex": "@ARTICLE{2023ApJ...956...12I,\n       author = {{Isravel}, Hebzibha and {B{\\'e}gu{\\'e}}, Damien and {Pe'er}, Asaf},\n        title = \"{Hybrid Emission Modeling of GRB 221009A: Shedding Light on TeV Emission Origins in Long GRBs}\",\n      journal = {\\apj},\n     keywords = {Gamma-ray bursts, Gamma-ray transient sources, High energy astrophysics, 629, 1853, 739, Astrophysics - High Energy Astrophysical Phenomena, High Energy Physics - Theory},\n         year = 2023,\n        month = oct,\n       volume = {956},\n       number = {1},\n          eid = {12},\n        pages = {12},\n          doi = {10.3847/1538-4357/acefcd},\narchivePrefix = {arXiv},\n       eprint = {2308.06994},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2023ApJ...956...12I},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Isravel+2023",
+      "source": "bot",
+      "title": "Hybrid Emission Modeling of GRB 221009A: Shedding Light on TeV Emission Origins in Long GRBs",
+      "url": "https://ui.adsabs.harvard.edu/abs/2023ApJ...956...12I"
+    },
+    {
+      "bibtex": "@ARTICLE{2024NatAs...8..134A,\n       author = {{Arimoto}, Makoto and {Asano}, Katsuaki and {Kawabata}, Koji S. and {Toma}, Kenji and {Gill}, Ramandeep and {Granot}, Jonathan and {Ohno}, Masanori and {Takahashi}, Shuta and {Ogino}, Naoki and {Goto}, Hatsune and {Nakamura}, Kengo and {Nakaoka}, Tatsuya and {Takagi}, Kengo and {Kawabata}, Miho and {Yamanaka}, Masayuki and {Sasada}, Mahito and {Razzaque}, Soebur},\n        title = \"{Gamma rays from a reverse shock with turbulent magnetic fields in GRB 180720B}\",\n      journal = {Nature Astronomy},\n     keywords = {Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2024,\n        month = jan,\n       volume = {8},\n       number = {1},\n        pages = {134-144},\n          doi = {10.1038/s41550-023-02119-1},\narchivePrefix = {arXiv},\n       eprint = {2310.04144},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024NatAs...8..134A},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Arimoto+2024",
+      "source": "bot",
+      "title": "Gamma rays from a reverse shock with turbulent magnetic fields in GRB 180720B",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024NatAs...8..134A"
+    },
+    {
+      "bibtex": "@ARTICLE{2024MNRAS.52711893B,\n       author = {{Barnard}, Monica and {Razzaque}, Soebur and {Joshi}, Jagdish C.},\n        title = \"{Very high energy gamma-rays from GRB 180720B and GRB 190829A with external Compton emission}\",\n      journal = {\\mnras},\n     keywords = {gamma-ray burst: individual: 180720B, gamma-ray burst: individual: 190829A, gamma-ray bursts, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2024,\n        month = feb,\n       volume = {527},\n       number = {4},\n        pages = {11893-11899},\n          doi = {10.1093/mnras/stad3985},\narchivePrefix = {arXiv},\n       eprint = {2312.14772},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024MNRAS.52711893B},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Barnard+2024",
+      "source": "bot",
+      "title": "Very high energy gamma-rays from GRB 180720B and GRB 190829A with external Compton emission",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.52711893B"
+    },
+    {
+      "bibtex": "@ARTICLE{2025MNRAS.538L.100C,\n       author = {{Caballero-Garc{\\'\\i}a}, M.~D. and {G{\\\"o}{\\v{g}}{\\\"u}{\\textcommabelow s}}, E. and {Navarro-Gonz{\\'a}lez}, J. and {Atapin}, K.~E. and {Sonbas}, E. and {Uzuner}, M. and {Castro-Tirado}, A.~J. and {Pandey}, S.~B. and {Gupta}, Rahul and {Ror}, A.~K. and {Hu}, Y.-D. and {Wu}, S.-Y. and {S{\\'a}nchez-Ramirez}, R. and {Guziy}, S. and {Christiansen}, F. and {Connell}, P.~H. and {Neubert}, T. and {{\\O}stgaard}, N. and {Adsuara}, J.~E. and {Gordillo-V{\\'a}zquez}, F.~J. and {Fern{\\'a}ndez-Garcia}, E. and {P{\\'e}rez-Garcia}, I. and {Reglero}, V.},\n        title = \"{X-ray and gamma-ray timing of GRB 180720B, GRB 181222B, GRB 211211A, and GRB 220910A observed with Fermi and ASIM}\",\n      journal = {\\mnras},\n     keywords = {Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2025,\n        month = mar,\n       volume = {538},\n       number = {1},\n        pages = {L100-L108},\n          doi = {10.1093/mnrasl/slaf016},\narchivePrefix = {arXiv},\n       eprint = {2411.18243},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2025MNRAS.538L.100C},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Caballero-Garcia+2025",
+      "source": "bot",
+      "title": "X-ray and gamma-ray timing of GRB 180720B, GRB 181222B, GRB 211211A, and GRB 220910A observed with Fermi and ASIM",
+      "url": "https://ui.adsabs.harvard.edu/abs/2025MNRAS.538L.100C"
+    },
+    {
+      "bibtex": "@ARTICLE{2024arXiv240502263D,\n       author = {M. G. Dainotti and B. De Simone and R. F. Mohideen Malik and V. Pasumarti and D. Levine and N. Saha and B. Gendre and D. Kido and A. M. Watson and R. L. Becerra and S. Belkin and S. Desai and A. C. C. do E. S. Pedreira and U. Das and L. Li and S. R. Oates and S. B. Cenko and A. Pozanenko and A. Volnova and Y. -D. Hu and A. J. Castro-Tirado and N. B. Orange and T. J. Moriya and N. Fraija and Y. Niino and E. Rinaldi and N. R. Butler and J. d. J. G. Gonzalez and A. S. Kutyrev and W. H. Lee and X. Prochaska and E. Ramirez-Ruiz and M. Richer and M. H. Siegel and K. Misra and A. Rossi and C. Lopresti and U. Quadri and L. Strabla and N. Ruocco and S. Leonini and M. Conti and P. Rosi and L. M. T. Ramirez and S. Zola and I. Jindal and R. Kumar and L. Chan and M. Fuentes and G. Lambiase and K. K. Kalinowski and W. Jamal},\n       title = {An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution},\n       journal = {arXiv e-prints},\n       year = {2024},\n       eprint = {2405.02263},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract},\n}",
+      "name": "Dainotti+2024",
+      "source": "bot",
+      "title": "An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2019arXiv191209810M,\n       author = {P. Y. Minaev and A. S. Pozanenko},\n       title = {The Ep,i - Eiso correlation: type I gamma-ray bursts and the new classification method},\n       journal = {arXiv e-prints},\n       year = {2020},\n       doi = {10.1093/mnras/stz3611},\n       eprint = {1912.09810},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2019arXiv191209810M/abstract},\n}",
+      "name": "Minaev+2020",
+      "source": "bot",
+      "title": "The Ep,i - Eiso correlation: type I gamma-ray bursts and the new classification method",
+      "url": "https://ui.adsabs.harvard.edu/abs/2019arXiv191209810M/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2024A&A...690A.261G,\n       author = {C. Guidorzi and R. Maccary and A. Tsvetkova and S. Kobayashi and L. Amati and L. Bazzanini and M. Bulla and A. E. Camisasca and L. Ferro and D. Frederiks and F. Frontera and A. Lysenko and M. Maistrello and A. Ridnaia and D. Svinkin and M. Ulanov},\n       title = {New results on the gamma-ray burst variability-luminosity relation},\n       journal = {A&A, 690, A261 (2024)},\n       year = {2024},\n       doi = {10.1051/0004-6361/202451401},\n       eprint = {2409.01644},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024A&A...690A.261G/abstract},\n}",
+      "name": "Guidorzi+2024",
+      "source": "bot",
+      "title": "New results on the gamma-ray burst variability-luminosity relation",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024A&A...690A.261G/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2022arXiv221112187L,\n       author = {Liang Li},\n       title = {Revisiting the Spectral-Energy Correlations of GRBs with \\it Fermi Data I: Model-wise Properties},\n       journal = {arXiv e-prints},\n       year = {2023},\n       doi = {10.3847/1538-4365/acc867},\n       eprint = {2211.12187},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2022arXiv221112187L/abstract},\n}",
+      "name": "Li+2023",
+      "source": "bot",
+      "title": "Revisiting the Spectral-Energy Correlations of GRBs with {\\it Fermi} Data I: Model-wise Properties",
+      "url": "https://ui.adsabs.harvard.edu/abs/2022arXiv221112187L/abstract"
+    }
+  ],
+  "host_galaxy": null
+}

@@ -1,0 +1,29 @@
+{
+  "transient_id": "IceCube-240105A",
+  "alias": [],
+  "ra": 72.69,
+  "dec": 11.42,
+  "T0": "2024-01-05T12:27:42Z",
+  "T0_ref": null,
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "IceCube",
+  "redshift": 2.15,
+  "tag": [],
+  "pos_error": null,
+  "pos_ref": null,
+  "redshift_type": null,
+  "redshift_ref": "gcn_llm:circulars_meta; GCN 35517",
+  "comment": null,
+  "sub_tag": [],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "bot_created": true,
+    "src": "gcn_llm_extract",
+    "t0_basis": "meta_trigger",
+    "t0_note": "t0 为 meta trigger-time（真实触发时刻）"
+  },
+  "articles": [],
+  "host_galaxy": null
+}

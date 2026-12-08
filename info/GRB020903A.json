@@ -1,0 +1,171 @@
+{
+  "transient_id": "GRB020903A",
+  "alias": [
+    "XRF020903",
+    "XRF 020903",
+    "GRB 020903",
+    "H2314"
+  ],
+  "ra": 342.176413,
+  "dec": -20.769151,
+  "T0": "2002-09-03T10:05:37.960000Z",
+  "T0_ref": "GCN 1530（HETE-2 触发通告，10:05:37.96 UTC；Soderberg+2004 ApJ 606,994 亦记 Sep 3.421 UT）",
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "HETE-2/WXM+SXC",
+  "redshift": 0.251,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 0.1,
+  "pos_ref": "Soderberg+2004, ApJ, 606, 994 (VLBA position, §2.4.2, DOI 10.1086/383082)",
+  "redshift_type": "spec-host",
+  "redshift_ref": "Soderberg+2004, ApJ, 606, 994 (DOI 10.1086/383082)",
+  "comment": "身份：XRF020903=GRB020903，HETE-2 WXM+SXC 于 2002-09-03 10:05:37.96 UTC 触发（事件名 H2314，GCN 1530 原文用名）。T0=触发时刻（GCN 1530），全表 mjd=T0+time；无 X 射线行。坐标：原库 (342.254167,-20.933333) 接近 GCN 1530 WXM+SXC 细化误差框中心（原文 22h49m01s,-20°55′47″；原库 Dec 与其相差约 13″，系 bot 转写偏差），非 OT，已改为 OT 的 VLBA 最准位置 22:48:42.33912s±0.00003s, -20°46'08.945\"±0.0005\"（Soderberg+2004 §2.4.2，自称其最准位置测量）；VLA 探测位置 22:48:42.34,-20:46:08.9\"（0.1\"/坐标，§2.4.1）；光学 OT 22:48:42.34,-20:46:09.3（GCN 1554）；pos_error 取 0.1\"（VLA 口径，保守）；pos_error_confidence 来源未标注置信水平，留空。红移：z=0.251（宿主 G1 发射线光谱，Soderberg+2004；GCN 1554 初报 0.25±0.01；G2 为 z=0.235 前景椭圆星系）。分类：XRF（Sakamoto+2004/Soderberg+2004：Epeak~5 keV，HETE-2 最软事件）；GCN 1530：WXM 2-25 keV 时标 ~3.3 s；Minaev+2020 归 type II（见 params），故 sub_tag 保留 lgrb 并加 XRF。别名出处：XRF 020903（GCN 1531/1533 标题原文用名）、GRB 020903（GCN 1558 标题原文用名；GCN 1557 标题用 XRF 020903）、H2314（GCN 1530 原文用名 event H2314）。勘误链：GCN 1560 R=18.55 → GCN 1561 更正 R=18.63（参考星 2 饱和剔除）→ GCN 1563 最终取代（R=20.42±0.10），旧行置 discard 保留链条。bot 时间残留：GCN 1533/1535/1537/1560/1563/1631/1761 各行原 time 把『日期小数/日号差』误作相对天数，已按原文 UT 重算（逐行 comment 注明）。Bersier+2006 表 2 的 Δt 列（95.426/232.824/300.625 d）与其 UT 日期自相矛盾（Dec 差 4.05 d），HST 行一律按 UT 日期换算。VoR 说明：ApJ 606,994 / 627,877 / 643,284 / 806,222 / 915,46 的 IOP/出版社页面本会话不可达（连接失败，ADS token 401），取 arXiv 终版核对（Soderberg+2004 v3 标注 as it appears in ApJ；其余为 LaTeX 源/PDF），已登记 audit/unverified.tsv。测光检索（2026-11-07）：仓内 gcn/archive 全文命中 22 篇（1530/1531/1533/1535/1537/1554/1555/1556/1557/1558/1560/1561/1562/1563/1571/1609/1631/1761/2761/2762/4822/15025），其中 10 篇含测光/上限（1533/1535/1537/1555/1563/1631/1761/2761 含数值；1560/1561 已被 1563 取代；1562 仅 Blend 幅度、1571 为定标、1609 为光谱、2762 为作者名单、4822/15025 仅顺带提及）；external/rssgrbag 3 行、external/grbsn_webtool/SourceData/GRB020903 全部 7 文件逐值核对；外部：ADS API 401（search-limited，已登记），arXiv 可达（5 篇全文核对），GCN 站按编号直访与 archive 快照一致，TNS 不适用（GRB 类）。新增 16 行：S04 表 2 的 22.5GHz 0±270 µJy 上限 1、Urata+2015 表 1 Subaru 9、Chen+2021 ALMA 宿主 3σ 上限 2（113/224 GHz）、GCN 2761 宿主 g′/r′/R/I 4。删 8 行（确证转引重复）：Dainotti+2024 转引 GCN 1533/1535/1537/1563 各 1；rssgrbag 8.46GHz 1058 µJy（=S04 表 2 同测）；GCN 1555 两行（Sep 27.22/29.11 VLA 同测，1.1/0.7 mJy 为 S04 1.058/0.746 的舍入）；S05 F606W 24.53 无 ref 重复行。lc 行数 89→97。审核人 wa1kmoon@zcode，2026-11-07。;核查修正(2026-11-07):S04 Sep28.25 行 telescope 改 MDM(1.3m)、S05 R 行 instrument 补 ACS、Bersier06 F606W 行 mag_system 留空（原误填 Vega 且 comment 称 AB 推定系误引）、alias 证据串引用更正、原库坐标描述更正",
+  "sub_tag": [
+    "lgrb",
+    "XRF"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "audit": {
+      "auditor": "wa1kmoon@zcode",
+      "date": "2026-11-07",
+      "status": "reviewed"
+    },
+    "merged_from": [
+      "XRF020903"
+    ],
+    "params": {
+      "grb_type": {
+        "src": "minaev2020",
+        "v": "II"
+      },
+      "t90_rest": {
+        "err": null,
+        "src": "minaev2020",
+        "v": 8.0
+      }
+    },
+    "params_computed": "2026-11-04"
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2004ApJ...602..875S,\n       author = {{Sakamoto}, T. and {Lamb}, D.~Q. and {Graziani}, C. and {Donaghy}, T.~Q. and {Suzuki}, M. and {Ricker}, G. and {Atteia}, J.-L. and {Kawai}, N. and {Yoshida}, A. and {Shirasaki}, Y. and {Tamagawa}, T. and {Torii}, K. and {Matsuoka}, M. and {Fenimore}, E.~E. and {Galassi}, M. and {Tavenner}, T. and {Doty}, J. and {Vanderspek}, R. and {Crew}, G.~B. and {Villasenor}, J. and {Butler}, N. and {Prigozhin}, G. and {Jernigan}, J.~G. and {Barraud}, C. and {Boer}, M. and {Dezalay}, J.-P. and {Olive}, J.-F. and {Hurley}, K. and {Levine}, A. and {Monnelly}, G. and {Martel}, F. and {Morgan}, E. and {Woosley}, S.~E. and {Cline}, T. and {Braga}, J. and {Manchanda}, R. and {Pizzichini}, G. and {Takagishi}, K. and {Yamauchi}, M.},\n        title = \"{High Energy Transient Explorer 2 Observations of the Extremely Soft X-Ray Flash XRF 020903}\",\n      journal = {\\apj},\n     keywords = {Gamma Rays: Bursts, X-Rays: Bursts, X-Rays: Individual: Alphanumeric: GRB 020903},\n         year = 2004,\n        month = feb,\n       volume = {602},\n       number = {2},\n        pages = {875-885},\n          doi = {10.1086/381232},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2004ApJ...602..875S},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Sakamoto+2004",
+      "source": "bot",
+      "title": "High Energy Transient Explorer 2 Observations of the Extremely Soft X-Ray Flash XRF 020903",
+      "url": "https://ui.adsabs.harvard.edu/abs/2004ApJ...602..875S"
+    },
+    {
+      "bibtex": "@ARTICLE{2004ApJ...606..994S,\n       author = {{Soderberg}, A.~M. and {Kulkarni}, S.~R. and {Berger}, E. and {Fox}, D.~B. and {Price}, P.~A. and {Yost}, S.~A. and {Hunt}, M.~P. and {Frail}, D.~A. and {Walker}, R.~C. and {Hamuy}, M. and {Shectman}, S.~A. and {Halpern}, J.~P. and {Mirabal}, N.},\n        title = \"{A Redshift Determination for XRF 020903: First Spectroscopic Observations of an X-Ray Flash}\",\n      journal = {\\apj},\n     keywords = {Gamma Rays: Bursts, Stars: Supernovae: General, X-Rays: Individual: Alphanumeric: GRB 020903, Astrophysics},\n         year = 2004,\n        month = may,\n       volume = {606},\n       number = {2},\n        pages = {994-999},\n          doi = {10.1086/383082},\narchivePrefix = {arXiv},\n       eprint = {astro-ph/0311050},\n primaryClass = {astro-ph},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2004ApJ...606..994S},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Soderberg+2004",
+      "source": "bot",
+      "title": "A Redshift Determination for XRF 020903: First Spectroscopic Observations of an X-Ray Flash",
+      "url": "https://ui.adsabs.harvard.edu/abs/2004ApJ...606..994S"
+    },
+    {
+      "bibtex": "@ARTICLE{2004ApJ...613..477L,\n       author = {{Lloyd-Ronning}, Nicole M. and {Zhang}, Bing},\n        title = \"{On the Kinetic Energy and Radiative Efficiency of Gamma-Ray Bursts}\",\n      journal = {\\apj},\n     keywords = {Gamma Rays: Bursts, Radiation Mechanisms: Nonthermal, Astrophysics},\n         year = 2004,\n        month = sep,\n       volume = {613},\n       number = {1},\n        pages = {477-483},\n          doi = {10.1086/423026},\narchivePrefix = {arXiv},\n       eprint = {astro-ph/0404107},\n primaryClass = {astro-ph},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2004ApJ...613..477L},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Lloyd-Ronning+2004",
+      "source": "bot",
+      "title": "On the Kinetic Energy and Radiative Efficiency of Gamma-Ray Bursts",
+      "url": "https://ui.adsabs.harvard.edu/abs/2004ApJ...613..477L"
+    },
+    {
+      "bibtex": "@ARTICLE{2005ApJ...627..877S,\n       author = {{Soderberg}, A.~M. and {Kulkarni}, S.~R. and {Fox}, D.~B. and {Berger}, E. and {Price}, P.~A. and {Cenko}, S.~B. and {Howell}, D.~A. and {Gal-Yam}, A. and {Leonard}, D.~C. and {Frail}, D.~A. and {Moon}, D. and {Chevalier}, R.~A. and {Hamuy}, M. and {Hurley}, K.~C. and {Kelson}, D. and {Koviak}, K. and {Krzeminski}, W. and {Kumar}, P. and {MacFadyen}, A. and {McCarthy}, P.~J. and {Park}, H.~S. and {Peterson}, B.~A. and {Phillips}, M.~M. and {Rauch}, M. and {Roth}, M. and {Schmidt}, B.~P. and {Shectman}, S.},\n        title = \"{An HST Search for Supernovae Accompanying X-Ray Flashes}\",\n      journal = {\\apj},\n     keywords = {Gamma Rays: Bursts, Radiation Mechanisms: Nonthermal, X-Rays: Bursts, Astrophysics},\n         year = 2005,\n        month = jul,\n       volume = {627},\n       number = {2},\n        pages = {877-887},\n          doi = {10.1086/430405},\narchivePrefix = {arXiv},\n       eprint = {astro-ph/0502553},\n primaryClass = {astro-ph},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2005ApJ...627..877S},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Soderberg+2005",
+      "source": "bot",
+      "title": "An HST Search for Supernovae Accompanying X-Ray Flashes",
+      "url": "https://ui.adsabs.harvard.edu/abs/2005ApJ...627..877S"
+    },
+    {
+      "bibtex": "@ARTICLE{2006ApJ...643..284B,\n       author = {{Bersier}, D. and {Fruchter}, A.~S. and {Strolger}, L.-G. and {Gorosabel}, J. and {Levan}, A. and {Burud}, I. and {Rhoads}, J.~E. and {Becker}, A.~C. and {Cassan}, A. and {Chornock}, R. and {Covino}, S. and {de Jong}, R.~S. and {Dominis}, D. and {Filippenko}, A.~V. and {Hjorth}, J. and {Holmberg}, J. and {Malesani}, D. and {Mobasher}, B. and {Olsen}, K.~A.~G. and {Stefanon}, M. and {Castro Cer{\\'o}n}, J.~M. and {Fynbo}, J.~P.~U. and {Holland}, S.~T. and {Kouveliotou}, C. and {Pedersen}, H. and {Tanvir}, N.~R. and {Woosley}, S.~E.},\n        title = \"{Evidence for a Supernova Associated with the X-Ray Flash 020903}\",\n      journal = {\\apj},\n     keywords = {Gamma Rays: Bursts, Stars: Supernovae: General, Astrophysics},\n         year = 2006,\n        month = may,\n       volume = {643},\n       number = {1},\n        pages = {284-291},\n          doi = {10.1086/502640},\narchivePrefix = {arXiv},\n       eprint = {astro-ph/0602163},\n primaryClass = {astro-ph},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2006ApJ...643..284B},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Bersier+2006",
+      "source": "bot",
+      "title": "Evidence for a Supernova Associated with the X-Ray Flash 020903",
+      "url": "https://ui.adsabs.harvard.edu/abs/2006ApJ...643..284B"
+    },
+    {
+      "bibtex": "@ARTICLE{2015ApJ...806..222U,\n       author = {{Urata}, Yuji and {Huang}, Kuiyun and {Yamazaki}, Ryo and {Sakamoto}, Takanori},\n        title = \"{Extremely Soft X-Ray Flash as the Indicator of Off-axis Orphan GRB Afterglow}\",\n      journal = {\\apj},\n     keywords = {stars: flare, gamma-ray burst: general, supernovae: general, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2015,\n        month = jun,\n       volume = {806},\n       number = {2},\n          eid = {222},\n        pages = {222},\n          doi = {10.1088/0004-637X/806/2/222},\narchivePrefix = {arXiv},\n       eprint = {1504.07288},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2015ApJ...806..222U},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Urata+2015",
+      "source": "bot",
+      "title": "Extremely Soft X-Ray Flash as the Indicator of Off-axis Orphan GRB Afterglow",
+      "url": "https://ui.adsabs.harvard.edu/abs/2015ApJ...806..222U"
+    },
+    {
+      "bibtex": "@ARTICLE{2016ApJ...829...72C,\n       author = {{Ciolfi}, Riccardo},\n        title = \"{X-ray Flashes Powered by the Spindown of Long-lived Neutron Stars}\",\n      journal = {\\apj},\n     keywords = {gamma-ray burst: general, gamma-ray burst: individual: XRF 020903, gravitational waves, stars: magnetars, stars: neutron, X-rays: general, Astrophysics - High Energy Astrophysical Phenomena, General Relativity and Quantum Cosmology},\n         year = 2016,\n        month = oct,\n       volume = {829},\n       number = {2},\n          eid = {72},\n        pages = {72},\n          doi = {10.3847/0004-637X/829/2/72},\narchivePrefix = {arXiv},\n       eprint = {1606.01743},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2016ApJ...829...72C},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Ciolfi+2016",
+      "source": "bot",
+      "title": "X-ray Flashes Powered by the Spindown of Long-lived Neutron Stars",
+      "url": "https://ui.adsabs.harvard.edu/abs/2016ApJ...829...72C"
+    },
+    {
+      "bibtex": "@ARTICLE{2021ApJ...915...46C,\n       author = {{Chen}, Jheng-Cyun and {Urata}, Yuji and {Huang}, Kuiyun},\n        title = \"{ALMA Host Galaxy Observation of the Off-axis Gamma-Ray Burst XRF 020903}\",\n      journal = {\\apj},\n     keywords = {Gamma-ray bursts, 629, Astrophysics - High Energy Astrophysical Phenomena, Astrophysics - Astrophysics of Galaxies},\n         year = 2021,\n        month = jul,\n       volume = {915},\n       number = {1},\n          eid = {46},\n        pages = {46},\n          doi = {10.3847/1538-4357/ac00b4},\narchivePrefix = {arXiv},\n       eprint = {2105.05508},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2021ApJ...915...46C},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Chen+2021",
+      "source": "bot",
+      "title": "ALMA Host Galaxy Observation of the Off-axis Gamma-Ray Burst XRF 020903",
+      "url": "https://ui.adsabs.harvard.edu/abs/2021ApJ...915...46C"
+    },
+    {
+      "bibtex": "@ARTICLE{2024arXiv240502263D,\n       author = {M. G. Dainotti and B. De Simone and R. F. Mohideen Malik and V. Pasumarti and D. Levine and N. Saha and B. Gendre and D. Kido and A. M. Watson and R. L. Becerra and S. Belkin and S. Desai and A. C. C. do E. S. Pedreira and U. Das and L. Li and S. R. Oates and S. B. Cenko and A. Pozanenko and A. Volnova and Y. -D. Hu and A. J. Castro-Tirado and N. B. Orange and T. J. Moriya and N. Fraija and Y. Niino and E. Rinaldi and N. R. Butler and J. d. J. G. Gonzalez and A. S. Kutyrev and W. H. Lee and X. Prochaska and E. Ramirez-Ruiz and M. Richer and M. H. Siegel and K. Misra and A. Rossi and C. Lopresti and U. Quadri and L. Strabla and N. Ruocco and S. Leonini and M. Conti and P. Rosi and L. M. T. Ramirez and S. Zola and I. Jindal and R. Kumar and L. Chan and M. Fuentes and G. Lambiase and K. K. Kalinowski and W. Jamal},\n       title = {An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution},\n       journal = {arXiv e-prints},\n       year = {2024},\n       eprint = {2405.02263},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract},\n}",
+      "name": "Dainotti+2024",
+      "source": "bot",
+      "title": "An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2019arXiv191209810M,\n       author = {P. Y. Minaev and A. S. Pozanenko},\n       title = {The Ep,i - Eiso correlation: type I gamma-ray bursts and the new classification method},\n       journal = {arXiv e-prints},\n       year = {2020},\n       doi = {10.1093/mnras/stz3611},\n       eprint = {1912.09810},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2019arXiv191209810M/abstract},\n}",
+      "name": "Minaev+2020",
+      "source": "bot",
+      "title": "The Ep,i - Eiso correlation: type I gamma-ray bursts and the new classification method",
+      "url": "https://ui.adsabs.harvard.edu/abs/2019arXiv191209810M/abstract"
+    }
+  ],
+  "host_galaxy": {
+    "comment": "宿主 G1：恒星形成星系，Magellan/LDSS2 与 Keck/LRIS 光谱窄发射线定 z=0.251（Soderberg+2004 §2.2；GCN 1554）；OT 与 G1 西南结重合（Soderberg+2005；GCN 1761）；ALMA 宿主观测确认（Chen+2021）。坐标为 Chen+2021 宿主区中心（含四个光学成分，半径 0.8″）：22:48:42.37, -20:46:08.72。G2（z=0.235 椭圆星系）非宿主\nSavaglio+2009: GRB type in Table 1: long. Table 2 is pseudophotometry in AB magnitudes, corrected for Galactic extinction; it is not a complete list of all original observed photometry. No host coordinates, redshift uncertainty, or redshift method are reported in Tables 1-2.\nSavaglio+2009: Source access: arXiv v3 Table 1–2 TeX was used after the IOP VoR/MRT route was blocked; this is a documented substitution.\nMerged-field decision: redshift, error, and type taken as one tuple from Savaglio+2009 according to the recency/method priority rule.",
+    "dec": -20.769089,
+    "photometry": [
+      {
+        "band": "B",
+        "gext_corr": true,
+        "mag": 21.61,
+        "mag_err": 0.1,
+        "mag_sys": "AB",
+        "source": "Savaglio et al. 2009, Table 2",
+        "upperlimit": false
+      },
+      {
+        "band": "V",
+        "gext_corr": true,
+        "mag": 20.79,
+        "mag_err": 0.1,
+        "mag_sys": "AB",
+        "source": "Savaglio et al. 2009, Table 2",
+        "upperlimit": false
+      },
+      {
+        "band": "R",
+        "gext_corr": true,
+        "mag": 21.0,
+        "mag_err": 0.1,
+        "mag_sys": "AB",
+        "source": "Savaglio et al. 2009, Table 2",
+        "upperlimit": false
+      },
+      {
+        "band": "F814W",
+        "gext_corr": true,
+        "mag": 20.93,
+        "mag_err": 0.1,
+        "mag_sys": "AB",
+        "source": "Savaglio et al. 2009, Table 2",
+        "upperlimit": false
+      }
+    ],
+    "ra": 342.176542,
+    "redshift": 0.251,
+    "redshift_type": "spec",
+    "source": "Soderberg+2004, ApJ, 606, 994; Soderberg+2005, ApJ, 627, 877; Chen+2021, ApJ, 915, 46; Savaglio+2009"
+  }
+}

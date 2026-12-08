@@ -1,0 +1,33 @@
+{
+  "transient_id": "GRB200514B",
+  "alias": [],
+  "ra": 242.7149675,
+  "dec": 27.161687,
+  "T0": "2020-05-14T09:07:37Z",
+  "T0_ref": null,
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Fermi/GBM",
+  "redshift": 0.04573,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": null,
+  "pos_ref": null,
+  "redshift_type": null,
+  "redshift_ref": "gcn_llm:circulars_meta; GCN 27737",
+  "comment": null,
+  "sub_tag": [
+    "sgrb"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "bot_created": true,
+    "src": "gcn_llm_extract",
+    "t0_basis": "meta_trigger",
+    "t0_note": "t0 为 meta trigger-time（真实触发时刻）"
+  },
+  "articles": [],
+  "host_galaxy": null
+}

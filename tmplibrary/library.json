@@ -1,0 +1,1315 @@
+{
+ "schema": "ajst-tmplib-2",
+ "engine": {
+  "name": "chromashift",
+  "version": "1.0.0",
+  "code_sha256": "d2659ab2c4d164e01a6e28d8c699f4981891e6082024bb653e34556ef3d9a522",
+  "cosmology": "Planck18"
+ },
+ "filters": {
+  "source_sha256": "d11ca10ab94705845fb5e7369856666ed9b345bfd48bfa59120d1f23d277b393",
+  "checked_utc": "2026-09-27T16:28:31Z"
+ },
+ "templates": {
+  "at2017gfo": {
+   "origin": "catalog-derived",
+   "transient_id": null,
+   "label": "AT 2017gfo / GW170817 (kilonova)",
+   "created_at": "2026-09-27T16:28:31Z",
+   "created_by": "tmplib-p0-init",
+   "rowset": null,
+   "declarations": [],
+   "csv_sha256": "afe09860a27f95ec47d85fa358d5f490889137eb97b7e5ebcbd8396d15d28eb5",
+   "inputs_sha256": {
+    "manifest": "263578b4a1b6758dc868a8f9b7250b3c0f19af7d0462af985dbb845b928060f8",
+    "photometry": "afe09860a27f95ec47d85fa358d5f490889137eb97b7e5ebcbd8396d15d28eb5",
+    "filter_index": "25ada9ddd278dd3e79e49f3891f865f2d379ef3bc1c800d37ddafc2951f15350",
+    "filter_curves": "fb4353b60a93795e2d589587dc371d586826df3455c9548eefc76f0da577fe89",
+    "extinction": "e0dfec49f9c6414be811ee3f2d29663e84b8ebd5f0bbe3747ffb31d1cac07431",
+    "code": "d2659ab2c4d164e01a6e28d8c699f4981891e6082024bb653e34556ef3d9a522"
+   },
+   "rows_sha256": "11f4d7b44e5c63e13669266926e14923424b7982bd2bda527741f87cf417b89b",
+   "row_ledger": {
+    "total": 345,
+    "kept": 285,
+    "csv_rows": 345,
+    "rejected": {
+     "nonmag": 0,
+     "unmapped_band": 0,
+     "band_deselected": 0,
+     "gext_missing": 0,
+     "mag_system_missing": 0,
+     "missing_value": 0,
+     "upperlimit": 60,
+     "discard": 0
+    }
+   },
+   "in_domain": {
+    "total": 512,
+    "answered": 447,
+    "by_band": {
+     "B": {
+      "n": 15,
+      "ok": 14,
+      "reason": "not-on-surface",
+      "reasons": {
+       "not-on-surface": 1
+      }
+     },
+     "H": {
+      "n": 44,
+      "ok": 44,
+      "reason": null,
+      "reasons": {}
+     },
+     "J": {
+      "n": 41,
+      "ok": 41,
+      "reason": null,
+      "reasons": {}
+     },
+     "K": {
+      "n": 22,
+      "ok": 22,
+      "reason": null,
+      "reasons": {}
+     },
+     "Ks": {
+      "n": 58,
+      "ok": 0,
+      "reason": "not-on-surface",
+      "reasons": {
+       "not-on-surface": 58
+      }
+     },
+     "V": {
+      "n": 38,
+      "ok": 35,
+      "reason": "not-on-surface",
+      "reasons": {
+       "not-on-surface": 3
+      }
+     },
+     "Y": {
+      "n": 21,
+      "ok": 21,
+      "reason": null,
+      "reasons": {}
+     },
+     "g": {
+      "n": 53,
+      "ok": 53,
+      "reason": null,
+      "reasons": {}
+     },
+     "i": {
+      "n": 73,
+      "ok": 71,
+      "reason": "out-of-t_valid",
+      "reasons": {
+       "out-of-t_valid": 2
+      }
+     },
+     "r": {
+      "n": 90,
+      "ok": 90,
+      "reason": null,
+      "reasons": {}
+     },
+     "y": {
+      "n": 5,
+      "ok": 5,
+      "reason": null,
+      "reasons": {}
+     },
+     "z": {
+      "n": 52,
+      "ok": 51,
+      "reason": "out-of-t_valid",
+      "reasons": {
+       "out-of-t_valid": 1
+      }
+     }
+    }
+   },
+   "mu": {
+    "engine": 33.048,
+    "engine_distance": {
+     "d_L_Mpc": 40.7,
+     "d_L_err_Mpc": 2.36,
+     "kind": "measured",
+     "z": 0.009783,
+     "z_err": null,
+     "mu": 33.048,
+     "cosmology": null,
+     "source": "NGC 4993, from a distance indicator rather than from the redshift.  Adopted value is the surface brightness fluctuation distance: Cantiello et al. 2018, ApJL 854, L31, DOI 10.3847/2041-8213/aaad64, \"For the preferred F110W passband we derive a distance modulus of (m - M) = 33.05 +- 0.08 +- 0.10 mag, or a linear distance d = 40.7 +- 1.4 +- 1.9 Mpc (random and systematic errors, respectively)\".  d_L_err_Mpc is the two terms added in quadrature, sqrt(1.4^2 + 1.9^2) = 2.3601 Mpc, quoted here as 2.36 because the sources print one significant figure in each term and more digits would be a false claim about how well the error is known.  The combination matters because `Distance` carries one error and quoting the systematic term alone would drop the random one and understate the budget by 0.025 mag of distance modulus; the two components are 0.075 and 0.101 mag separately.  A virtually identical F160W result is quoted in the same paper. Why SBF and not the numbers this manifest adopted until now: at z = 0.0098 the Hubble flow is not a distance (the host's peculiar velocity alone is 307 +- 230 km/s against a flow of ~2900, which is what the z < 0.02 guard in snredshift/distance.py is for), and four electromagnetic determinations plus one gravitational one exist, all agreeing on 40-42 Mpc --\n  SBF   Cantiello+ 2018  40.7 +- 1.4 +- 1.9   <- adopted, most precise\n  GCLF  Lee et al. 2018, ApJL 859, L6, 41.65 +- 3.00\n  FP    Im et al. 2018, ApJL 855, L3, DOI 10.3847/2041-8213/aa9367, angular\n        diameter 37.7 +- 8.7 Mpc\n  combined redshift + FP  Hjorth et al. 2017, ApJL 848, L31,\n        DOI 10.3847/2041-8213/aa9110, \"The combined redshift and FP distance\n        is D_NGC4993 = 41.0 +- 3.1 Mpc\"\n  GW standard siren  Hjorth et al. 2017 Table 2, 43.8 +2.9/-6.9 Mpc\nThe previously adopted 41.0 +- 3.1 is the *least* precise of the four electromagnetic ones (0.164 mag of distance modulus against SBF's 0.125), and this manifest's own note called its error \"the largest single term in any shipped template's budget\" while quoting the better number as a cross-check. Changing it moves DM by -0.016 mag and the distance error term from 0.164 to 0.125 mag, and docs/VALIDATION.md section A checks that term as `V-A5` (the modulus and both printed error terms) and `V-A6` (the single number carried here) -- the two rows that are this distance in full, and that are the reason the quadrature sum is asserted in a test rather than only stated here. Still not a Hubble-flow distance and still not treated as one: the same Hjorth paper gives v_CMB = 3231 +- 53 km/s for the NGC 4993 group, four times the heliocentric recession rate, so what a redshift-derived distance would give here is mostly the group motion."
+    },
+    "counterpart_id": "GRB170817A",
+    "ok": true,
+    "catalog": 33.201,
+    "catalog_source": "transients.gext_distmod",
+    "catalog_redshift": 0.009783,
+    "delta": -0.153,
+    "cause": "距离来源不同",
+    "detail": "引擎 distance.kind=measured（d_L=40.70 Mpc）vs 库 gext_distmod=Planck18.distmod(z)（反解 43.67 Mpc）",
+    "secondary": [
+     {
+      "cause": "参考系项",
+      "detail": "CMB 参考系改正：z_cmb − z_helio = +0.001049"
+     }
+    ],
+    "alert": "CA-13"
+   },
+   "state": "fresh",
+   "stale_because": {
+    "engine_inputs": [],
+    "catalog_rows": null,
+    "filter_vendor": null
+   },
+   "deleted": null,
+   "extract": {
+    "transient_id": "GRB170817A",
+    "rowset": "raw",
+    "null_system_policy": "drop",
+    "declarations": [],
+    "bands": null
+   }
+  },
+  "at2018cow": {
+   "origin": "shipped",
+   "transient_id": null,
+   "label": "AT 2018cow / SN 2018cow (Fast Blue Optical Transient in CGCG 137-068)",
+   "created_at": "2026-09-27T16:28:31Z",
+   "created_by": "tmplib-p0-init",
+   "rowset": null,
+   "declarations": [],
+   "csv_sha256": "a1cf9d6c4096d5787bfc613bcb70ff81f5b043c7e95db6ef27a2bd0eb7b4a124",
+   "inputs_sha256": {
+    "manifest": "e025fd8c98f748978e36a2ee5fe576f17331c1e3c509cce422f2777c7d2918e9",
+    "photometry": "a1cf9d6c4096d5787bfc613bcb70ff81f5b043c7e95db6ef27a2bd0eb7b4a124",
+    "filter_index": "25ada9ddd278dd3e79e49f3891f865f2d379ef3bc1c800d37ddafc2951f15350",
+    "filter_curves": "fb4353b60a93795e2d589587dc371d586826df3455c9548eefc76f0da577fe89",
+    "extinction": "e0dfec49f9c6414be811ee3f2d29663e84b8ebd5f0bbe3747ffb31d1cac07431",
+    "code": "d2659ab2c4d164e01a6e28d8c699f4981891e6082024bb653e34556ef3d9a522"
+   },
+   "rows_sha256": null,
+   "row_ledger": null,
+   "in_domain": {
+    "total": 962,
+    "answered": 957,
+    "by_band": {
+     "B": {
+      "n": 69,
+      "ok": 69,
+      "reason": null,
+      "reasons": {}
+     },
+     "H": {
+      "n": 42,
+      "ok": 42,
+      "reason": null,
+      "reasons": {}
+     },
+     "I": {
+      "n": 26,
+      "ok": 26,
+      "reason": null,
+      "reasons": {}
+     },
+     "J": {
+      "n": 11,
+      "ok": 11,
+      "reason": null,
+      "reasons": {}
+     },
+     "K": {
+      "n": 2,
+      "ok": 0,
+      "reason": "not-on-surface",
+      "reasons": {
+       "not-on-surface": 2
+      }
+     },
+     "Ks": {
+      "n": 5,
+      "ok": 5,
+      "reason": null,
+      "reasons": {}
+     },
+     "R": {
+      "n": 29,
+      "ok": 29,
+      "reason": null,
+      "reasons": {}
+     },
+     "U": {
+      "n": 31,
+      "ok": 31,
+      "reason": null,
+      "reasons": {}
+     },
+     "V": {
+      "n": 70,
+      "ok": 70,
+      "reason": null,
+      "reasons": {}
+     },
+     "atlas-orange": {
+      "n": 1,
+      "ok": 0,
+      "reason": "not-on-surface",
+      "reasons": {
+       "not-on-surface": 1
+      }
+     },
+     "g": {
+      "n": 101,
+      "ok": 101,
+      "reason": null,
+      "reasons": {}
+     },
+     "i": {
+      "n": 93,
+      "ok": 92,
+      "reason": "out-of-t_valid",
+      "reasons": {
+       "out-of-t_valid": 1
+      }
+     },
+     "r": {
+      "n": 150,
+      "ok": 150,
+      "reason": null,
+      "reasons": {}
+     },
+     "u": {
+      "n": 61,
+      "ok": 61,
+      "reason": null,
+      "reasons": {}
+     },
+     "uvot-b": {
+      "n": 10,
+      "ok": 10,
+      "reason": null,
+      "reasons": {}
+     },
+     "uvot-u": {
+      "n": 49,
+      "ok": 49,
+      "reason": null,
+      "reasons": {}
+     },
+     "uvot-uvm2": {
+      "n": 46,
+      "ok": 46,
+      "reason": null,
+      "reasons": {}
+     },
+     "uvot-uvw1": {
+      "n": 52,
+      "ok": 52,
+      "reason": null,
+      "reasons": {}
+     },
+     "uvot-uvw2": {
+      "n": 60,
+      "ok": 60,
+      "reason": null,
+      "reasons": {}
+     },
+     "uvot-v": {
+      "n": 9,
+      "ok": 9,
+      "reason": null,
+      "reasons": {}
+     },
+     "z": {
+      "n": 45,
+      "ok": 44,
+      "reason": "out-of-t_valid",
+      "reasons": {
+       "out-of-t_valid": 1
+      }
+     }
+    }
+   },
+   "mu": {
+    "engine": 34.0018,
+    "engine_distance": {
+     "d_L_Mpc": 63.14705967849536,
+     "d_L_err_Mpc": null,
+     "kind": "cosmological",
+     "z": 0.0141,
+     "z_err": null,
+     "mu": 34.0018,
+     "cosmology": "Planck18",
+     "source": ""
+    },
+    "counterpart_id": null,
+    "ok": false,
+    "code": "TL_NO_COUNTERPART",
+    "message": "该模板在库内没有对应源，Δμ 无对照（不是 0）"
+   },
+   "state": "fresh",
+   "stale_because": {
+    "engine_inputs": [],
+    "catalog_rows": null,
+    "filter_vendor": null
+   },
+   "deleted": null
+  },
+  "at2025ulz": {
+   "origin": "shipped",
+   "transient_id": null,
+   "label": "AT 2025ulz / ZTF 25abjmnps (young stripped-envelope Type IIb supernova coincident with the sub-threshold trigger S250818k)",
+   "created_at": "2026-09-27T16:28:31Z",
+   "created_by": "tmplib-p0-init",
+   "rowset": null,
+   "declarations": [],
+   "csv_sha256": "407a17cf74cf3f09d955f73975bf878e2e49b1809d3a3f3acdacf8932adb1ee6",
+   "inputs_sha256": {
+    "manifest": "483600ff37e389cd6fb7d6d3a21be9b0f7cd2195246bf02c2e188ec57754d28c",
+    "photometry": "407a17cf74cf3f09d955f73975bf878e2e49b1809d3a3f3acdacf8932adb1ee6",
+    "filter_index": "25ada9ddd278dd3e79e49f3891f865f2d379ef3bc1c800d37ddafc2951f15350",
+    "filter_curves": "fb4353b60a93795e2d589587dc371d586826df3455c9548eefc76f0da577fe89",
+    "extinction": "e0dfec49f9c6414be811ee3f2d29663e84b8ebd5f0bbe3747ffb31d1cac07431",
+    "code": "d2659ab2c4d164e01a6e28d8c699f4981891e6082024bb653e34556ef3d9a522"
+   },
+   "rows_sha256": null,
+   "row_ledger": null,
+   "in_domain": {
+    "total": 191,
+    "answered": 178,
+    "by_band": {
+     "F110W": {
+      "n": 2,
+      "ok": 2,
+      "reason": null,
+      "reasons": {}
+     },
+     "F160W": {
+      "n": 2,
+      "ok": 0,
+      "reason": "not-on-surface",
+      "reasons": {
+       "not-on-surface": 2
+      }
+     },
+     "F336W": {
+      "n": 1,
+      "ok": 0,
+      "reason": "not-on-surface",
+      "reasons": {
+       "not-on-surface": 1
+      }
+     },
+     "F606W": {
+      "n": 1,
+      "ok": 1,
+      "reason": null,
+      "reasons": {}
+     },
+     "I": {
+      "n": 1,
+      "ok": 0,
+      "reason": "not-on-surface",
+      "reasons": {
+       "not-on-surface": 1
+      }
+     },
+     "J": {
+      "n": 2,
+      "ok": 0,
+      "reason": "not-on-surface",
+      "reasons": {
+       "not-on-surface": 2
+      }
+     },
+     "g": {
+      "n": 46,
+      "ok": 43,
+      "reason": "out-of-t_valid",
+      "reasons": {
+       "out-of-t_valid": 3
+      }
+     },
+     "i": {
+      "n": 59,
+      "ok": 56,
+      "reason": "out-of-t_valid",
+      "reasons": {
+       "out-of-t_valid": 3
+      }
+     },
+     "r": {
+      "n": 53,
+      "ok": 53,
+      "reason": null,
+      "reasons": {}
+     },
+     "u": {
+      "n": 1,
+      "ok": 0,
+      "reason": "not-on-surface",
+      "reasons": {
+       "not-on-surface": 1
+      }
+     },
+     "z": {
+      "n": 23,
+      "ok": 23,
+      "reason": null,
+      "reasons": {}
+     }
+    }
+   },
+   "mu": {
+    "engine": 38.0071,
+    "engine_distance": {
+     "d_L_Mpc": 399.4114691849516,
+     "d_L_err_Mpc": null,
+     "kind": "cosmological",
+     "z": 0.0848,
+     "z_err": null,
+     "mu": 38.0071,
+     "cosmology": "Planck18",
+     "source": ""
+    },
+    "counterpart_id": null,
+    "ok": false,
+    "code": "TL_NO_COUNTERPART",
+    "message": "该模板在库内没有对应源，Δμ 无对照（不是 0）"
+   },
+   "state": "fresh",
+   "stale_because": {
+    "engine_inputs": [],
+    "catalog_rows": null,
+    "filter_vendor": null
+   },
+   "deleted": null
+  },
+  "ep250108a": {
+   "origin": "catalog-derived",
+   "transient_id": null,
+   "label": "EP250108a (X-ray flashed optical transient, blue and fast)",
+   "created_at": "2026-09-27T16:28:31Z",
+   "created_by": "tmplib-p0-init",
+   "rowset": null,
+   "declarations": [],
+   "csv_sha256": "f14f1baadebf5d0e7f7f8d7a7e8bab93fa676811f267350d4c29776d1b382595",
+   "inputs_sha256": {
+    "manifest": "875ae6aee7c4e0850315331f41afe0d13b4ab63427e71475f8d0ba54caffe8b7",
+    "photometry": "f14f1baadebf5d0e7f7f8d7a7e8bab93fa676811f267350d4c29776d1b382595",
+    "filter_index": "25ada9ddd278dd3e79e49f3891f865f2d379ef3bc1c800d37ddafc2951f15350",
+    "filter_curves": "fb4353b60a93795e2d589587dc371d586826df3455c9548eefc76f0da577fe89",
+    "extinction": "e0dfec49f9c6414be811ee3f2d29663e84b8ebd5f0bbe3747ffb31d1cac07431",
+    "code": "d2659ab2c4d164e01a6e28d8c699f4981891e6082024bb653e34556ef3d9a522"
+   },
+   "rows_sha256": "9e014bbae9432d5849ad316d79d9c877317e1474cc031ce6a1fcee7ece76645c",
+   "row_ledger": {
+    "total": 328,
+    "kept": 309,
+    "csv_rows": 312,
+    "rejected": {
+     "nonmag": 2,
+     "unmapped_band": 0,
+     "band_deselected": 0,
+     "gext_missing": 0,
+     "mag_system_missing": 14,
+     "missing_value": 0,
+     "upperlimit": 3,
+     "discard": 0
+    }
+   },
+   "in_domain": {
+    "total": 298,
+    "answered": 245,
+    "by_band": {
+     "B": {
+      "n": 7,
+      "ok": 7,
+      "reason": null,
+      "reasons": {}
+     },
+     "H": {
+      "n": 1,
+      "ok": 0,
+      "reason": "not-on-surface",
+      "reasons": {
+       "not-on-surface": 1
+      }
+     },
+     "I": {
+      "n": 9,
+      "ok": 0,
+      "reason": "not-on-surface",
+      "reasons": {
+       "not-on-surface": 9
+      }
+     },
+     "J": {
+      "n": 1,
+      "ok": 0,
+      "reason": "not-on-surface",
+      "reasons": {
+       "not-on-surface": 1
+      }
+     },
+     "Mephisto-g": {
+      "n": 26,
+      "ok": 25,
+      "reason": "out-of-t_valid",
+      "reasons": {
+       "out-of-t_valid": 1
+      }
+     },
+     "Mephisto-i": {
+      "n": 10,
+      "ok": 10,
+      "reason": null,
+      "reasons": {}
+     },
+     "Mephisto-r": {
+      "n": 25,
+      "ok": 25,
+      "reason": null,
+      "reasons": {}
+     },
+     "Mephisto-u": {
+      "n": 4,
+      "ok": 4,
+      "reason": null,
+      "reasons": {}
+     },
+     "Mephisto-v": {
+      "n": 4,
+      "ok": 4,
+      "reason": null,
+      "reasons": {}
+     },
+     "R": {
+      "n": 12,
+      "ok": 12,
+      "reason": null,
+      "reasons": {}
+     },
+     "V": {
+      "n": 7,
+      "ok": 7,
+      "reason": null,
+      "reasons": {}
+     },
+     "g": {
+      "n": 58,
+      "ok": 58,
+      "reason": null,
+      "reasons": {}
+     },
+     "i": {
+      "n": 47,
+      "ok": 36,
+      "reason": "not-on-surface",
+      "reasons": {
+       "not-on-surface": 11
+      }
+     },
+     "q": {
+      "n": 2,
+      "ok": 2,
+      "reason": null,
+      "reasons": {}
+     },
+     "r": {
+      "n": 64,
+      "ok": 55,
+      "reason": "not-on-surface",
+      "reasons": {
+       "not-on-surface": 9
+      }
+     },
+     "uvot-u": {
+      "n": 2,
+      "ok": 0,
+      "reason": "not-on-surface",
+      "reasons": {
+       "not-on-surface": 2
+      }
+     },
+     "uvot-uvw1": {
+      "n": 1,
+      "ok": 0,
+      "reason": "not-on-surface",
+      "reasons": {
+       "not-on-surface": 1
+      }
+     },
+     "uvot-uvw2": {
+      "n": 1,
+      "ok": 0,
+      "reason": "not-on-surface",
+      "reasons": {
+       "not-on-surface": 1
+      }
+     },
+     "z": {
+      "n": 17,
+      "ok": 0,
+      "reason": "not-on-surface",
+      "reasons": {
+       "not-on-surface": 17
+      }
+     }
+    }
+   },
+   "mu": {
+    "engine": 39.7125,
+    "engine_distance": {
+     "d_L_Mpc": 875.9727525070398,
+     "d_L_err_Mpc": null,
+     "kind": "cosmological",
+     "z": 0.17556209291581526,
+     "z_err": 0.002,
+     "mu": 39.7125,
+     "cosmology": "Planck18",
+     "source": ""
+    },
+    "counterpart_id": "EP250108a",
+    "ok": true,
+    "catalog": 39.718,
+    "catalog_source": "transients.gext_distmod",
+    "catalog_redshift": 0.176,
+    "delta": -0.0055,
+    "cause": "口径项",
+    "detail": "宇宙学距离口径（350 km/s 本征速度项 + CMB 参考系，z_cmb=0.1755621）",
+    "secondary": []
+   },
+   "state": "fresh",
+   "stale_because": {
+    "engine_inputs": [],
+    "catalog_rows": null,
+    "filter_vendor": null
+   },
+   "deleted": null,
+   "extract": {
+    "transient_id": "EP250108a",
+    "rowset": "raw",
+    "null_system_policy": "drop",
+    "declarations": [],
+    "bands": null
+   }
+  },
+  "ep260321a": {
+   "origin": "shipped",
+   "transient_id": null,
+   "label": "EP 260321a / SN 2026gzf (archetypal thermal X-ray shock breakout in SDSS J095942.88+002506.2)",
+   "created_at": "2026-09-27T16:28:31Z",
+   "created_by": "tmplib-p0-init",
+   "rowset": null,
+   "declarations": [],
+   "csv_sha256": "096210fa227d0811742693f5bfadfd0e3a6798d2496980412eb1a4f7103a6c1f",
+   "inputs_sha256": {
+    "manifest": "9abc25f7d46a970baf69fdc58ea7ac90f9c9cb2480613cd989809a2a4491f9ea",
+    "photometry": "096210fa227d0811742693f5bfadfd0e3a6798d2496980412eb1a4f7103a6c1f",
+    "filter_index": "25ada9ddd278dd3e79e49f3891f865f2d379ef3bc1c800d37ddafc2951f15350",
+    "filter_curves": "fb4353b60a93795e2d589587dc371d586826df3455c9548eefc76f0da577fe89",
+    "extinction": "e0dfec49f9c6414be811ee3f2d29663e84b8ebd5f0bbe3747ffb31d1cac07431",
+    "code": "d2659ab2c4d164e01a6e28d8c699f4981891e6082024bb653e34556ef3d9a522"
+   },
+   "rows_sha256": null,
+   "row_ledger": null,
+   "in_domain": {
+    "total": 531,
+    "answered": 528,
+    "by_band": {
+     "B": {
+      "n": 14,
+      "ok": 14,
+      "reason": null,
+      "reasons": {}
+     },
+     "I": {
+      "n": 15,
+      "ok": 15,
+      "reason": null,
+      "reasons": {}
+     },
+     "J": {
+      "n": 11,
+      "ok": 11,
+      "reason": null,
+      "reasons": {}
+     },
+     "Mephisto-g": {
+      "n": 17,
+      "ok": 17,
+      "reason": null,
+      "reasons": {}
+     },
+     "Mephisto-i": {
+      "n": 13,
+      "ok": 13,
+      "reason": null,
+      "reasons": {}
+     },
+     "Mephisto-r": {
+      "n": 14,
+      "ok": 14,
+      "reason": null,
+      "reasons": {}
+     },
+     "Mephisto-u": {
+      "n": 8,
+      "ok": 8,
+      "reason": null,
+      "reasons": {}
+     },
+     "Mephisto-v": {
+      "n": 11,
+      "ok": 11,
+      "reason": null,
+      "reasons": {}
+     },
+     "Mephisto-z": {
+      "n": 8,
+      "ok": 8,
+      "reason": null,
+      "reasons": {}
+     },
+     "R": {
+      "n": 27,
+      "ok": 26,
+      "reason": "out-of-t_valid",
+      "reasons": {
+       "out-of-t_valid": 1
+      }
+     },
+     "V": {
+      "n": 14,
+      "ok": 14,
+      "reason": null,
+      "reasons": {}
+     },
+     "g": {
+      "n": 128,
+      "ok": 127,
+      "reason": "out-of-t_valid",
+      "reasons": {
+       "out-of-t_valid": 1
+      }
+     },
+     "i": {
+      "n": 94,
+      "ok": 94,
+      "reason": null,
+      "reasons": {}
+     },
+     "r": {
+      "n": 135,
+      "ok": 134,
+      "reason": "not-on-surface",
+      "reasons": {
+       "not-on-surface": 1
+      }
+     },
+     "u": {
+      "n": 6,
+      "ok": 6,
+      "reason": null,
+      "reasons": {}
+     },
+     "z": {
+      "n": 16,
+      "ok": 16,
+      "reason": null,
+      "reasons": {}
+     }
+    }
+   },
+   "mu": {
+    "engine": 35.9711,
+    "engine_distance": {
+     "d_L_Mpc": 156.391009206534,
+     "d_L_err_Mpc": null,
+     "kind": "cosmological",
+     "z": 0.0344,
+     "z_err": null,
+     "mu": 35.9711,
+     "cosmology": "Planck18",
+     "source": ""
+    },
+    "counterpart_id": "EP260321a",
+    "ok": true,
+    "catalog": 35.965,
+    "catalog_source": "transients.gext_distmod",
+    "catalog_redshift": 0.0343,
+    "delta": 0.0061,
+    "cause": "z 值不同",
+    "detail": "模板 z=0.0344 vs 库 z=0.0343（Planck18.distmod 差 0.0065 mag）",
+    "secondary": [
+     {
+      "cause": "口径项",
+      "detail": "宇宙学距离口径（350 km/s 本征速度项）"
+     }
+    ]
+   },
+   "state": "fresh",
+   "stale_because": {
+    "engine_inputs": [],
+    "catalog_rows": null,
+    "filter_vendor": null
+   },
+   "deleted": null
+  },
+  "sn1998bw": {
+   "origin": "shipped",
+   "transient_id": null,
+   "label": "SN 1998bw / GRB 980425 (broad-lined Ic SNe, nearby)",
+   "created_at": "2026-09-27T16:28:31Z",
+   "created_by": "tmplib-p0-init",
+   "rowset": null,
+   "declarations": [],
+   "csv_sha256": "8496d5c6d6aba359c7eb819fcbd4c7c1ce59e382724fd5f8c29073aabd591208",
+   "inputs_sha256": {
+    "manifest": "2b67d80191bb3d481dd7a2e093671b59464292325e5e4422c23b919e4b4120c3",
+    "photometry": "8496d5c6d6aba359c7eb819fcbd4c7c1ce59e382724fd5f8c29073aabd591208",
+    "filter_index": "25ada9ddd278dd3e79e49f3891f865f2d379ef3bc1c800d37ddafc2951f15350",
+    "filter_curves": "fb4353b60a93795e2d589587dc371d586826df3455c9548eefc76f0da577fe89",
+    "extinction": "e0dfec49f9c6414be811ee3f2d29663e84b8ebd5f0bbe3747ffb31d1cac07431",
+    "code": "d2659ab2c4d164e01a6e28d8c699f4981891e6082024bb653e34556ef3d9a522"
+   },
+   "rows_sha256": null,
+   "row_ledger": null,
+   "in_domain": {
+    "total": 2059,
+    "answered": 2059,
+    "by_band": {
+     "B": {
+      "n": 495,
+      "ok": 495,
+      "reason": null,
+      "reasons": {}
+     },
+     "I": {
+      "n": 495,
+      "ok": 495,
+      "reason": null,
+      "reasons": {}
+     },
+     "R": {
+      "n": 495,
+      "ok": 495,
+      "reason": null,
+      "reasons": {}
+     },
+     "U": {
+      "n": 79,
+      "ok": 79,
+      "reason": null,
+      "reasons": {}
+     },
+     "V": {
+      "n": 495,
+      "ok": 495,
+      "reason": null,
+      "reasons": {}
+     }
+    }
+   },
+   "mu": {
+    "engine": 32.8585,
+    "engine_distance": {
+     "d_L_Mpc": 37.3,
+     "d_L_err_Mpc": 2.6,
+     "kind": "redshift-velocity-field",
+     "z": 0.0087,
+     "z_err": null,
+     "mu": 32.8585,
+     "cosmology": null,
+     "source": "The kind is `redshift-velocity-field` and not `measured`, which is the whole content of this paragraph.  Read off Clocchiatti et al. 2011, AJ 141, 163, DOI 10.1088/0004-6256/141/5/163, which is the publishing source of this table (see `provenance`): \"The distance to ESO 184-G082 was taken to be 37.3 +- 2.6 Mpc, as computed by the NED database from the redshift measured by Foley et al. 2006, a Hubble constant of 74.2 km/s/Mpc (Riess et al. 2009), and the model of the local velocity field given by Mould et al. 2000.\"  So this is a redshift-derived distance with a velocity-field correction, quoted with its error -- which is what makes the distance term of the error budget real rather than zero (2.6/37.3 = 7.0 % in fractional distance, i.e. 0.151 mag of distance modulus).  That 7 % is independently confirmed inside the same paper: both flux columns of its Table 3 carry the footnote \"Uncertainty does not include the ~7 % uncertainty in the distance\", which is the same 2.6/37.3 and the reason a distance error has to travel with the distance.  The host is the one this paper names, ESO 184-G82; the two catalogue strings v1 carried for it (ES024014.1-251413, E186-G210) were not reconciled against a catalogue in this build, so they are not repeated here."
+    },
+    "counterpart_id": "GRB980425A",
+    "ok": true,
+    "catalog": 32.894,
+    "catalog_source": "transients.gext_distmod",
+    "catalog_redshift": 0.0085,
+    "delta": -0.0355,
+    "cause": "距离来源不同",
+    "detail": "引擎 distance.kind=redshift-velocity-field（d_L=37.30 Mpc）vs 库 gext_distmod=Planck18.distmod(z)（反解 37.91 Mpc）",
+    "secondary": [
+     {
+      "cause": "z 值不同",
+      "detail": "模板 z=0.0087 vs 库 z=0.0085（Planck18.distmod 差 0.0508 mag）"
+     }
+    ]
+   },
+   "state": "fresh",
+   "stale_because": {
+    "engine_inputs": [],
+    "catalog_rows": null,
+    "filter_vendor": null
+   },
+   "deleted": null
+  },
+  "sn2002ap": {
+   "origin": "catalog-derived",
+   "transient_id": null,
+   "label": "SN 2002ap (type Ic-BL / hypernova in M74)",
+   "created_at": "2026-09-27T16:28:31Z",
+   "created_by": "tmplib-p0-init",
+   "rowset": null,
+   "declarations": [],
+   "csv_sha256": "75974e5a8d4637fbbe79a89c326cd7d1b879ef667b96efd7dc22e1dfccbc5396",
+   "inputs_sha256": {
+    "manifest": "ed9007a3c13c6108f253c500b8826e50062bdb9ccaaf98e62ba9335cba33dcac",
+    "photometry": "75974e5a8d4637fbbe79a89c326cd7d1b879ef667b96efd7dc22e1dfccbc5396",
+    "filter_index": "25ada9ddd278dd3e79e49f3891f865f2d379ef3bc1c800d37ddafc2951f15350",
+    "filter_curves": "fb4353b60a93795e2d589587dc371d586826df3455c9548eefc76f0da577fe89",
+    "extinction": "e0dfec49f9c6414be811ee3f2d29663e84b8ebd5f0bbe3747ffb31d1cac07431",
+    "code": "d2659ab2c4d164e01a6e28d8c699f4981891e6082024bb653e34556ef3d9a522"
+   },
+   "rows_sha256": "efd760f49e8c5ddec59364c76f7a38059557143daa0aa1675c5cb5a77f741467",
+   "row_ledger": {
+    "total": 6,
+    "kept": 0,
+    "csv_rows": 0,
+    "rejected": {
+     "nonmag": 1,
+     "unmapped_band": 0,
+     "band_deselected": 0,
+     "gext_missing": 0,
+     "mag_system_missing": 5,
+     "missing_value": 0,
+     "upperlimit": 0,
+     "discard": 0
+    }
+   },
+   "in_domain": {
+    "total": 913,
+    "answered": 912,
+    "by_band": {
+     "B": {
+      "n": 160,
+      "ok": 160,
+      "reason": null,
+      "reasons": {}
+     },
+     "I": {
+      "n": 172,
+      "ok": 172,
+      "reason": null,
+      "reasons": {}
+     },
+     "R": {
+      "n": 259,
+      "ok": 259,
+      "reason": null,
+      "reasons": {}
+     },
+     "U": {
+      "n": 69,
+      "ok": 69,
+      "reason": null,
+      "reasons": {}
+     },
+     "V": {
+      "n": 253,
+      "ok": 252,
+      "reason": "out-of-t_valid",
+      "reasons": {
+       "out-of-t_valid": 1
+      }
+     }
+    }
+   },
+   "mu": {
+    "engine": 30.24,
+    "engine_distance": {
+     "d_L_Mpc": 11.168632477805588,
+     "d_L_err_Mpc": 2.417372305337284,
+     "kind": "measured-secondary",
+     "z": 0.0022016,
+     "z_err": null,
+     "mu": 30.24,
+     "cosmology": null,
+     "source": "The kind is `measured-secondary` and not `measured`, and the difference is not cosmetic: `measured` means a primary distance indicator in the vocabulary `snredshift.distance` defines (TRGB, Cepheids, RR Lyrae, SBF, the fundamental plane, a standard siren), and a Tully-Fisher modulus is calibrated against those rather than independent of them, so its calibration uncertainty is already inside the quoted error.  No Cepheid or TRGB determination for M74 could be found in this round, so this is the best available *and* a secondary one; a caller who needs only primary determinations should filter on `kind`. Gal-Yam et al. 2002, MNRAS 332, L73, DOI 10.1046/j.1365-8711.2002.05535.x: \"Tully (1988), mu = 30.24 for H0 = 65\" -- a distance modulus for M74 adopted verbatim from that line.  mu_err is deliberately NOT a statistical error: half the gap to the other published modulus for this host -- GCN 1238 (Berger et al.) writes \"Given the distance modulus of M74 of 29.3\" -- so mu_err = (30.24 - 29.30)/2 = 0.47, a declared spread between two literature values (11.2 Mpc against 7.2 Mpc) rather than a sigma, and it is documented as such so no reader mistakes it for one.  The cosmological branch is not an option here and needs no allow_low_z flag: at z = 0.0022 the peculiar-velocity guard (0.02) refuses it outright, which is the guard doing its job -- 660 km/s of host/halo motion is not a Hubble-flow measurement, and a cosmological distance at this redshift would be the model pretending to be data."
+    },
+    "counterpart_id": "SN2002ap",
+    "ok": true,
+    "catalog": 29.948,
+    "catalog_source": "transients.gext_distmod",
+    "catalog_redshift": 0.0022,
+    "delta": 0.292,
+    "cause": "Distance sources differ",
+    "detail": "Engine distance.kind=measured-secondary (d_L=11.17 Mpc) vs database gext_distmod=Planck18.distmod(z) (inverted to 9.76 Mpc)",
+    "secondary": [
+     {
+      "cause": "z values differ",
+      "detail": "Template z=0.0022016 vs database z=0.0022 (Planck18.distmod differs by 0.0016 mag)"
+     },
+     {
+      "cause": "Reference-frame term",
+      "detail": "CMB reference-frame correction: z_cmb − z_helio = -0.000993"
+     }
+    ],
+    "alert": "CA-13"
+   },
+   "state": "fresh",
+   "stale_because": {
+    "engine_inputs": [],
+    "catalog_rows": null,
+    "filter_vendor": null
+   },
+   "deleted": null,
+   "extract": {
+    "transient_id": "SN2002ap",
+    "rowset": "raw",
+    "null_system_policy": "drop",
+    "declarations": [],
+    "bands": null
+   }
+  },
+  "sn2006aj": {
+   "origin": "catalog-derived",
+   "transient_id": null,
+   "label": "SN 2006aj / GRB 060218 (type Ic-BL associated with a low-luminosity GRB)",
+   "created_at": "2026-09-27T16:28:31Z",
+   "created_by": "tmplib-p0-init",
+   "rowset": null,
+   "declarations": [],
+   "csv_sha256": "c198dbc3954ec34966d24d0391050dc79b419aa8a7809e45294035d69ea5d758",
+   "inputs_sha256": {
+    "manifest": "55add157627633df0c8356972702a2b811a088584f97ecfec1de7213e797c995",
+    "photometry": "c198dbc3954ec34966d24d0391050dc79b419aa8a7809e45294035d69ea5d758",
+    "filter_index": "25ada9ddd278dd3e79e49f3891f865f2d379ef3bc1c800d37ddafc2951f15350",
+    "filter_curves": "fb4353b60a93795e2d589587dc371d586826df3455c9548eefc76f0da577fe89",
+    "extinction": "e0dfec49f9c6414be811ee3f2d29663e84b8ebd5f0bbe3747ffb31d1cac07431",
+    "code": "d2659ab2c4d164e01a6e28d8c699f4981891e6082024bb653e34556ef3d9a522"
+   },
+   "rows_sha256": "7032e485f6d7bfdc3f11c477834aae9f1eee3a8e56ee1795056e693c4b1b863e",
+   "row_ledger": {
+    "total": 5373,
+    "kept": 1286,
+    "csv_rows": 1345,
+    "rejected": {
+     "nonmag": 3996,
+     "unmapped_band": 0,
+     "band_deselected": 0,
+     "gext_missing": 0,
+     "mag_system_missing": 32,
+     "missing_value": 0,
+     "upperlimit": 33,
+     "discard": 26
+    }
+   },
+   "in_domain": {
+    "total": 424,
+    "answered": 420,
+    "by_band": {
+     "B": {
+      "n": 88,
+      "ok": 87,
+      "reason": "out-of-t_valid",
+      "reasons": {
+       "out-of-t_valid": 1
+      }
+     },
+     "H": {
+      "n": 6,
+      "ok": 6,
+      "reason": null,
+      "reasons": {}
+     },
+     "J": {
+      "n": 6,
+      "ok": 6,
+      "reason": null,
+      "reasons": {}
+     },
+     "Ks": {
+      "n": 5,
+      "ok": 5,
+      "reason": null,
+      "reasons": {}
+     },
+     "U": {
+      "n": 62,
+      "ok": 62,
+      "reason": null,
+      "reasons": {}
+     },
+     "V": {
+      "n": 83,
+      "ok": 83,
+      "reason": null,
+      "reasons": {}
+     },
+     "i": {
+      "n": 21,
+      "ok": 20,
+      "reason": "out-of-t_valid",
+      "reasons": {
+       "out-of-t_valid": 1
+      }
+     },
+     "r": {
+      "n": 22,
+      "ok": 22,
+      "reason": null,
+      "reasons": {}
+     },
+     "uvot-uvm2": {
+      "n": 40,
+      "ok": 39,
+      "reason": "not-on-surface",
+      "reasons": {
+       "not-on-surface": 1
+      }
+     },
+     "uvot-uvw1": {
+      "n": 36,
+      "ok": 36,
+      "reason": null,
+      "reasons": {}
+     },
+     "uvot-uvw2": {
+      "n": 55,
+      "ok": 54,
+      "reason": "not-on-surface",
+      "reasons": {
+       "not-on-surface": 1
+      }
+     }
+    }
+   },
+   "mu": {
+    "engine": 35.8444,
+    "engine_distance": {
+     "d_L_Mpc": 147.53051958814962,
+     "d_L_err_Mpc": null,
+     "kind": "cosmological",
+     "z": 0.032496132616115725,
+     "z_err": null,
+     "mu": 35.8444,
+     "cosmology": "Planck18",
+     "source": ""
+    },
+    "counterpart_id": "GRB060218A",
+    "ok": true,
+    "catalog": 35.885,
+    "catalog_source": "transients.gext_distmod",
+    "catalog_redshift": 0.0331,
+    "delta": -0.0406,
+    "cause": "口径项",
+    "detail": "宇宙学距离口径（350 km/s 本征速度项 + CMB 参考系，z_cmb=0.0324961）",
+    "secondary": []
+   },
+   "state": "fresh",
+   "stale_because": {
+    "engine_inputs": [],
+    "catalog_rows": null,
+    "filter_vendor": null
+   },
+   "deleted": null,
+   "extract": {
+    "transient_id": "GRB060218A",
+    "rowset": "raw",
+    "null_system_policy": "drop",
+    "declarations": [],
+    "bands": null
+   }
+  },
+  "sn2010bh": {
+   "origin": "shipped",
+   "transient_id": null,
+   "label": "SN 2010bh / XRF 100316D (Ic-BL supernova with a nearby X-ray flash)",
+   "created_at": "2026-09-27T16:28:31Z",
+   "created_by": "tmplib-p0-init",
+   "rowset": null,
+   "declarations": [],
+   "csv_sha256": "15da5491836e884861dfec9ee8388f22eaa02723705b122465b9778a060f2c35",
+   "inputs_sha256": {
+    "manifest": "55024a0eb981c626bdf7f5f85697ddef2c22e1c1e1acdd15d70ed9b789c17ab0",
+    "photometry": "15da5491836e884861dfec9ee8388f22eaa02723705b122465b9778a060f2c35",
+    "filter_index": "25ada9ddd278dd3e79e49f3891f865f2d379ef3bc1c800d37ddafc2951f15350",
+    "filter_curves": "fb4353b60a93795e2d589587dc371d586826df3455c9548eefc76f0da577fe89",
+    "extinction": "e0dfec49f9c6414be811ee3f2d29663e84b8ebd5f0bbe3747ffb31d1cac07431",
+    "code": "d2659ab2c4d164e01a6e28d8c699f4981891e6082024bb653e34556ef3d9a522"
+   },
+   "rows_sha256": null,
+   "row_ledger": null,
+   "in_domain": {
+    "total": 69,
+    "answered": 67,
+    "by_band": {
+     "B": {
+      "n": 14,
+      "ok": 14,
+      "reason": null,
+      "reasons": {}
+     },
+     "Rc": {
+      "n": 25,
+      "ok": 23,
+      "reason": "out-of-t_valid",
+      "reasons": {
+       "out-of-t_valid": 2
+      }
+     },
+     "V": {
+      "n": 11,
+      "ok": 11,
+      "reason": null,
+      "reasons": {}
+     },
+     "i": {
+      "n": 16,
+      "ok": 16,
+      "reason": null,
+      "reasons": {}
+     },
+     "z": {
+      "n": 3,
+      "ok": 3,
+      "reason": null,
+      "reasons": {}
+     }
+    }
+   },
+   "mu": {
+    "engine": 37.1846,
+    "engine_distance": {
+     "d_L_Mpc": 273.47330069552254,
+     "d_L_err_Mpc": null,
+     "kind": "cosmological",
+     "z": 0.0591,
+     "z_err": 0.0001,
+     "mu": 37.1846,
+     "cosmology": "Planck18",
+     "source": ""
+    },
+    "counterpart_id": "GRB100316D",
+    "ok": true,
+    "catalog": 37.219,
+    "catalog_source": "transients.gext_distmod",
+    "catalog_redshift": 0.06,
+    "delta": -0.0344,
+    "cause": "z 值不同",
+    "detail": "模板 z=0.0591 vs 库 z=0.06（Planck18.distmod 差 -0.0342 mag）",
+    "secondary": [
+     {
+      "cause": "口径项",
+      "detail": "宇宙学距离口径（350 km/s 本征速度项）"
+     }
+    ]
+   },
+   "state": "fresh",
+   "stale_because": {
+    "engine_inputs": [],
+    "catalog_rows": null,
+    "filter_vendor": null
+   },
+   "deleted": null
+  }
+ }
+}

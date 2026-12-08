@@ -1,0 +1,187 @@
+{
+  "transient_id": "GRB080319B",
+  "alias": [
+    "GRB 080319B",
+    "BAT 306757",
+    "Swift 306757"
+  ],
+  "ra": 217.920808,
+  "dec": 36.3024,
+  "T0": "2008-03-19T06:12:49.250280Z",
+  "T0_ref": "Swift/BAT 官方目录（external/swift_bat，BAT#306757，trigger_time=2008-03-19T06:12:49.250280Z；external/swift_grb 同值）；GCN 7427 整秒 06:12:49 UT 互证。旧值 2008-03-19T06:12:50.339Z 为 Konus-Wind 触发时刻（GCN 7482：T0=22370.339 s UT），被 ETL 误作标准 T0",
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Swift/BAT",
+  "redshift": 0.937,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 0.02,
+  "pos_ref": "Tanvir+2010 (ApJ 725, 625) §2：OT 相对两颗 SDSS 星的天测位 R.A.=14:31:40.994, decl.=+36:18:08.64 (J2000)，每坐标误差 0.02″（VoR 原文实查）",
+  "redshift_type": "spec",
+  "redshift_ref": "GCN 7444",
+  "comment": "定位：旧值 ra=217.925, dec=36.3（MPE Greiner 目录粗位，ETL 沿用）留作备查；现值取 Tanvir+2010（ApJ 725, 625，VoR §2）发表的光学对应体天测位 R.A.=14:31:40.994, decl.=+36:18:08.64 (J2000)，误差每坐标 0.02″（来源未标注置信水平，pos_error_confidence 留空，未沿用 XRT 90% 口径）。参考值并列：GCN 7449 XRT enhanced 217.92113,+36.30269（1.4\"，90%）；GCN 7428 UVOT 14:31:40.98,+36:18:08.8（0.5\"，90%）；Roming+2017 UVOTGRB 目录 217.92084,+36.302444（POS_ERR=0.5\"）；GCN 7506 VLA 射电对应体 14:31:41.01±0.05s, +36:18:09.7±0.4\"。Bloom+2009/Wozniak+2009/Racusin+2008 正文均未给出 OT 绝对天测位。T0：改动的行级时间轴处理——各文献块的 time 均以 BAT 触发为纪元（Bloom+2009 各表脚注 \"measured from the Swift trigger (UTC 06:12:49)\"、Wozniak+2009 正文 t0=BAT 触发、Cenko+2009 表脚注 \"Time from mid-point of exposure to Swift-BAT trigger\"、Pandey+2009 正文 T0=06:12:49、UVOTGRB noc-db 与 GRBSN webtool 各文件），故全表保 time、重算 mjd:=T0+time（11 位小数）；2126 行 10keV（Swift Burst Analyser，BAT 纪元）同样保 time 重算 mjd，其余列一律未动。sub_tag：t90=124.86±3.10 s（Swift/BAT 目录 external/swift_bat），按目录 t90 判 lgrb（GCN 7462 只给下限>50 s，取目录终值）。redshift：z=0.937 光谱（VLT/UVES MgII 系统，GCN 7444；FeII 细节线证认 GCN 7451；GCN 7499 为引用该 z 的 XRT 谱分析，非红移出处）。alias 证据串：GRB 080319B ← GCN 7427 原文用名；BAT 306757 ← external/swift_bat name_alt（官方目录）；Swift 306757 ← external/swift_grb name_alt。光变：4641 行 = 2126 行 10keV（X 射线，未审、不参与去重，仅随 T0 保 time 重算 mjd）+ 2515 行光学/UV/红外/射电。后者经 GRBSN webtool 快照（17 文件 1284 行）与 Dainotti+2024 目录（1675 行）双路转录，重复 304 行 discard=y；noc-db 归一化伪星等 102 行 discard=y；GCN 转引/勘误重复与错值行及 Cenko+2010 95 GHz 同观测 webtool 形式值行 discard=y。检索留证（2026-12-04）：仓内 gcn/archive 全文检索命中含 080319B 通告 66 篇（其中约 40 篇含测光/流量数值，已逐行核对；GCN 7445 的 t=−11 s Pi 上限与 GCN 7461 的 V~8.6 两行为补录）；external/rssgrbag 无该源射电光变记录；external/grbsn_webtool/SourceData/GRB080319B 覆盖情况如上；external/uvot_grb（Roming+2017）196 行经 noc-db FITS 逐值核对。抽核（巨源标准）：Bloom+2009 Table 1/2/3/4/5/6/7/8、Wozniak+2009 Table 2（110 行 343 值全表比对）、Pandey+2009 Table 1/2、Cenko+2009 Table 1（g 波段 3 行按原文更正：库内 Dainotti 转录混入他暴值）、Tanvir+2010 Table 1（25 行全表比对）、UVOTGRB noc-db（196 行逐值）均通过；Dainotti+2024 转录为舍入值（时间 0.1 h 级粗化、星等 2 位小数），保留行的 reference 已改指原始文献。Racusin+2008 Nature SI 无测光数值表（见 audit/unverified.tsv 与 PR 待决①）。",
+  "sub_tag": [
+    "lgrb"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "params": {
+      "alpha": {
+        "err": [
+          0.01939000000000002,
+          0.019299999999999873
+        ],
+        "src": "swift_bat",
+        "v": -1.03879
+      },
+      "e_gamma": {
+        "err": 122000000000000000000000000000000000000000000000000,
+        "src": "konus_wind",
+        "v": 2781000000000000000000000000000000000000000000000000
+      },
+      "eiso": {
+        "err": 19000000000000000000000000000000000000000000000000000,
+        "src": "konus_wind",
+        "v": 1567000000000000000000000000000000000000000000000000000
+      },
+      "ep_rest": {
+        "err": [
+          17.433,
+          17.433
+        ],
+        "src": "konus_wind",
+        "v": 1262.924
+      },
+      "epeak_obs": {
+        "err": [
+          9.0,
+          9.0
+        ],
+        "src": "konus_wind",
+        "v": 652.0
+      },
+      "grb_type": {
+        "src": "minaev2020",
+        "v": "II"
+      },
+      "lp_iso": {
+        "err": 5099999999999999400000000000000000000000000000000000,
+        "src": "konus_wind",
+        "v": 118300000000000000000000000000000000000000000000000000
+      },
+      "t90_obs": {
+        "err": 3.095269,
+        "src": "swift_bat",
+        "v": 124.86
+      },
+      "t90_rest": {
+        "err": 1.59797057305111,
+        "src": "swift_bat",
+        "v": 64.46050593701601
+      },
+      "tlag_rest": {
+        "err": 0.0690862157976252,
+        "src": "konus_wind",
+        "v": 1.2882292204439856
+      },
+      "variability": {
+        "err": 0.001,
+        "src": "guidorzi2025",
+        "v": 0.103
+      }
+    },
+    "params_computed": "2026-11-04",
+    "audit": {
+      "status": "reviewed",
+      "auditor": "Rusty-Harpoon@Zcode(A)",
+      "date": "2026-12-04"
+    }
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2008Natur.455..183R,\n       author = {{Racusin}, J.~L. and {Karpov}, S.~V. and {Sokolowski}, M. and {Granot}, J. and {Wu}, X.~F. and {Pal'Shin}, V. and {Covino}, S. and {van der Horst}, A.~J. and {Oates}, S.~R. and {Schady}, P. and {Smith}, R.~J. and {Cummings}, J. and {Starling}, R.~L.~C. and {Piotrowski}, L.~W. and {Zhang}, B. and {Evans}, P.~A. and {Holland}, S.~T. and {Malek}, K. and {Page}, M.~T. and {Vetere}, L. and {Margutti}, R. and {Guidorzi}, C. and {Kamble}, A.~P. and {Curran}, P.~A. and {Beardmore}, A. and {Kouveliotou}, C. and {Mankiewicz}, L. and {Melandri}, A. and {O'Brien}, P.~T. and {Page}, K.~L. and {Piran}, T. and {Tanvir}, N.~R. and {Wrochna}, G. and {Aptekar}, R.~L. and {Barthelmy}, S. and {Bartolini}, C. and {Beskin}, G.~M. and {Bondar}, S. and {Bremer}, M. and {Campana}, S. and {Castro-Tirado}, A. and {Cucchiara}, A. and {Cwiok}, M. and {D'Avanzo}, P. and {D'Elia}, V. and {Della Valle}, M. and {de Ugarte Postigo}, A. and {Dominik}, W. and {Falcone}, A. and {Fiore}, F. and {Fox}, D.~B. and {Frederiks}, D.~D. and {Fruchter}, A.~S. and {Fugazza}, D. and {Garrett}, M.~A. and {Gehrels}, N. and {Golenetskii}, S. and {Gomboc}, A. and {Gorosabel}, J. and {Greco}, G. and {Guarnieri}, A. and {Immler}, S. and {Jelinek}, M. and {Kasprowicz}, G. and {La Parola}, V. and {Levan}, A.~J. and {Mangano}, V. and {Mazets}, E.~P. and {Molinari}, E. and {Moretti}, A. and {Nawrocki}, K. and {Oleynik}, P.~P. and {Osborne}, J.~P. and {Pagani}, C. and {Pandey}, S.~B. and {Paragi}, Z. and {Perri}, M. and {Piccioni}, A. and {Ramirez-Ruiz}, E. and {Roming}, P.~W.~A. and {Steele}, I.~A. and {Strom}, R.~G. and {Testa}, V. and {Tosti}, G. and {Ulanov}, M.~V. and {Wiersema}, K. and {Wijers}, R.~A.~M.~J. and {Winters}, J.~M. and {Zarnecki}, A.~F. and {Zerbi}, F. and {M{\\'e}sz{\\'a}ros}, P. and {Chincarini}, G. and {Burrows}, D.~N.},\n        title = \"{Broadband observations of the naked-eye {\\ensuremath{\\gamma}}-ray burst GRB080319B}\",\n      journal = {\\nat},\n     keywords = {Astrophysics},\n         year = 2008,\n        month = sep,\n       volume = {455},\n       number = {7210},\n        pages = {183-188},\n          doi = {10.1038/nature07270},\narchivePrefix = {arXiv},\n       eprint = {0805.1557},\n primaryClass = {astro-ph},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2008Natur.455..183R},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Racusin+2008",
+      "source": "bot",
+      "title": "Broadband observations of the naked-eye gamma-ray burst GRB080319B",
+      "url": "https://ui.adsabs.harvard.edu/abs/2008Natur.455..183R"
+    },
+    {
+      "bibtex": "@ARTICLE{2009ApJ...691..495W,\n       author = {{Wo{\\'z}niak}, P.~R. and {Vestrand}, W.~T. and {Panaitescu}, A.~D. and {Wren}, J.~A. and {Davis}, H.~R. and {White}, R.~R.},\n        title = \"{Gamma-Ray Burst at the Extreme: ``The Naked-Eye Burst'' GRB 080319B}\",\n      journal = {\\apj},\n     keywords = {cosmology: observations, gamma rays: bursts, shock waves, Astrophysics},\n         year = 2009,\n        month = jan,\n       volume = {691},\n       number = {1},\n        pages = {495-502},\n          doi = {10.1088/0004-637X/691/1/495},\narchivePrefix = {arXiv},\n       eprint = {0810.2481},\n primaryClass = {astro-ph},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2009ApJ...691..495W},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Wozniak+2009",
+      "source": "bot",
+      "title": "Gamma-Ray Burst at the Extreme: ``The Naked-Eye Burst'' GRB 080319B",
+      "url": "https://ui.adsabs.harvard.edu/abs/2009ApJ...691..495W"
+    },
+    {
+      "bibtex": "@ARTICLE{2009ApJ...691..723B,\n       author = {{Bloom}, J.~S. and {Perley}, D.~A. and {Li}, W. and {Butler}, N.~R. and {Miller}, A.~A. and {Kocevski}, D. and {Kann}, D.~A. and {Foley}, R.~J. and {Chen}, H.-W. and {Filippenko}, A.~V. and {Starr}, D.~L. and {Macomber}, B. and {Prochaska}, J.~X. and {Chornock}, R. and {Poznanski}, D. and {Klose}, S. and {Skrutskie}, M.~F. and {Lopez}, S. and {Hall}, P. and {Glazebrook}, K. and {Blake}, C.~H.},\n        title = \"{Observations of the Naked-Eye GRB 080319B: Implications of Nature's Brightest Explosion}\",\n      journal = {\\apj},\n     keywords = {galaxies: high-redshift, gamma rays: bursts, gamma rays: observations, supernovae: general, Astrophysics},\n         year = 2009,\n        month = jan,\n       volume = {691},\n       number = {1},\n        pages = {723-737},\n          doi = {10.1088/0004-637X/691/1/723},\narchivePrefix = {arXiv},\n       eprint = {0803.3215},\n primaryClass = {astro-ph},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2009ApJ...691..723B},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Bloom+2009",
+      "source": "bot",
+      "title": "Observations of the Naked-Eye GRB 080319B: Implications of Nature's Brightest Explosion",
+      "url": "https://ui.adsabs.harvard.edu/abs/2009ApJ...691..723B"
+    },
+    {
+      "bibtex": "@ARTICLE{2009A&A...504...45P,\n       author = {{Pandey}, S.~B. and {Castro-Tirado}, A.~J. and {Jel{\\'\\i}nek}, M. and {Kamble}, A.~P. and {Gorosabel}, J. and {de Ugarte Postigo}, A. and {Prins}, S. and {Oreiro}, R. and {Chantry}, V. and {Trushkin}, S. and {Bremer}, M. and {Winters}, J.~M. and {Pozanenko}, A. and {Krugly}, Yu. and {Slyusarev}, I. and {Kornienko}, G. and {Erofeeva}, A. and {Misra}, K. and {Ramprakash}, A.~N. and {Mohan}, V. and {Bhattacharya}, D. and {Volnova}, A. and {Pl{\\'a}}, J. and {Ibrahimov}, M. and {Im}, M. and {Volvach}, A. and {Wijers}, R.~A.~M.~J.},\n        title = \"{Multi-wavelength observations of the GRB 080319B afterglow and the modeling constraints}\",\n      journal = {\\aap},\n     keywords = {gamma rays: bursts, Astrophysics - High Energy Astrophysical Phenomena, Astrophysics - Cosmology and Nongalactic Astrophysics},\n         year = 2009,\n        month = sep,\n       volume = {504},\n       number = {1},\n        pages = {45-51},\n          doi = {10.1051/0004-6361/200811135},\narchivePrefix = {arXiv},\n       eprint = {0904.1797},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2009A&A...504...45P},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Pandey+2009",
+      "source": "bot",
+      "title": "Multi-wavelength observations of the GRB 080319B afterglow and the modeling constraints",
+      "url": "https://ui.adsabs.harvard.edu/abs/2009A&A...504...45P"
+    },
+    {
+      "bibtex": "@ARTICLE{2010ApJ...725..625T,\n       author = {{Tanvir}, N.~R. and {Rol}, E. and {Levan}, A.~J. and {Svensson}, K. and {Fruchter}, A.~S. and {Granot}, J. and {O'Brien}, P.~T. and {Wiersema}, K. and {Starling}, R.~L.~C. and {Jakobsson}, P. and {Fynbo}, J. and {Hjorth}, J. and {Curran}, P.~A. and {van der Horst}, A.~J. and {Kouveliotou}, C. and {Racusin}, J.~L. and {Burrows}, D.~N. and {Genet}, F.},\n        title = \"{Late-time Observations of GRB 080319B: Jet Break, Host Galaxy, and Accompanying Supernova}\",\n      journal = {\\apj},\n     keywords = {galaxies: high-redshift, gamma-ray burst: individual: GRB 080319B, supernovae: individual, Astrophysics},\n         year = 2010,\n        month = dec,\n       volume = {725},\n       number = {1},\n        pages = {625-632},\n          doi = {10.1088/0004-637X/725/1/625},\narchivePrefix = {arXiv},\n       eprint = {0812.1217},\n primaryClass = {astro-ph},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2010ApJ...725..625T},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Tanvir+2010",
+      "source": "bot",
+      "title": "Late-time Observations of GRB 080319B: Jet Break, Host Galaxy, and Accompanying Supernova",
+      "url": "https://ui.adsabs.harvard.edu/abs/2010ApJ...725..625T"
+    },
+    {
+      "bibtex": "@ARTICLE{2010ApJ...711..641C,\n       author = {{Cenko}, S.~B. and {Frail}, D.~A. and {Harrison}, F.~A. and {Kulkarni}, S.~R. and {Nakar}, E. and {Chandra}, P.~C. and {Butler}, N.~R. and {Fox}, D.~B. and {Gal-Yam}, A. and {Kasliwal}, M.~M. and {Kelemen}, J. and {Moon}, D.-S. and {Ofek}, E.~O. and {Price}, P.~A. and {Rau}, A. and {Soderberg}, A.~M. and {Teplitz}, H.~I. and {Werner}, M.~W. and {Bock}, D.~C.-J. and {Bloom}, J.~S. and {Starr}, D.~A. and {Filippenko}, A.~V. and {Chevalier}, R.~A. and {Gehrels}, N. and {Nousek}, J.~N. and {Piran}, T.},\n        title = \"{The Collimation and Energetics of the Brightest Swift Gamma-ray Bursts}\",\n      journal = {\\apj},\n     keywords = {gamma-ray burst: general, X-rays: individual: GRB 050820A GRB 050904 GRB 060418 GRB 070125 GRB 080319B, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2010,\n        month = mar,\n       volume = {711},\n       number = {2},\n        pages = {641-654},\n          doi = {10.1088/0004-637X/711/2/641},\narchivePrefix = {arXiv},\n       eprint = {0905.0690},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2010ApJ...711..641C},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Cenko+2010",
+      "source": "bot",
+      "title": "The Collimation and Energetics of the Brightest Swift Gamma-ray Bursts",
+      "url": "https://ui.adsabs.harvard.edu/abs/2010ApJ...711..641C"
+    },
+    {
+      "bibtex": "@ARTICLE{2024arXiv240502263D,\n       author = {M. G. Dainotti and B. De Simone and R. F. Mohideen Malik and V. Pasumarti and D. Levine and N. Saha and B. Gendre and D. Kido and A. M. Watson and R. L. Becerra and S. Belkin and S. Desai and A. C. C. do E. S. Pedreira and U. Das and L. Li and S. R. Oates and S. B. Cenko and A. Pozanenko and A. Volnova and Y. -D. Hu and A. J. Castro-Tirado and N. B. Orange and T. J. Moriya and N. Fraija and Y. Niino and E. Rinaldi and N. R. Butler and J. d. J. G. Gonzalez and A. S. Kutyrev and W. H. Lee and X. Prochaska and E. Ramirez-Ruiz and M. Richer and M. H. Siegel and K. Misra and A. Rossi and C. Lopresti and U. Quadri and L. Strabla and N. Ruocco and S. Leonini and M. Conti and P. Rosi and L. M. T. Ramirez and S. Zola and I. Jindal and R. Kumar and L. Chan and M. Fuentes and G. Lambiase and K. K. Kalinowski and W. Jamal},\n       title = {An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution},\n       journal = {arXiv e-prints},\n       year = {2024},\n       eprint = {2405.02263},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract},\n}",
+      "name": "Dainotti+2024",
+      "source": "bot",
+      "title": "An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2021ApJ...908...83T,\n       author = {A. Tsvetkova and D. Frederiks and D. Svinkin and R. Aptekar and T. L. Cline and S. Golenetskii and K. Hurley and A. Lysenko and A. Ridnaia and M. Ulanov},\n       title = {The Konus-Wind catalog of gamma-ray bursts with known redshifts. II. Waiting mode bursts simultaneously detected by Swift/BAT},\n       journal = {ApJ 908 83 (2021)},\n       year = {2021},\n       doi = {10.3847/1538-4357/abd569},\n       eprint = {2012.14849},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2021ApJ...908...83T/abstract},\n}",
+      "name": "Tsvetkova+2021",
+      "source": "bot",
+      "title": "The Konus-Wind catalog of gamma-ray bursts with known redshifts. II. Waiting mode bursts simultaneously detected by Swift/BAT",
+      "url": "https://ui.adsabs.harvard.edu/abs/2021ApJ...908...83T/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2019arXiv191209810M,\n       author = {P. Y. Minaev and A. S. Pozanenko},\n       title = {The Ep,i - Eiso correlation: type I gamma-ray bursts and the new classification method},\n       journal = {arXiv e-prints},\n       year = {2020},\n       doi = {10.1093/mnras/stz3611},\n       eprint = {1912.09810},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2019arXiv191209810M/abstract},\n}",
+      "name": "Minaev+2020",
+      "source": "bot",
+      "title": "The Ep,i - Eiso correlation: type I gamma-ray bursts and the new classification method",
+      "url": "https://ui.adsabs.harvard.edu/abs/2019arXiv191209810M/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2024A&A...690A.261G,\n       author = {C. Guidorzi and R. Maccary and A. Tsvetkova and S. Kobayashi and L. Amati and L. Bazzanini and M. Bulla and A. E. Camisasca and L. Ferro and D. Frederiks and F. Frontera and A. Lysenko and M. Maistrello and A. Ridnaia and D. Svinkin and M. Ulanov},\n       title = {New results on the gamma-ray burst variability-luminosity relation},\n       journal = {A&A, 690, A261 (2024)},\n       year = {2024},\n       doi = {10.1051/0004-6361/202451401},\n       eprint = {2409.01644},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024A&A...690A.261G/abstract},\n}",
+      "name": "Guidorzi+2024",
+      "source": "bot",
+      "title": "New results on the gamma-ray burst variability-luminosity relation",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024A&A...690A.261G/abstract"
+    },
+    {
+      "name": "Cenko+2009",
+      "url": "https://doi.org/10.1088/0004-637X/693/2/1484",
+      "title": "Dark Bursts in the Swift Era: The Palomar 60 inch-Swift Early Optical Afterglow Catalog",
+      "source": "Rusty-Harpoon@Zcode(A)"
+    },
+    {
+      "name": "Roming+2017",
+      "url": "https://ui.adsabs.harvard.edu/abs/2017ApJS..228...13R/abstract",
+      "title": "A Large Catalog of Homogeneous Ultra-Violet/Optical GRB Afterglows: Temporal and Spectral Evolution",
+      "source": "Rusty-Harpoon@Zcode(A)"
+    }
+  ],
+  "host_galaxy": null
+}

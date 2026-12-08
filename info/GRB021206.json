@@ -1,0 +1,105 @@
+{
+  "transient_id": "GRB021206",
+  "alias": [],
+  "ra": 240.19520833,
+  "dec": -9.70930556,
+  "T0": "2002-12-06T22:49:16Z",
+  "T0_ref": "Rutledge & Fox 2004（MNRAS 350, 1288；DOI 10.1111/j.1365-2966.2004.07665.x）：『The approximate start time of GRB021206 measured with RHESSI was 2002-Dec-06 22:49:16 UT』；互证：Coburn & Boggs 2003（Nature 423, 415，VoR）RHESSI 触发 22:49 UT、Wigger et al. 2004（ApJ 613, 1088）光变起于 22:49:00 UT 且双峰 22:49:15/22:49:17 UT、Boggs et al. 2004（ApJL 611, L77）Dec 6.951 UT；T0 原文句取自 arXiv:astro-ph/0310385v2（出版社 VoR 经 DOI 跳转 academic.oup.com 实测 403，按 §3.3 以 arXiv 版替代并留痕）；GCN 1727 初步 IPN 时刻 81155±1104 SOD（22:32:35±18 min，无近地卫星时的初步值）与本值相容（差 1001 s < 1σ）",
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "IPN",
+  "redshift": null,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 0.6,
+  "pos_ref": "GCN 2280：VLA 4.86 GHz 射电源 r.a.=16:00:46.85 dec.=-09:42:33.5 (J2000)，『with an uncertainty of about 0.6 arcsec』；与本库 ra/dec 换算逐位一致（16:00:46.85→240.19520833、−09:42:33.5→−9.70930556），rssgrbag tdat 同值",
+  "redshift_type": null,
+  "redshift_ref": null,
+  "comment": "审核链（wa1kmoon@zcode 2026-10-29）：[身份] IPN 三角定位暴，五船互证（Ulysses、Mars Odyssey/HEND+GRS、Konus-Wind、RHESSI、INTEGRAL SPI-ACS，GCN 1727/2281）；无触发号，heasarc_grbcat（10119 行）与 konus_wind（Svinkin+2016 快照）均未收录本源；ra/dec=240.19520833/−9.70930556 非 float32 噪声，系 GCN 2280 VLA 射电源位置 16:00:46.85 −09:42:33.5 (J2000) 的逐位换算（原表述精度 0.01 s/0.1″，总不确定度 ~0.6″），rssgrbag tdat 原行同值。[定位] pos_error=0.6″（GCN 2280『uncertainty of about 0.6 arcsec』，来源未标注置信水平，pos_error_confidence 留空）；最终 IPN 3σ 椭圆（GCN 2281：中心 240.195/−9.710，长轴 20.4′×短轴 0.53′，PA~18°，面积 8.6 sq.arcmin）备查，射电源在椭圆内；Rutledge & Fox 2004 亦采射电源位置（『We adopt the position of a related radio transient』）。[T0] 原库 T0=2002-12-06T22:49:16Z 但 T0_ref=null，本次补据（见 T0_ref）；T0_offset 不适用（GCN 1727 的 81155 SOD 系初步值非显著时刻调整）。[分类] tag=grb；t90=20 s（rssgrbag/Chandra & Frail 2012 目录表，误差与能段未注明；GCN 1727 Ulysses 时标亦 ~20 s 另有 ~40 s 弱尾），按目录 t90 判 lgrb。[备查] fluence=2.64E-04 erg/cm²（15–150 keV 外推，rssgrbag）；25–100 keV fluence≈1.6E-04 erg/cm²、峰值流量≈2.9E-05 erg/cm²/s（0.50 s，GCN 1727）；无红移（X 射线/光学余辉均未探测，rssgrbag xray_ag_flag=X、opt_ag_flag=N）；GCN 2341 报射电源西北 ~2″ 处延展暗辐射但作者自警『caution about reality』且 GCN 2350 深曝光未证认，host_galaxy 不建立、候选仅备查。[测光检索（2026-10-29）] 仓内 gcn/archive（45889 篇）grep「GRB021206/GRB 021206」命中 6 篇：GCN 1727/1728/2281（IPN 通告，无测光）、GCN 2280（VLA 4.86 GHz 第一周 ~400 µJy 候选源，即 lc 4.86 GHz 行同一数据的定性表述，Feb–Mar 复测衰减 ≥5 倍无数值不入库）、GCN 2341（BTA R=24.8 上限）、GCN 2350（NOT R=25.4 上限）；第二路按坐标/位置检索（240.195、16:00:46）仅复核命中 2280/2281；external/rssgrbag lightcurve.jsonl 2 行＝现有 2 行，逐值核对 C&F12 Table 4（CDS table4.dat + HEASARC tdat + arXiv:1110.4124 三路一致）无误保留；external/grbsn_webtool 63 事件无本源；ADS/SciX 无 token 实测 401，改用 arXiv API（all:「GRB 021206」与 abs:「021206」各命中 12 条，均为偏振/理论文，无测光表）+ Crossref/OpenAlex 复核——检索提示所称 Berger et al. 快速射电暂现未找到对应文献，Berger, Soderberg, Frail & Kulkarni 2003b（ApJL 587, L5）实为 GRB 020405 射电耀（C&F12 引文表核实）→ 本 PR 补 2 行（GCN 2341/2350 光学上限），射电 2 行保留。",
+  "sub_tag": [
+    "lgrb"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "audit": {
+      "auditor": "wa1kmoon@zcode",
+      "date": "2026-10-29",
+      "status": "reviewed"
+    }
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2012ApJ...746..156C,\n       author = {{Chandra}, Poonam and {Frail}, Dale A.},\n        title = \"{A Radio-selected Sample of Gamma-Ray Burst Afterglows}\",\n      journal = {\\apj},\n         year = 2012,\n        month = feb,\n       volume = {746},\n       number = {2},\n        pages = {156},\n          doi = {10.1088/0004-637X/746/2/156},\narchivePrefix = {arXiv},\n       eprint = {1110.4124},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2012ApJ...746..156C},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Chandra+2012",
+      "source": "wa1kmoon@zcode",
+      "title": "A Radio-Selected Sample of Gamma-Ray Burst Afterglows",
+      "url": "https://doi.org/10.1088/0004-637X/746/2/156"
+    },
+    {
+      "bibtex": "@ARTICLE{2003Natur.423..415C,\n       author = {{Coburn}, Wayne and {Boggs}, Steven E.},\n        title = \"{Polarization of the prompt {\\ensuremath{\\gamma}}-ray emission from the {\\ensuremath{\\gamma}}-ray burst of 6 December 2002}\",\n      journal = {\\nat},\n     keywords = {Astrophysics},\n         year = 2003,\n        month = may,\n       volume = {423},\n       number = {6938},\n        pages = {415-417},\n          doi = {10.1038/nature01612},\narchivePrefix = {arXiv},\n       eprint = {astro-ph/0305377},\n primaryClass = {astro-ph},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2003Natur.423..415C},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Coburn+2003",
+      "source": "bot",
+      "title": "Polarization of the prompt ensuremathgamma-ray emission from the ensuremathgamma-ray burst of 6 December 2002",
+      "url": "https://ui.adsabs.harvard.edu/abs/2003Natur.423..415C"
+    },
+    {
+      "bibtex": "@ARTICLE{2003ApJ...596L..17G,\n       author = {{Granot}, Jonathan},\n        title = \"{The Most Probable Cause for the High Gamma-Ray Polarization in GRB 021206}\",\n      journal = {\\apjl},\n     keywords = {Gamma Rays: Bursts, Magnetohydrodynamics: MHD, Polarization, Shock Waves, Astrophysics},\n         year = 2003,\n        month = oct,\n       volume = {596},\n       number = {1},\n        pages = {L17-L21},\n          doi = {10.1086/379110},\narchivePrefix = {arXiv},\n       eprint = {astro-ph/0306322},\n primaryClass = {astro-ph},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2003ApJ...596L..17G},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Granot+2003",
+      "source": "bot",
+      "title": "The Most Probable Cause for the High Gamma-Ray Polarization in GRB 021206",
+      "url": "https://ui.adsabs.harvard.edu/abs/2003ApJ...596L..17G"
+    },
+    {
+      "bibtex": "@ARTICLE{2003JCAP...10..005N,\n       author = {{Nakar}, Ehud and {Piran}, Tsvi and {Waxman}, Eli},\n        title = \"{Implications of the {\\ensuremath{\\gamma}}-ray polarization of GRB 021206}\",\n      journal = {\\jcap},\n     keywords = {Astrophysics},\n         year = 2003,\n        month = oct,\n       volume = {2003},\n       number = {10},\n          eid = {005},\n        pages = {005},\n          doi = {10.1088/1475-7516/2003/10/005},\narchivePrefix = {arXiv},\n       eprint = {astro-ph/0307290},\n primaryClass = {astro-ph},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2003JCAP...10..005N},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Nakar+2003",
+      "source": "bot",
+      "title": "Implications of the ensuremathgamma-ray polarization of GRB 021206",
+      "url": "https://ui.adsabs.harvard.edu/abs/2003JCAP...10..005N"
+    },
+    {
+      "bibtex": "@ARTICLE{2003ApJ...597..998L,\n       author = {{Lyutikov}, M. and {Pariev}, V.~I. and {Blandford}, R.~D.},\n        title = \"{Polarization of Prompt Gamma-Ray Burst Emission: Evidence for Electromagnetically Dominated Outflow}\",\n      journal = {\\apj},\n     keywords = {Gamma Rays: Bursts, Magnetohydrodynamics: MHD, Polarization, Astrophysics},\n         year = 2003,\n        month = nov,\n       volume = {597},\n       number = {2},\n        pages = {998-1009},\n          doi = {10.1086/378497},\narchivePrefix = {arXiv},\n       eprint = {astro-ph/0305410},\n primaryClass = {astro-ph},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2003ApJ...597..998L},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Lyutikov+2003",
+      "source": "bot",
+      "title": "Polarization of Prompt Gamma-Ray Burst Emission: Evidence for Electromagnetically Dominated Outflow",
+      "url": "https://ui.adsabs.harvard.edu/abs/2003ApJ...597..998L"
+    },
+    {
+      "bibtex": "@ARTICLE{2003Natur.426Q.139M,\n       author = {{Mitrofanov}, Igor G.},\n        title = \"{Astrophysics (communication arising): A constraint on canonical quantum gravity?}\",\n      journal = {\\nat},\n         year = 2003,\n        month = nov,\n       volume = {426},\n       number = {6963},\n        pages = {139},\n          doi = {10.1038/426139a},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2003Natur.426Q.139M},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Mitrofanov+2003",
+      "source": "bot",
+      "title": "Astrophysics (communication arising): A constraint on canonical quantum gravity?",
+      "url": "https://ui.adsabs.harvard.edu/abs/2003Natur.426Q.139M"
+    },
+    {
+      "bibtex": "@ARTICLE{2004MNRAS.350.1288R,\n       author = {{Rutledge}, Robert E. and {Fox}, Derek B.},\n        title = \"{Re-analysis of polarization in the {\\ensuremath{\\gamma}}-ray flux of GRB 021206}\",\n      journal = {\\mnras},\n     keywords = {polarization, instrumentation: polarimeters, methods: data analysis, gamma-rays: bursts, gamma-rays: observations, Astrophysics},\n         year = 2004,\n        month = jun,\n       volume = {350},\n       number = {4},\n        pages = {1288-1300},\n          doi = {10.1111/j.1365-2966.2004.07665.x},\narchivePrefix = {arXiv},\n       eprint = {astro-ph/0310385},\n primaryClass = {astro-ph},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2004MNRAS.350.1288R},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Rutledge+2004",
+      "source": "bot",
+      "title": "Re-analysis of polarization in the ensuremathgamma-ray flux of GRB 021206",
+      "url": "https://ui.adsabs.harvard.edu/abs/2004MNRAS.350.1288R"
+    },
+    {
+      "bibtex": "@ARTICLE{2004ApJ...611L..77B,\n       author = {{Boggs}, Steven E. and {Wunderer}, C.~B. and {Hurley}, K. and {Coburn}, W.},\n        title = \"{Testing Lorentz Invariance with GRB 021206}\",\n      journal = {\\apjl},\n     keywords = {Gamma Rays: Bursts, Gravitation, Relativity, Astrophysics},\n         year = 2004,\n        month = aug,\n       volume = {611},\n       number = {2},\n        pages = {L77-L80},\n          doi = {10.1086/423933},\narchivePrefix = {arXiv},\n       eprint = {astro-ph/0310307},\n primaryClass = {astro-ph},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2004ApJ...611L..77B},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Boggs+2004",
+      "source": "bot",
+      "title": "Testing Lorentz Invariance with GRB 021206",
+      "url": "https://ui.adsabs.harvard.edu/abs/2004ApJ...611L..77B"
+    },
+    {
+      "bibtex": "@ARTICLE{2004ApJ...613.1088W,\n       author = {{Wigger}, C. and {Hajdas}, W. and {Arzner}, K. and {G{\\\"u}del}, M. and {Zehnder}, A.},\n        title = \"{Gamma-Ray Burst Polarization: Limits from RHESSI Measurements}\",\n      journal = {\\apj},\n     keywords = {Gamma Rays: Bursts, Polarization, Astrophysics},\n         year = 2004,\n        month = oct,\n       volume = {613},\n       number = {2},\n        pages = {1088-1100},\n          doi = {10.1086/423163},\narchivePrefix = {arXiv},\n       eprint = {astro-ph/0405525},\n primaryClass = {astro-ph},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2004ApJ...613.1088W},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Wigger+2004",
+      "source": "bot",
+      "title": "Gamma-Ray Burst Polarization: Limits from RHESSI Measurements",
+      "url": "https://ui.adsabs.harvard.edu/abs/2004ApJ...613.1088W"
+    },
+    {
+      "bibtex": "@ARTICLE{2008ApJ...675..553W,\n       author = {{Wigger}, C. and {Wigger}, O. and {Bellm}, E. and {Hajdas}, W.},\n        title = \"{Observation of an Unexpected Hardening in the Spectrum of GRB 021206}\",\n      journal = {\\apj},\n     keywords = {gamma rays: bursts, gamma rays: observations, techniques: spectroscopic, Astrophysics},\n         year = 2008,\n        month = mar,\n       volume = {675},\n       number = {1},\n        pages = {553-565},\n          doi = {10.1086/526410},\narchivePrefix = {arXiv},\n       eprint = {0710.2858},\n primaryClass = {astro-ph},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2008ApJ...675..553W},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Wigger+2008",
+      "source": "bot",
+      "title": "Observation of an Unexpected Hardening in the Spectrum of GRB 021206",
+      "url": "https://ui.adsabs.harvard.edu/abs/2008ApJ...675..553W"
+    }
+  ],
+  "host_galaxy": null
+}

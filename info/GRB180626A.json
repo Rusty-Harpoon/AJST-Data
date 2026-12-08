@@ -1,0 +1,33 @@
+{
+  "transient_id": "GRB180626A",
+  "alias": [],
+  "ra": 243.576,
+  "dec": 14.757,
+  "T0": "2018-06-26T08:21:16.945520Z",
+  "T0_ref": null,
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Swift",
+  "redshift": null,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 1.8,
+  "pos_ref": "GCN 22852",
+  "redshift_type": null,
+  "redshift_ref": null,
+  "comment": null,
+  "sub_tag": [
+    "lgrb"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "bot_created": true,
+    "src": "gcn_llm_extract",
+    "t0_basis": "meta_trigger",
+    "t0_note": "t0 为 meta trigger-time（真实触发时刻）"
+  },
+  "articles": [],
+  "host_galaxy": null
+}

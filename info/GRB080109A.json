@@ -1,0 +1,143 @@
+{
+  "transient_id": "GRB080109A",
+  "alias": [
+    "SN2008D",
+    "XRT080109",
+    "XRF080109",
+    "XRB 080109",
+    "XRO 080109"
+  ],
+  "ra": 137.377710833,
+  "dec": 33.138927778,
+  "T0": "2008-01-09T13:32:48.900000Z",
+  "T0_ref": "GCN 7179（Swift 团队：XRT 首次曝光开始 2008-01-09 13:32:48.9 UT）；GCN 7175 给 t0=13:32:49±5 s，整数秒一致，亚秒取触发仪器 Swift 值；Modjaz+2009 (ApJ 702,226) 与 Soderberg+2008 (Nature 453,469) 均采用 13:32:49",
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Swift/XRT",
+  "redshift": 0.0064941,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 0.016,
+  "pos_ref": "GCN 7178",
+  "redshift_type": "spec",
+  "redshift_ref": "Mazzali+2008 (Science 321, 1185; DOI 10.1126/science.1158088)：宿主 NGC 2770 z=0.006494",
+  "comment": "XRT080109/XRF080109/XRB 080109/XRO 080109 = SN 2008D（NGC 2770，d≈27 Mpc）。身份：Swift/XRT 在 SN 2007uy 计划观测中发现 X 射线暂现源（GCN 7159，RA 09:09:30.7 Dec +33:08:19），光学/光谱证认为 Ic 型超新星 SN 2008D（GCN 7165/7169/7171；Mazzali+2008；Soderberg+2008 Nature 453,469）；BAT 未触发，15-150 keV 上限 8.9e-8 erg/cm2（GCN 7179），故 Trigger_Instrument 由 bot 的 Swift/BAT 改为 Swift/XRT。T0：GCN 7179 给 XRT 首次曝光开始 13:32:48.9 UT，GCN 7175 给 13:32:49±5 s（整数秒一致），采用 Swift 亚秒值；GCN 7179 指出该 T0 只是真实 onset 的上限（若解释为 X 射线耀发可早数百秒），未达 |offset|>1 s 可测偏移，T0_offset 留空。定位：采用 GCN 7178 VLA 8.46 GHz 位置（RA 09:09:30.6506±0.0008s、Dec +33:08:20.14±0.01″，原文称最准），pos_error=√(0.012²+0.01²)=0.016″；来源未标注置信水平，pos_error_confidence 留空；原 bot 定位为 GCN 7162 TNG 0.3″（RA 09:09:30.65 Dec +33:08:20.3，与 VLA 位置一致）。红移：z=0.006494（宿主 NGC 2770，Mazzali+2008）；Modjaz+2009 由 [O II]/Balmer 线心另测 z=0.00700±0.00005，并列备查。sub_tag：XRF=低光度 X 射线闪（GCN 7159/7174；Soderberg+2008），SN-spec=Ic 型超新星 SN 2008D（Mazzali+2008）；无 BAT 触发与 t90，不按 t90 判 lgrb/sgrb。测光检索留证（2026-11-01）：仓内 gcn/archive 全文检索 080109/2008D/298004 命中 34 篇（GCN 7159-7330），其中 14 篇含测光数值、全部逐篇打开核对入库；rssgrbag/grbsn_webtool 无该源；ADS 命中并实际取用 5 篇（Modjaz+2009 ApJ 702,226；Mazzali+2008 Science 321,1185；Tanaka+2009 ApJ 700,1680；Soderberg+2008 Nature 453,469 及其 SI 表4（P60 34 行）/表5（Gemini-GMOS g/r/i/z 131 值）/表6（VLA-CARMA-VLBA 89 行）；van der Horst+2011 ApJ 726,99 表1 射电 51 行）全量入库；SI 表3（UVOT 独立再分析，~50 行 B/V）未另入库：与 Modjaz+2009 表4（UVOT 全表 90 行）同为 Swift/UVOT 数据的减法再分析且后者覆盖更全（38.7 d 跨度），Swift 团队直接值已由 GCN 7168/7185 行承载，取舍在此留痕，如需并列请维护者裁定；GCN 7183 UKIRT JHK 仅给 0.35±0.05 mag 相对增亮、无绝对星等，不入库；Bietenholz+2009 VLBI 与 van der Horst 表同历元值一致，未另列。文献中的 Swift/XRT / Burst Analyser X 射线测光未入库（X 射线行暂不审核）；本源 lc 原无 X 射线行，全表时间轴随 T0 亚秒精化统一重算。复查修复（2026-11-01）：van der Horst 表1 两条跨月观测窗（Jan 31.751-Feb 1.251、Jan 31.782-Feb 1.227）中点曾被误算回 1 月，已改 Feb 1.001/1.0045 UT 并补 comment 更正链条；GCN 7176 U=18.65（Jan 11）行系两个独立再分析之一，首轮去重误删已恢复。审核：Rusty-Harpoon@zcode 2026-11-01。",
+  "sub_tag": [
+    "XRF",
+    "SN-spec"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "audit": {
+      "auditor": "Rusty-Harpoon@zcode",
+      "date": "2026-11-01",
+      "status": "reviewed"
+    },
+    "merged_from": [
+      "XRF080109"
+    ]
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2008Sci...321.1185M,\n       author = {{Mazzali}, Paolo A. and {Valenti}, Stefano and {Della Valle}, Massimo and {Chincarini}, Guido and {Sauer}, Daniel N. and {Benetti}, Stefano and {Pian}, Elena and {Piran}, Tsvi and {D'Elia}, Valerio and {Elias-Rosa}, Nancy and {Margutti}, Raffaella and {Pasotti}, Francesco and {Antonelli}, L. Angelo and {Bufano}, Filomena and {Campana}, Sergio and {Cappellaro}, Enrico and {Covino}, Stefano and {D'Avanzo}, Paolo and {Fiore}, Fabrizio and {Fugazza}, Dino and {Gilmozzi}, Roberto and {Hunter}, Deborah and {Maguire}, Kate and {Maiorano}, Elisabetta and {Marziani}, Paola and {Masetti}, Nicola and {Mirabel}, Felix and {Navasardyan}, Hripsime and {Nomoto}, Ken'ichi and {Palazzi}, Eliana and {Pastorello}, Andrea and {Panagia}, Nino and {Pellizza}, L.~J. and {Sari}, Re'em and {Smartt}, Stephen and {Tagliaferri}, Gianpiero and {Tanaka}, Masaomi and {Taubenberger}, Stefan and {Tominaga}, Nozomu and {Trundle}, Carrie and {Turatto}, Massimo},\n        title = \"{The Metamorphosis of Supernova SN 2008D/XRF 080109: A Link Between Supernovae and GRBs/Hypernovae}\",\n      journal = {Science},\n     keywords = {Astronomy, Astrophysics},\n         year = 2008,\n        month = aug,\n       volume = {321},\n       number = {5893},\n        pages = {1185},\n          doi = {10.1126/science.1158088},\narchivePrefix = {arXiv},\n       eprint = {0807.1695},\n primaryClass = {astro-ph},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2008Sci...321.1185M},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Mazzali+2008",
+      "source": "bot",
+      "title": "The Metamorphosis of Supernova SN 2008D/XRF 080109: A Link Between Supernovae and GRBs/Hypernovae",
+      "url": "https://ui.adsabs.harvard.edu/abs/2008Sci...321.1185M"
+    },
+    {
+      "bibtex": "@ARTICLE{2008MNRAS.388..603L,\n       author = {{Li}, Li-Xin},\n        title = \"{The X-ray transient 080109 in NGC 2770: an X-ray flash associated with a normal core-collapse supernova}\",\n      journal = {\\mnras},\n     keywords = {supernovae: general, supernovae: individual: SN 2008D, gamma-rays: bursts, Astrophysics},\n         year = 2008,\n        month = aug,\n       volume = {388},\n       number = {2},\n        pages = {603-610},\n          doi = {10.1111/j.1365-2966.2008.13461.x},\narchivePrefix = {arXiv},\n       eprint = {0803.0079},\n primaryClass = {astro-ph},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2008MNRAS.388..603L},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Li+2008",
+      "source": "bot",
+      "title": "The X-ray transient 080109 in NGC 2770: an X-ray flash associated with a normal core-collapse supernova",
+      "url": "https://ui.adsabs.harvard.edu/abs/2008MNRAS.388..603L"
+    },
+    {
+      "bibtex": "@ARTICLE{2009ApJ...694L...6B,\n       author = {{Bietenholz}, M.~F. and {Soderberg}, A.~M. and {Bartel}, N.},\n        title = \"{Very-Long-Baseline Interferometry Observations of SN 2008D}\",\n      journal = {\\apjl},\n     keywords = {gamma rays: bursts, radio continuum: general, supernovae: individual: SN 2008D, Astrophysics},\n         year = 2009,\n        month = mar,\n       volume = {694},\n       number = {1},\n        pages = {L6-L10},\n          doi = {10.1088/0004-637X/694/1/L6},\narchivePrefix = {arXiv},\n       eprint = {0811.3173},\n primaryClass = {astro-ph},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2009ApJ...694L...6B},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Bietenholz+2009",
+      "source": "bot",
+      "title": "Very-Long-Baseline Interferometry Observations of SN 2008D",
+      "url": "https://ui.adsabs.harvard.edu/abs/2009ApJ...694L...6B"
+    },
+    {
+      "bibtex": "@ARTICLE{2009ApJ...705.1139M,\n       author = {{Maund}, Justyn R. and {Wheeler}, J. Craig and {Baade}, Dietrich and {Patat}, Ferdinando and {H{\\\"o}flich}, Peter and {Wang}, Lifan and {Clocchiatti}, Alejandro},\n        title = \"{The Early Asymmetries of Supernova 2008D/XRF 080109}\",\n      journal = {\\apj},\n     keywords = {supernovae: general, supernovae: individual: 2008D, techniques: polarimetric, techniques: spectroscopic, Astrophysics - Solar and Stellar Astrophysics},\n         year = 2009,\n        month = nov,\n       volume = {705},\n       number = {2},\n        pages = {1139-1151},\n          doi = {10.1088/0004-637X/705/2/1139},\narchivePrefix = {arXiv},\n       eprint = {0908.2841},\n primaryClass = {astro-ph.SR},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2009ApJ...705.1139M},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Maund+2009",
+      "source": "bot",
+      "title": "The Early Asymmetries of Supernova 2008D/XRF 080109",
+      "url": "https://ui.adsabs.harvard.edu/abs/2009ApJ...705.1139M"
+    },
+    {
+      "bibtex": "@ARTICLE{2010AstBu..65..132M,\n       author = {{Moskvitin}, A.~S. and {Sonbas}, E. and {Sokolov}, V.~V. and {Fatkhullin}, T.~A. and {Castro-Tirado}, A.~J.},\n        title = \"{Study of envelope velocity evolution of core-collapse type Ib-c supernovae from observations of XRF 080109 / SN 2008D and GRB 060218 / SN 2006aj with BTA}\",\n      journal = {Astrophysical Bulletin},\n     keywords = {X-ray and gamma-ray sources, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2010,\n        month = apr,\n       volume = {65},\n       number = {2},\n        pages = {132-139},\n          doi = {10.1134/S1990341310020033},\narchivePrefix = {arXiv},\n       eprint = {1004.2633},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2010AstBu..65..132M},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Moskvitin+2010",
+      "source": "bot",
+      "title": "Study of envelope velocity evolution of core-collapse type Ib-c supernovae from observations of XRF 080109 / SN 2008D and GRB 060218 / SN 2006aj with BTA",
+      "url": "https://ui.adsabs.harvard.edu/abs/2010AstBu..65..132M"
+    },
+    {
+      "bibtex": "@ARTICLE{2010ApJ...719..881S,\n       author = {{Suzuki}, Akihiro and {Shigeyama}, Toshikazu},\n        title = \"{Non-thermal Photon Production via Bulk Comptonization at Supernova Shock Breakout}\",\n      journal = {\\apj},\n     keywords = {radiation mechanisms: non-thermal, shock waves, supernovae: general, supernovae: individual: SN 2008D, X-rays: bursts, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2010,\n        month = aug,\n       volume = {719},\n       number = {1},\n        pages = {881-889},\n          doi = {10.1088/0004-637X/719/1/881},\narchivePrefix = {arXiv},\n       eprint = {1006.5173},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2010ApJ...719..881S},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Suzuki+2010",
+      "source": "bot",
+      "title": "Non-thermal Photon Production via Bulk Comptonization at Supernova Shock Breakout",
+      "url": "https://ui.adsabs.harvard.edu/abs/2010ApJ...719..881S"
+    },
+    {
+      "bibtex": "@ARTICLE{2011ApJ...726...99V,\n       author = {{van der Horst}, A.~J. and {Kamble}, A.~P. and {Paragi}, Z. and {Sage}, L.~J. and {Pal}, S. and {Taylor}, G.~B. and {Kouveliotou}, C. and {Granot}, J. and {Ramirez-Ruiz}, E. and {Ishwara-Chandra}, C.~H. and {Oosterloo}, T.~A. and {Wijers}, R.~A.~M.~J. and {Wiersema}, K. and {Strom}, R.~G. and {Bhattacharya}, D. and {Rol}, E. and {Starling}, R.~L.~C. and {Curran}, P.~A. and {Garrett}, M.~A.},\n        title = \"{Detailed Radio View on Two Stellar Explosions and Their Host Galaxy: XRF 080109/SN 2008D and SN 2007uy in NGC 2770}\",\n      journal = {\\apj},\n     keywords = {galaxies: individual: NGC2770, supernovae: individual: SN2008D SN2007uy, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2011,\n        month = jan,\n       volume = {726},\n       number = {2},\n          eid = {99},\n        pages = {99},\n          doi = {10.1088/0004-637X/726/2/99},\narchivePrefix = {arXiv},\n       eprint = {1011.2521},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2011ApJ...726...99V},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "vanderHorst+2011",
+      "source": "bot",
+      "title": "Detailed Radio View on Two Stellar Explosions and Their Host Galaxy: XRF 080109/SN 2008D and SN 2007uy in NGC 2770",
+      "url": "https://ui.adsabs.harvard.edu/abs/2011ApJ...726...99V"
+    },
+    {
+      "bibtex": "@ARTICLE{2011MNRAS.414.1715B,\n       author = {{Balberg}, Shmuel and {Loeb}, Abraham},\n        title = \"{Supernova shock breakout through a wind}\",\n      journal = {\\mnras},\n     keywords = {shock waves, supernovae: general, supernovae: individual: SN 2008D, stars: winds, outflows, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2011,\n        month = jun,\n       volume = {414},\n       number = {2},\n        pages = {1715-1720},\n          doi = {10.1111/j.1365-2966.2011.18505.x},\narchivePrefix = {arXiv},\n       eprint = {1101.1489},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2011MNRAS.414.1715B},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Balberg+2011",
+      "source": "bot",
+      "title": "Supernova shock breakout through a wind",
+      "url": "https://ui.adsabs.harvard.edu/abs/2011MNRAS.414.1715B"
+    },
+    {
+      "bibtex": "@ARTICLE{2013ApJ...774...79S,\n       author = {{Sapir}, Nir and {Katz}, Boaz and {Waxman}, Eli},\n        title = \"{Non-relativistic Radiation Mediated Shock Breakouts. III. Spectral Properties of Supernova Shock Breakout}\",\n      journal = {\\apj},\n     keywords = {diffusion, shock waves, supernovae: general, supernovae: individual: SN 2008D, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2013,\n        month = sep,\n       volume = {774},\n       number = {1},\n          eid = {79},\n        pages = {79},\n          doi = {10.1088/0004-637X/774/1/79},\narchivePrefix = {arXiv},\n       eprint = {1304.6428},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2013ApJ...774...79S},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Sapir+2013",
+      "source": "bot",
+      "title": "Non-relativistic Radiation Mediated Shock Breakouts. III. Spectral Properties of Supernova Shock Breakout",
+      "url": "https://ui.adsabs.harvard.edu/abs/2013ApJ...774...79S"
+    },
+    {
+      "bibtex": "@ARTICLE{2022A&A...667A..92O,\n       author = {{Orellana}, Mariana and {Bersten}, Melina C.},\n        title = \"{Supernova double-peaked light curves from double-nickel distribution}\",\n      journal = {\\aap},\n     keywords = {supernovae: general, supernovae: individual: SN2005bf, supernovae: individual: PTF2011mnb, supernovae: individual: SN2019cad, supernovae: individual: SN2008D, Astrophysics - Solar and Stellar Astrophysics, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2022,\n        month = nov,\n       volume = {667},\n          eid = {A92},\n        pages = {A92},\n          doi = {10.1051/0004-6361/202244124},\narchivePrefix = {arXiv},\n       eprint = {2209.03923},\n primaryClass = {astro-ph.SR},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2022A&A...667A..92O},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Orellana+2022",
+      "source": "bot",
+      "title": "Supernova double-peaked light curves from double-nickel distribution",
+      "url": "https://ui.adsabs.harvard.edu/abs/2022A&A...667A..92O"
+    },
+    {
+      "bibtex": "@ARTICLE{2024arXiv240502263D,\n       author = {M. G. Dainotti and B. De Simone and R. F. Mohideen Malik and V. Pasumarti and D. Levine and N. Saha and B. Gendre and D. Kido and A. M. Watson and R. L. Becerra and S. Belkin and S. Desai and A. C. C. do E. S. Pedreira and U. Das and L. Li and S. R. Oates and S. B. Cenko and A. Pozanenko and A. Volnova and Y. -D. Hu and A. J. Castro-Tirado and N. B. Orange and T. J. Moriya and N. Fraija and Y. Niino and E. Rinaldi and N. R. Butler and J. d. J. G. Gonzalez and A. S. Kutyrev and W. H. Lee and X. Prochaska and E. Ramirez-Ruiz and M. Richer and M. H. Siegel and K. Misra and A. Rossi and C. Lopresti and U. Quadri and L. Strabla and N. Ruocco and S. Leonini and M. Conti and P. Rosi and L. M. T. Ramirez and S. Zola and I. Jindal and R. Kumar and L. Chan and M. Fuentes and G. Lambiase and K. K. Kalinowski and W. Jamal},\n       title = {An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution},\n       journal = {arXiv e-prints},\n       year = {2024},\n       eprint = {2405.02263},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract},\n}",
+      "name": "Dainotti+2024",
+      "source": "bot",
+      "title": "An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2008Natur.453..469S,\n author = {{Soderberg}, A.~M. and others},\n title = \"{An extremely luminous X-ray outburst at the birth of a supernova}\",\n journal = {Nature},\n year = 2008, volume = {453}, pages = {469}, doi = {10.1038/nature06997},\n adsurl = {https://ui.adsabs.harvard.edu/abs/2008Natur.453..469S}\n}",
+      "name": "Soderberg+2008",
+      "source": "Rusty-Harpoon@zcode",
+      "title": "An extremely luminous X-ray outburst at the birth of a supernova",
+      "url": "https://ui.adsabs.harvard.edu/abs/2008Natur.453..469S"
+    },
+    {
+      "bibtex": "@ARTICLE{2009ApJ...702..226M,\n author = {{Modjaz}, M. and others},\n title = \"{From Shock Breakout to Peak and Beyond...}\",\n journal = {ApJ},\n year = 2009, volume = {702}, pages = {226}, doi = {10.1088/0004-637X/702/1/226},\n adsurl = {https://ui.adsabs.harvard.edu/abs/2009ApJ...702..226M}\n}",
+      "name": "Modjaz+2009",
+      "source": "Rusty-Harpoon@zcode",
+      "title": "From Shock Breakout to Peak and Beyond: Extensive Panchromatic Observations of the Type Ib Supernova 2008D Associated with XRF 080109",
+      "url": "https://ui.adsabs.harvard.edu/abs/2009ApJ...702..226M"
+    },
+    {
+      "bibtex": "@ARTICLE{2009ApJ...700.1680T,\n author = {{Tanaka}, M. and others},\n title = \"{Nebular Phase Observations of the Type Ib Supernova 2008D...}\",\n journal = {ApJ},\n year = 2009, volume = {700}, pages = {1680}, doi = {10.1088/0004-637X/700/2/1680},\n adsurl = {https://ui.adsabs.harvard.edu/abs/2009ApJ...700.1680T}\n}",
+      "name": "Tanaka+2009",
+      "source": "Rusty-Harpoon@zcode",
+      "title": "Nebular Phase Observations of the Type Ib Supernova 2008D/X-ray Transient 080109: Side-viewed Geometry of a Jet-driven Eruption",
+      "url": "https://ui.adsabs.harvard.edu/abs/2009ApJ...700.1680T"
+    }
+  ],
+  "host_galaxy": null
+}

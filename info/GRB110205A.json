@@ -1,0 +1,179 @@
+{
+  "transient_id": "GRB110205A",
+  "alias": [
+    "GRB 110205A",
+    "BAT 444643"
+  ],
+  "ra": 164.62975,
+  "dec": 67.525194,
+  "T0": "2011-02-05T02:02:41.367420Z",
+  "T0_ref": "Swift/BAT 官方目录（external/swift_bat 快照, Lien+2016 在线版）trigger 444643 triggertime；GCN 11629 整秒 02:02:41 UT 一致",
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Swift/BAT",
+  "redshift": 2.21442,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": null,
+  "pos_ref": "Gendre+2012 (doi:10.1088/0004-637X/748/1/59) T1M astrometric position RA=10:58:31.14 Dec=+67:31:30.7 (J2000)",
+  "redshift_type": "spec",
+  "redshift_ref": "Cucchiara+2011 (doi:10.1088/0004-637X/743/2/154) FAST/Kast 谱精测 z=2.21442±0.00044",
+  "comment": "审核（2026-12-04, Rusty-Harpoon@Zcode(A)）。身份：Swift/BAT trigger 444643（GCN 11629），T0 取触发仪器官方目录亚秒值 2011-02-05T02:02:41.367420Z（GCN 11629 整秒一致；改动 +0.367s，全部行 mjd=T0+time 偏差 0.367s<1s 容差，未平移任何行）。定位：旧值 ra=164.5875, dec=67.516667（≈GCN 11629 BAT on-board 位 164.589 +67.516，3′ 90%）→新值 Gendre+2012 T1M 天体测量 OT 位 10:58:31.14 +67:31:30.7=164.62975 +67.525194；与 XRT enhanced 位 164.62969 +67.52521（1.5″, 90%, GCN 11639）差 ~0.10″（实算 0.0998″）互证；Gendre+2012 未给定位误差，pos_error/置信水平留空。红移：GCN 11638（FAST）与 11640（NOT）报 z=2.22；Zheng+2012、Gendre+2012 采用 2.22；Cucchiara+2011 FAST/Kast 谱精测 z=2.21442±0.00044（VoR），取 VoR 值，type=spec（GMOS 在该文仅用于晚期成像）。sub_tag：lgrb 依 BAT t90=249.4±15.0 s（swift_bat 目录；GCN 11646 报 T90=257±25 s 亦为长暴）；XRR 依 Gendre+2012 原文「this burst would have been classified as an X-ray Rich burst because of its hardness ratio」。alias：「GRB 110205A」为 GCN 11629 及各论文原文用名；「BAT 444643」为 Swift/BAT 官方目录 name_alt（external/swift_bat）。lc 复核（2026-12-04）：与 Zheng+2012 表6（arXiv LaTeX 源 227 行）、Cucchiara+2011 GRB110205A 表组（arXiv LaTeX 源 383 行）、Gendre+2012 表 non-r+R（arXiv LaTeX 源 100 行）逐值核对全部吻合；GCN 行按 gcn/archive 全文逐条核对。X 射线 649 行（10keV, Burst Analyser）未审未动。主要修正：GCN 11649 全 20 行时间原导入系统性偏早约 41s（按 TSTART/TSTOP 中点改正并补 time_err）；22 行初报值与论文再定标值同帧重复置弃（GCN 11629/11630/11631/11634/11637/11648/11655/11670/11672）；16 行 BOOTES-1 数据原导入误标望远镜 BOOTES-2-TELMA（Zheng+2012 表6 分节区分）；Zheng 块 1m 拆分为 Lulin LOT(1m)（g/r/i/z）与 LOAO(1m)（B/Rc）；Gendre 块 0.8m→T80-OHP(0.8m)、1m→T1M Pic-du-Midi(1.05m)；BurstAnalyser 块 uvw1 10 行 mag_system Vega→AB（同帧 GCN 11649 对比差恰 +1.53=uvw1 Vega→AB 零点差，Dainotti+2024 原文声明全表 AB；uvm2/uvw2 20 行经协加核对确为 Vega 未动）。Gext_corr：全表维持 n——Cucchiara+2011、Zheng+2012 正文 0 处银消改正声明，Gendre+2012 仅 X 射线谱拟合处提及银河吸收；GCN 11629/11636/11649/11655 明确写未做银消改正。K 系列：Cucchiara 表头简写 K，实为 PAIRITEL Ks 滤光片（GCN 11636/11666 原文「Ks filters」、2MASS 定标），按 Ks 记录不归并。新增 7 行：Cucchiara b>22.63 上限（表3 末行，编译漏收）、GCN 11666 PAIRITEL 30.7h J/H/Ks 3σ 上限×3、EVLA 22GHz 182±12 µJy（GCN 11740）、SMA 225GHz 3σ<1.65 mJy（GCN 11650）、CARMA 93GHz 3σ<0.6 mJy（GCN 11661）；另 Zheng Lightbuckets R 19.19±0.08 初判「编译漏收」，复核确系既有编译行（原导入 27699.9s）的同测量，按中点口径对既有行就地时标回调去重，不计补录。Zheng 块 GRAS-05/HCT/AZT-33IK 13 行与 Lightbuckets R/C 既有编译行经 GCN 11637/11670/11672/11655 同帧对照确证原表数值为曝光中点（GCN 明示 Tmid/Mid UT/(mid,d) 与起点 UT），Dainotti 编译统一加半曝光属多移，已就地回调；Konkoly 行（GCN 11726）原文纪元 JD 2455597.58520 为笔误（应为 .08520），秒数与触发纪元自洽。测光检索留证（2026-12-04）：仓内 gcn/archive 全文检索命中 37 篇（全部逐篇核对，探测/上限均已核对入库或为近似值被论文精测覆盖）；external/rssgrbag 无 110205A 光变行；external/grbsn_webtool 无该事件；ADS/出版社通道：Zheng+2012/Cucchiara+2011/Gendre+2012 三篇 ApJ VoR（IOP）实测不可达（机器人页），按 arXiv LaTeX 源逐行核对并在 audit/unverified.tsv 登记（substituted）；Steele+2017 RINGO2 两行（422-722s 16.92±0.68、3026-3506s 16.37±0.07）与 Cucchiara LT 行同帧，无增量；Gao+2011 为解释性论文无新测光表。",
+  "sub_tag": [
+    "XRR",
+    "lgrb"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "params": {
+      "alpha": {
+        "err": [
+          0.04466999999999999,
+          0.04476000000000013
+        ],
+        "src": "swift_bat",
+        "v": -1.6719
+      },
+      "e_gamma": {
+        "err": [
+          63275113591363870000000000000000000000000000000000,
+          59497899122574080000000000000000000000000000000000
+        ],
+        "src": "konus_wind",
+        "v": 726438710422290300000000000000000000000000000000000
+      },
+      "eiso": {
+        "err": [
+          48610000000000000000000000000000000000000000000000000,
+          44850000000000000000000000000000000000000000000000000
+        ],
+        "src": "konus_wind",
+        "v": 629500000000000000000000000000000000000000000000000000
+      },
+      "ep_rest": {
+        "err": [
+          166.92,
+          115.56
+        ],
+        "src": "konus_wind",
+        "v": 706.2
+      },
+      "epeak_obs": {
+        "err": [
+          52.0,
+          36.0
+        ],
+        "src": "konus_wind",
+        "v": 220.0
+      },
+      "grb_type": {
+        "src": "minaev2020",
+        "v": "II"
+      },
+      "lp_iso": {
+        "err": [
+          4830000000000000000000000000000000000000000000000000,
+          4550000000000000000000000000000000000000000000000000
+        ],
+        "src": "konus_wind",
+        "v": 39820000000000000000000000000000000000000000000000000
+      },
+      "t90_obs": {
+        "err": 15.03472,
+        "src": "swift_bat",
+        "v": 249.416
+      },
+      "t90_rest": {
+        "err": 4.683713395638629,
+        "src": "swift_bat",
+        "v": 77.69968847352024
+      },
+      "variability": {
+        "err": 0.006,
+        "src": "guidorzi2025",
+        "v": 0.172
+      }
+    },
+    "params_computed": "2026-11-04",
+    "audit": {
+      "status": "reviewed",
+      "auditor": "Rusty-Harpoon@Zcode(A)",
+      "date": "2026-12-04"
+    }
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2011RAA....11.1317G,\n       author = {{Gao}, Wei-Hong},\n        title = \"{The physical origin of optical flares following GRB 110205A and the nature of the outflow}\",\n      journal = {Research in Astronomy and Astrophysics},\n     keywords = {Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2011,\n        month = nov,\n       volume = {11},\n       number = {11},\n        pages = {1317-1326},\n          doi = {10.1088/1674-4527/11/11/007},\narchivePrefix = {arXiv},\n       eprint = {1104.3382},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2011RAA....11.1317G},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Gao+2011",
+      "source": "bot",
+      "title": "The physical origin of optical flares following GRB 110205A and the nature of the outflow",
+      "url": "https://ui.adsabs.harvard.edu/abs/2011RAA....11.1317G"
+    },
+    {
+      "bibtex": "@ARTICLE{2011ApJ...743..154C,\n       author = {{Cucchiara}, A. and {Cenko}, S.~B. and {Bloom}, J.~S. and {Melandri}, A. and {Morgan}, A. and {Kobayashi}, S. and {Smith}, R.~J. and {Perley}, D.~A. and {Li}, W. and {Hora}, J.~L. and {da Silva}, R.~L. and {Prochaska}, J.~X. and {Milne}, P.~A. and {Butler}, N.~R. and {Cobb}, B. and {Worseck}, G. and {Mundell}, C.~G. and {Steele}, I.~A. and {Filippenko}, A.~V. and {Fumagalli}, M. and {Klein}, C.~R. and {Stephens}, A. and {Bluck}, A. and {Mason}, R.},\n        title = \"{Constraining Gamma-Ray Burst Emission Physics with Extensive Early-time, Multiband Follow-up}\",\n      journal = {\\apj},\n     keywords = {gamma-ray burst: individual: GRB 110205A GRB 110213A, techniques: photometric, techniques: polarimetric, techniques: spectroscopic, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2011,\n        month = dec,\n       volume = {743},\n       number = {2},\n          eid = {154},\n        pages = {154},\n          doi = {10.1088/0004-637X/743/2/154},\narchivePrefix = {arXiv},\n       eprint = {1107.3352},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2011ApJ...743..154C},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Cucchiara+2011",
+      "source": "bot",
+      "title": "Constraining Gamma-Ray Burst Emission Physics with Extensive Early-time, Multiband Follow-up",
+      "url": "https://ui.adsabs.harvard.edu/abs/2011ApJ...743..154C"
+    },
+    {
+      "bibtex": "@ARTICLE{2012ApJ...748...59G,\n       author = {{Gendre}, B. and {Atteia}, J.~L. and {Bo{\\\"e}r}, M. and {Colas}, F. and {Klotz}, A. and {Kugel}, F. and {Laas-Bourez}, M. and {Rinner}, C. and {Strajnic}, J. and {Stratta}, G. and {Vachier}, F.},\n        title = \"{GRB 110205A: Anatomy of a Long Gamma-Ray Burst}\",\n      journal = {\\apj},\n     keywords = {gamma-ray burst: individual: GRB 110205A, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2012,\n        month = mar,\n       volume = {748},\n       number = {1},\n          eid = {59},\n        pages = {59},\n          doi = {10.1088/0004-637X/748/1/59},\narchivePrefix = {arXiv},\n       eprint = {1110.0734},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2012ApJ...748...59G},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Gendre+2012",
+      "source": "bot",
+      "title": "GRB 110205A: Anatomy of a Long Gamma-Ray Burst",
+      "url": "https://ui.adsabs.harvard.edu/abs/2012ApJ...748...59G"
+    },
+    {
+      "bibtex": "@ARTICLE{2012ApJ...751...90Z,\n       author = {{Zheng}, W. and {Shen}, R.~F. and {Sakamoto}, T. and {Beardmore}, A.~P. and {De Pasquale}, M. and {Wu}, X.~F. and {Gorosabel}, J. and {Urata}, Y. and {Sugita}, S. and {Zhang}, B. and {Pozanenko}, A. and {Nissinen}, M. and {Sahu}, D.~K. and {Im}, M. and {Ukwatta}, T.~N. and {Andreev}, M. and {Klunko}, E. and {Volnova}, A. and {Akerlof}, C.~W. and {Anto}, P. and {Barthelmy}, S.~D. and {Breeveld}, A. and {Carsenty}, U. and {Castillo-Carri{\\'o}n}, S. and {Castro-Tirado}, A.~J. and {Chester}, M.~M. and {Chuang}, C.~J. and {Cunniffe}, R. and {De Ugarte Postigo}, A. and {Duffard}, R. and {Flewelling}, H. and {Gehrels}, N. and {G{\\\"u}ver}, T. and {Guziy}, S. and {Hentunen}, V.~P. and {Huang}, K.~Y. and {Jel{\\'\\i}nek}, M. and {Koch}, T.~S. and {Kub{\\'a}nek}, P. and {Kuin}, P. and {McKay}, T.~A. and {Mottola}, S. and {Oates}, S.~R. and {O'Brien}, P. and {Ohno}, M. and {Page}, M.~J. and {Pandey}, S.~B. and {P{\\'e}rez del Pulgar}, C. and {Rujopakarn}, W. and {Rykoff}, E. and {Salmi}, T. and {S{\\'a}nchez-Ram{\\'\\i}rez}, R. and {Schaefer}, B.~E. and {Sergeev}, A. and {Sonbas}, E. and {Sota}, A. and {Tello}, J.~C. and {Yamaoka}, K. and {Yost}, S.~A. and {Yuan}, F.},\n        title = \"{Panchromatic Observations of the Textbook GRB 110205A: Constraining Physical Mechanisms of Prompt Emission and Afterglow}\",\n      journal = {\\apj},\n     keywords = {gamma-ray burst: individual: GRB 110205A, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2012,\n        month = jun,\n       volume = {751},\n       number = {2},\n          eid = {90},\n        pages = {90},\n          doi = {10.1088/0004-637X/751/2/90},\narchivePrefix = {arXiv},\n       eprint = {1111.0283},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2012ApJ...751...90Z},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Zheng+2012",
+      "source": "bot",
+      "title": "Panchromatic Observations of the Textbook GRB 110205A: Constraining Physical Mechanisms of Prompt Emission and Afterglow",
+      "url": "https://ui.adsabs.harvard.edu/abs/2012ApJ...751...90Z"
+    },
+    {
+      "bibtex": "@ARTICLE{2016ApJ...831L...8G,\n       author = {{Guiriec}, S. and {Kouveliotou}, C. and {Hartmann}, D.~H. and {Granot}, J. and {Asano}, K. and {M{\\'e}sz{\\'a}ros}, P. and {Gill}, R. and {Gehrels}, N. and {McEnery}, J.},\n        title = \"{A Unified Model for GRB Prompt Emission from Optical to {\\ensuremath{\\gamma}}-Rays: Exploring GRBs as Standard Candles}\",\n      journal = {\\apjl},\n     keywords = {acceleration of particles, black hole physics, distance scale, gamma-ray burst: general, radiation mechanisms: non-thermal, radiation mechanisms: thermal, Astrophysics - High Energy Astrophysical Phenomena, Astrophysics - Cosmology and Nongalactic Astrophysics},\n         year = 2016,\n        month = nov,\n       volume = {831},\n       number = {1},\n          eid = {L8},\n        pages = {L8},\n          doi = {10.3847/2041-8205/831/1/L8},\narchivePrefix = {arXiv},\n       eprint = {1606.07193},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2016ApJ...831L...8G},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Guiriec+2016",
+      "source": "bot",
+      "title": "A Unified Model for GRB Prompt Emission from Optical to ensuremathgamma-Rays: Exploring GRBs as Standard Candles",
+      "url": "https://ui.adsabs.harvard.edu/abs/2016ApJ...831L...8G"
+    },
+    {
+      "bibtex": "@ARTICLE{2017ApJ...843..143S,\n       author = {{Steele}, I.~A. and {Kopa{\\v{c}}}, D. and {Arnold}, D.~M. and {Smith}, R.~J. and {Kobayashi}, S. and {Jermak}, H.~E. and {Mundell}, C.~G. and {Gomboc}, A. and {Guidorzi}, C. and {Melandri}, A. and {Japelj}, J.},\n        title = \"{Polarimetry and Photometry of Gamma-Ray Bursts with RINGO2}\",\n      journal = {\\apj},\n     keywords = {gamma-ray burst: general, magnetic fields, polarization, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2017,\n        month = jul,\n       volume = {843},\n       number = {2},\n          eid = {143},\n        pages = {143},\n          doi = {10.3847/1538-4357/aa79a2},\narchivePrefix = {arXiv},\n       eprint = {1706.03974},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2017ApJ...843..143S},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Steele+2017",
+      "source": "bot",
+      "title": "Polarimetry and Photometry of Gamma-Ray Bursts with RINGO2",
+      "url": "https://ui.adsabs.harvard.edu/abs/2017ApJ...843..143S"
+    },
+    {
+      "bibtex": "@ARTICLE{2024arXiv240502263D,\n       author = {M. G. Dainotti and B. De Simone and R. F. Mohideen Malik and V. Pasumarti and D. Levine and N. Saha and B. Gendre and D. Kido and A. M. Watson and R. L. Becerra and S. Belkin and S. Desai and A. C. C. do E. S. Pedreira and U. Das and L. Li and S. R. Oates and S. B. Cenko and A. Pozanenko and A. Volnova and Y. -D. Hu and A. J. Castro-Tirado and N. B. Orange and T. J. Moriya and N. Fraija and Y. Niino and E. Rinaldi and N. R. Butler and J. d. J. G. Gonzalez and A. S. Kutyrev and W. H. Lee and X. Prochaska and E. Ramirez-Ruiz and M. Richer and M. H. Siegel and K. Misra and A. Rossi and C. Lopresti and U. Quadri and L. Strabla and N. Ruocco and S. Leonini and M. Conti and P. Rosi and L. M. T. Ramirez and S. Zola and I. Jindal and R. Kumar and L. Chan and M. Fuentes and G. Lambiase and K. K. Kalinowski and W. Jamal},\n       title = {An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution},\n       journal = {arXiv e-prints},\n       year = {2024},\n       eprint = {2405.02263},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract},\n}",
+      "name": "Dainotti+2024",
+      "source": "bot",
+      "title": "An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2019arXiv191209810M,\n       author = {P. Y. Minaev and A. S. Pozanenko},\n       title = {The Ep,i - Eiso correlation: type I gamma-ray bursts and the new classification method},\n       journal = {arXiv e-prints},\n       year = {2020},\n       doi = {10.1093/mnras/stz3611},\n       eprint = {1912.09810},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2019arXiv191209810M/abstract},\n}",
+      "name": "Minaev+2020",
+      "source": "bot",
+      "title": "The Ep,i - Eiso correlation: type I gamma-ray bursts and the new classification method",
+      "url": "https://ui.adsabs.harvard.edu/abs/2019arXiv191209810M/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2021ApJ...908...83T,\n       author = {A. Tsvetkova and D. Frederiks and D. Svinkin and R. Aptekar and T. L. Cline and S. Golenetskii and K. Hurley and A. Lysenko and A. Ridnaia and M. Ulanov},\n       title = {The Konus-Wind catalog of gamma-ray bursts with known redshifts. II. Waiting mode bursts simultaneously detected by Swift/BAT},\n       journal = {ApJ 908 83 (2021)},\n       year = {2021},\n       doi = {10.3847/1538-4357/abd569},\n       eprint = {2012.14849},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2021ApJ...908...83T/abstract},\n}",
+      "name": "Tsvetkova+2021",
+      "source": "bot",
+      "title": "The Konus-Wind catalog of gamma-ray bursts with known redshifts. II. Waiting mode bursts simultaneously detected by Swift/BAT",
+      "url": "https://ui.adsabs.harvard.edu/abs/2021ApJ...908...83T/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2024A&A...690A.261G,\n       author = {C. Guidorzi and R. Maccary and A. Tsvetkova and S. Kobayashi and L. Amati and L. Bazzanini and M. Bulla and A. E. Camisasca and L. Ferro and D. Frederiks and F. Frontera and A. Lysenko and M. Maistrello and A. Ridnaia and D. Svinkin and M. Ulanov},\n       title = {New results on the gamma-ray burst variability-luminosity relation},\n       journal = {A&A, 690, A261 (2024)},\n       year = {2024},\n       doi = {10.1051/0004-6361/202451401},\n       eprint = {2409.01644},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024A&A...690A.261G/abstract},\n}",
+      "name": "Guidorzi+2024",
+      "source": "bot",
+      "title": "New results on the gamma-ray burst variability-luminosity relation",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024A&A...690A.261G/abstract"
+    }
+  ],
+  "host_galaxy": null
+}

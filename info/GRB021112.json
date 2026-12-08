@@ -1,0 +1,33 @@
+{
+  "transient_id": "GRB021112",
+  "alias": [],
+  "ra": 39.2167,
+  "dec": 48.8489,
+  "T0": "2002-11-12T03:28:15Z",
+  "T0_ref": null,
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": null,
+  "redshift": null,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": null,
+  "pos_ref": null,
+  "redshift_type": null,
+  "redshift_ref": null,
+  "comment": null,
+  "sub_tag": [
+    "lgrb"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "bot_created": true,
+    "src": "gcn_llm_extract",
+    "t0_basis": "meta_trigger",
+    "t0_note": "t0 为 meta trigger-time（真实触发时刻）"
+  },
+  "articles": [],
+  "host_galaxy": null
+}

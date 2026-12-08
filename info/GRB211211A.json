@@ -1,0 +1,193 @@
+{
+  "transient_id": "GRB211211A",
+  "alias": [
+    "GRB 211211A",
+    "GRB211211549",
+    "GRB 211211.549",
+    "bn211211549",
+    "BAT 1088940",
+    "HEB211211548"
+  ],
+  "ra": 212.2921625,
+  "dec": 27.88834167,
+  "T0": "2021-12-11T13:09:59.634260Z",
+  "T0_ref": "GCN 31202（Swift/BAT trigger 1088940：At 13:09:59 UT triggered and located，整秒）；亚秒 13:09:59.634260 取自 external/swift_bat 官方目录快照 trigger_time（§3.8 触发仪器亚秒值为准）；Fermi/GBM 官方通告 GCN 31210 给 13:09:59.651 UT（差 17 ms，互证一致）；原值 2021-12-11T13:09:59Z（整秒）→ 亚秒级改锚 ΔT0=+0.634 s，不写 T0_offset",
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Swift/BAT",
+  "redshift": 0.0763,
+  "tag": [
+    "grb",
+    "kilonova"
+  ],
+  "pos_error": 0.19,
+  "pos_ref": "Rastinejad+2022 (DOI 10.1038/s41586-022-05390-w)：Gemini/NIRI K 波段对应体天测定位（VoR Methods：RA 14:09:10.119, Dec +27:53:18.03, error 0.19\"）",
+  "redshift_type": "spec",
+  "redshift_ref": "Rastinejad+2022 (DOI 10.1038/s41586-022-05390-w)：NOT+Keck/DEIMOS 宿主谱线（Hα/Hβ/[OIII]/[NII]/[SII]）z=0.0763±0.0002",
+  "comment": "【身份】Swift/BAT 触发 1088940（GCN 31202：At 13:09:59 UT triggered and located GRB 211211A）；Fermi/GBM 同时触发（GCN 31210 原文用名 trigger 660921004 / 211211549，13:09:59.651 UT，见 GCN 31201/31210；别名 GRB211211549、GRB 211211.549、bn211211549 均此出处，亦见 external/fermi_gbm 官方目录快照 name_alt）；Insight-HXMT/HE 探测（GCN 31236，trigger ID: HEB211211548，alias 即此出处）；CALET/CGBM 13:09:57.513 UTC 触发（GCN 31226）；INTEGRAL/SPI-ACS 探测（GCN 31230）；BAT 1088940 别名见 external/swift_bat 快照 name_alt。原 Trigger_Instrument=Konus-Wind 无出处：仓内 gcn/archive 46,198 篇全文检索无 Konus 通告、external/konus_wind 快照无该源条目，改记 Swift/BAT（2026-12-05 审核，旧值留此备查）。\n【同日异源消歧】GRB 211211B（Fermi/GBM trigger 211211909，21:48:42 UT；GCN 31207/31208/31220 GECAM）为另一事件，坐标 RA=228.1 Dec=48.4，与本源（RA≈212.29, Dec≈+27.89）无关，严禁互混。\n【定位沿革】原值 ra=212.292, dec=27.88856（GCN 31205 enhanced Swift-XRT：212.29202, +27.88857，2.1″ radius 90% confidence，2026-12-05 前取值）→ Rastinejad+2022 VoR（Nature 612, 223）Gemini/NIRI K 波段对应体天测定位 RA=14:09:10.119, Dec=+27:53:18.03、误差 0.19″（§3.1 已发表文献对应体坐标优先）。新位未标置信水平，pos_error_confidence 留空；XRT enhanced 位 2.1″(90%) 与 NOT GCN 31221 光学位（14:09:10.12, +27:53:18.1, 0.3″）、KAIT GCN 31203 位（14:09:10.09, +27:53:18.23, ~0.5″）均一致，留此备查。\n【T0】见 T0_ref；BAT 整秒 13:09:59 与 GBM 13:09:59.651、HXMT 13:09:59.500 一致（亚秒差异直接改 T0）。Troja+2022 VoR 正文写 T0=13:59:09 UT 为原文笔误（数字换位，应为 13:09:59；Yang+2022 VoR 与全部 GCN 均为 13:09:59）。\n【红移】z=0.0763±0.0002，spec（Rastinejad+2022 VoR：NOT 证认＋Keck/DEIMOS 宿主谱线确认）；Troja+2022 VoR（GMOS-S）给 z=0.0762±0.0003，并列备查；GCN 31221 初报 Hα 7063 Å → z≈0.076。原 redshift_ref=catalog:guidorzi2025（目录转引）改指一手文献。\n【分类】sub_tag=lgrb：Swift/BAT 目录 t90=50.712 s（external/swift_bat 快照）与 GCN 31209 t90(15-350 keV)=51.37±0.80 s；Fermi/GBM t90(50-300 keV)=34.30 s（external/fermi_gbm 快照）；GCN 31230 给 50.6±0.1 s（7-850 keV）；按目录 t90 与 Rastinejad/Troja VoR 均按长暴处理判 lgrb。tag=kilonova：Rastinejad+2022/Troja+2022 VoR 证认千新星成分（K 波段 4.1 d 22.4 mag，M_abs≈−15，AT 2017gfo 同量级）；宿主 SDSS J140910.47+275320.8（z=0.0763，投影距离 5.44″±0.02″≈7.91 kpc，见 host_galaxy）。\n【测光核验】原 36 行逐行核对 14 篇 GCN 全文（GCN 31203/31213/31214/31217/31218/31221/31222/31227/31228/31232/31233/31234/31235/31242/31264/31299）：修正 6 处 bot 时标错（UVOT 行 time 由 floor+1 改曝光中点；CAHA 31228、AbAO 31233 第一历元、SAO RAS 31234、Gemini 31235 原取观测起点未加半曝光；NEXT 行按 GCN 给出的 T_mid-T0 精确换算并补 time_err），补全 time_err/mag_system/Gext_corr 逐行依据，全部 mjd 按 T0=13:09:59.634260 s 重算（ΔT0=+0.634 s<1 s 容差）；本源 lc 无 band 含 keV 的 X 射线行（0 行），T0 改动无 X 射线时间轴问题。\n【UVOT 系统与冲突】GCN 31222（Swift/UVOT 官方产物）mag_system=Vega（其自述 UVOT photometric system 即 Breeveld+2011 Vega 零点）。Rastinejad+2022 ED Table 2 与 Yang+2022 ED Table 5 各自从 Swift 档案重提取的 UVOT 值与 GCN 31222 在同时刻差 0.5–3.2 mag 且随时间增大（衰减率不同，非 Vega/AB 零点差可解释），两文互相一致但与官方 GCN 冲突：既有 GCN 行保持原样，重提取值未入库，见 PR 待决（已知 UVOT 块冲突家族）。\n【去重】Rastinejad+2022 ED Table 1 对 GCN 已有历元（MITSuME/NEXT/HCT/CAHA 0.68 d/LCO/GMG/GIT/Zeiss-1000/Gemini K 4.07 d/TNG H 4.70 d）为同一测量的重归约或转引，按 §3.4 保留最初出处（GCN 原始行），其重归约值（如 CAHA 1.68 d 22.56±0.13、LCO 0.70 d R 21.00±0.09、DOT 21.83±0.07）与 GCN 原值差 0.1–0.2 mag，未采信、差异留 PR 说明；仅 GCN 未载历元 21 行按 VoR 机读表新增。Gemini K 31235 与 TNG H 31242 原文同时给 Vega/AB 双系统值，非转引重复，按原文两行保留。MASTER-Amur 29791 s 限量在 GCN 31206/31216 重复收录，保留首刊 31206（Tmid 取 UT 21:25:00+90 s 自洽的 29791 s；31216 列 29712 s，见行 comment）。\n【测光检索留证】2026-12-05：仓内 gcn/archive 全文检索（模式 211211A/1088940/660921004/GRB 211211/211211.8）命中 37 篇，其中 29 篇标题含本源，逐篇读取 31201-31299 全部测光通告＋4 篇后续引用（33577/40561/45928/45952/45961 均为别源文献中的比较性提及，无本源新测光）；external/rssgrbag（Chandra & Frail 2012）无本源射电光变行；external/grbsn_webtool 无本源事件目录；external/swiftgrbba/swift_bat/fermi_gbm/mpe_greiner 仅目录级参数。GCN 检出并入库：KAIT clear ~20.3（31203）、MASTER 4 站 51 行误差框巡视限量（31206/31216）、DOT R=21.66 与限量 23.7（31299）。GCN 31229（CAFOS 2.66 d 20×120 s「faint detection」）未给数值，不入库；GCN 31299 第二个限量 23.7 的滤光片原文未注明，band=R 依据 Rastinejad+2022 对该历元标 R>23.87。文献检索（VoR）：Rastinejad+2022（Nature 612,223）ED Table 1/2 机读表（MOESM3/4 CSV）实取逐值核对，新增 21 行（NOT g/i、CAHA i 2.68 d、Gemini K 5.10 d、GMOS i 5.11/6.08/55.03 d、MMIRS J/K 5.96-97.85 d、NOT i 17.65 d、CAHA i 19.57 d、MMT Binospec grz 46.94-46.97 d、GTC EMIR Ks 65.95 d、LBT LUCI Ks 88.82 d、HST F140W/F606W 122.18/123.54 d）；Troja+2022（Nature 612,228）VoR 全文实读（无逐点测光表，ED Table 1 为黑体拟合参数；正文 z=0.0762±0.0003）；Yang+2022（Nature 612,232）VoR+arXiv v3 实读：ED Table 5 为汇编（GCN＋Rastinejad＋Xiao+2022），其中 UVOT 重提取值与官方 GCN 冲突（见上）、NEXT r/i/z 历元值（如 0.431 d r=20.13±0.06）与 GCN 31213（20.29±0.07）及 Rastinejad 校正值（20.25±0.07）互斥，未采信其汇编值，9 行 NEXT r/i/z 上限（5.42-14.41 d）未入库（来源其 ref=Xiao+2022，未能独立核实，见 PR 待决）；Gompertz+2023（Nat Astron 7,67）arXiv v2 实读为快变辐射谱演化论文，无 OIR 测光表。本 PR 净增 75 行（KAIT 1＋DOT 2＋MASTER 51＋Rastinejad 21）。\n【X 射线与射电】Swift/XRT（GCN 31212/31205，10keV 单色 Fν 时间序列）与 VLA 6 GHz 限量（Rastinejad+2022：5σ<9.6 μJy @6.27 d）存在，X 射线行不在本库本源 lc（0 行），射电行留待后续（非本次范围）。\n【历史】2026-11-04 SciX 补充：长暴并合千新星（Rastinejad+2022; Troja+2022），加 kilonova 标签与文献（仅元数据）。\n【审核】2026-12-05 Rusty-Harpoon@Zcode(A)：36 行逐行溯源核验并修正时标/系统/消光标记，新增 75 行（GCN+文献 VoR），metadata 全字段复核。",
+  "sub_tag": [
+    "lgrb"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "params": {
+      "lp_iso": {
+        "err": [
+          31536858522075160000000000000000000000000000000000,
+          31032619026539880000000000000000000000000000000000
+        ],
+        "src": "guidorzi2025",
+        "v": 1940885877592763400000000000000000000000000000000000
+      },
+      "variability": {
+        "err": 0.002,
+        "src": "guidorzi2025",
+        "v": 0.425
+      }
+    },
+    "params_computed": "2026-11-04",
+    "audit": {
+      "status": "reviewed",
+      "auditor": "Rusty-Harpoon@Zcode(A)",
+      "date": "2026-12-05"
+    }
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2022Natur.612..223R,\n       author = {{Rastinejad}, Jillian C. and {Gompertz}, Benjamin P. and {Levan}, Andrew J. and {Fong}, Wen-fai and {Nicholl}, Matt and {Lamb}, Gavin P. and {Malesani}, Daniele B. and {Nugent}, Anya E. and {Oates}, Samantha R. and {Tanvir}, Nial R. and {de Ugarte Postigo}, Antonio and {Kilpatrick}, Charles D. and {Moore}, Christopher J. and {Metzger}, Brian D. and {Ravasio}, Maria Edvige and {Rossi}, Andrea and {Schroeder}, Genevieve and {Jencson}, Jacob and {Sand}, David J. and {Smith}, Nathan and {Ag{\\\"u}{\\'\\i} Fern{\\'a}ndez}, Jos{\\'e} Feliciano and {Berger}, Edo and {Blanchard}, Peter K. and {Chornock}, Ryan and {Cobb}, Bethany E. and {De Pasquale}, Massimiliano and {Fynbo}, Johan P.~U. and {Izzo}, Luca and {Kann}, D. Alexander and {Laskar}, Tanmoy and {Marini}, Ester and {Paterson}, Kerry and {Escorial}, Alicia Rouco and {Sears}, Huei M. and {Th{\\\"o}ne}, Christina C.},\n        title = \"{A kilonova following a long-duration gamma-ray burst at 350 Mpc}\",\n      journal = {\\nat},\n     keywords = {Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2022,\n        month = dec,\n       volume = {612},\n       number = {7939},\n        pages = {223-227},\n          doi = {10.1038/s41586-022-05390-w},\narchivePrefix = {arXiv},\n       eprint = {2204.10864},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2022Natur.612..223R},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Rastinejad+2022",
+      "source": "bot",
+      "title": "A kilonova following a long-duration gamma-ray burst at 350 Mpc",
+      "url": "https://doi.org/10.1038/s41586-022-05390-w"
+    },
+    {
+      "bibtex": "@ARTICLE{2022Natur.612..228T,\n       author = {{Troja}, E. and {Fryer}, C.~L. and {O'Connor}, B. and {Ryan}, G. and {Dichiara}, S. and {Kumar}, A. and {Ito}, N. and {Gupta}, R. and {Wollaeger}, R.~T. and {Norris}, J.~P. and {Kawai}, N. and {Butler}, N.~R. and {Aryan}, A. and {Misra}, K. and {Hosokawa}, R. and {Murata}, K.~L. and {Niwano}, M. and {Pandey}, S.~B. and {Kutyrev}, A. and {van Eerten}, H.~J. and {Chase}, E.~A. and {Hu}, Y.-D. and {Caballero-Garcia}, M.~D. and {Castro-Tirado}, A.~J.},\n        title = \"{A nearby long gamma-ray burst from a merger of compact objects}\",\n      journal = {\\nat},\n     keywords = {Astrophysics - High Energy Astrophysical Phenomena, Astrophysics - Solar and Stellar Astrophysics},\n         year = 2022,\n        month = dec,\n       volume = {612},\n       number = {7939},\n        pages = {228-231},\n          doi = {10.1038/s41586-022-05327-3},\narchivePrefix = {arXiv},\n       eprint = {2209.03363},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2022Natur.612..228T},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Troja+2022",
+      "source": "bot",
+      "title": "A nearby long gamma-ray burst from a merger of compact objects",
+      "url": "https://doi.org/10.1038/s41586-022-05327-3"
+    },
+    {
+      "bibtex": "@ARTICLE{2022Natur.612..232Y,\n       author = {{Yang}, Jun and {Ai}, Shunke and {Zhang}, Bin-Bin and {Zhang}, Bing and {Liu}, Zi-Ke and {Wang}, Xiangyu Ivy and {Yang}, Yu-Han and {Yin}, Yi-Han and {Li}, Ye and {L{\\\"u}}, Hou-Jun},\n        title = \"{A long-duration gamma-ray burst with a peculiar origin}\",\n      journal = {\\nat},\n     keywords = {Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2022,\n        month = dec,\n       volume = {612},\n       number = {7939},\n        pages = {232-235},\n          doi = {10.1038/s41586-022-05403-8},\narchivePrefix = {arXiv},\n       eprint = {2204.12771},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2022Natur.612..232Y},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Yang+2022",
+      "source": "bot",
+      "title": "A long-duration gamma-ray burst with a peculiar origin",
+      "url": "https://doi.org/10.1038/s41586-022-05403-8"
+    },
+    {
+      "bibtex": "@ARTICLE{2023NatAs...7...67G,\n       author = {{Gompertz}, Benjamin P. and {Ravasio}, Maria Edvige and {Nicholl}, Matt and {Levan}, Andrew J. and {Metzger}, Brian D. and {Oates}, Samantha R. and {Lamb}, Gavin P. and {Fong}, Wen-fai and {Malesani}, Daniele B. and {Rastinejad}, Jillian C. and {Tanvir}, Nial R. and {Evans}, Philip A. and {Jonker}, Peter G. and {Page}, Kim L. and {Pe'er}, Asaf},\n        title = \"{The case for a minute-long merger-driven gamma-ray burst from fast-cooling synchrotron emission}\",\n      journal = {Nature Astronomy},\n     keywords = {Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2023,\n        month = jan,\n       volume = {7},\n        pages = {67-79},\n          doi = {10.1038/s41550-022-01819-4},\narchivePrefix = {arXiv},\n       eprint = {2205.05008},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2023NatAs...7...67G},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Gompertz+2023",
+      "source": "bot",
+      "title": "The case for a minute-long merger-driven gamma-ray burst from fast-cooling synchrotron emission",
+      "url": "https://doi.org/10.1038/s41550-022-01819-4"
+    },
+    {
+      "bibtex": "@ARTICLE{2024A&A...690A.261G,\n       author = {C. Guidorzi and R. Maccary and A. Tsvetkova and S. Kobayashi and L. Amati and L. Bazzanini and M. Bulla and A. E. Camisasca and L. Ferro and D. Frederiks and F. Frontera and A. Lysenko and M. Maistrello and A. Ridnaia and D. Svinkin and M. Ulanov},\n       title = {New results on the gamma-ray burst variability-luminosity relation},\n       journal = {A&A, 690, A261 (2024)},\n       year = {2024},\n       doi = {10.1051/0004-6361/202451401},\n       eprint = {2409.01644},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024A&A...690A.261G/abstract},\n}",
+      "name": "Guidorzi+2024",
+      "source": "bot",
+      "title": "New results on the gamma-ray burst variability-luminosity relation",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024A&A...690A.261G/abstract"
+    }
+  ],
+  "host_galaxy": {
+    "comment": "Fong+2022: Fong+2022 Table 2 Gold host association; Silver, Bronze, and Inconclusive associations were not imported. Host J2000 coordinates are from Table 2; Table A1 supplies the photometry. All magnitudes are AB and explicitly uncorrected for Galactic extinction in the burst direction. The table does not unambiguously identify the redshift method; redshift_type is null unless explicitly marked D. Host upper limits have no single uniformly stated confidence level; no 3-sigma label was invented.\nMerged-field decision: host coordinates taken from Fong+2022 according to the direct-measurement priority rule.\nMerged-field decision: redshift, error, and type taken as one tuple from Fong+2022 according to the recency/method priority rule.",
+    "dec": 27.889180555555555,
+    "photometry": [
+      {
+        "band": "u",
+        "gext_corr": false,
+        "mag": 20.93,
+        "mag_err": 0.13,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 549 (2017ApJS..233...25A)",
+        "upperlimit": false
+      },
+      {
+        "band": "g",
+        "gext_corr": false,
+        "mag": 19.84,
+        "mag_err": 0.06,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 550 (2022arXiv220410864R)",
+        "upperlimit": false
+      },
+      {
+        "band": "r",
+        "gext_corr": false,
+        "mag": 19.46,
+        "mag_err": 0.04,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 551 (2022arXiv220410864R)",
+        "upperlimit": false
+      },
+      {
+        "band": "i",
+        "gext_corr": false,
+        "mag": 19.19,
+        "mag_err": 0.05,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 552 (2022arXiv220410864R)",
+        "upperlimit": false
+      },
+      {
+        "band": "z",
+        "gext_corr": false,
+        "mag": 19.2,
+        "mag_err": 0.08,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 553 (2022arXiv220410864R)",
+        "upperlimit": false
+      },
+      {
+        "band": "J",
+        "gext_corr": false,
+        "mag": 19.01,
+        "mag_err": 0.01,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 554 (2022arXiv220410864R)",
+        "upperlimit": false
+      },
+      {
+        "band": "K",
+        "gext_corr": false,
+        "mag": 19.23,
+        "mag_err": 0.07,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 555 (2022arXiv220410864R)",
+        "upperlimit": false
+      },
+      {
+        "band": "F140W",
+        "gext_corr": false,
+        "mag": 18.96,
+        "mag_err": 0.01,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 556 (2022arXiv220410864R)",
+        "upperlimit": false
+      },
+      {
+        "band": "F606W",
+        "gext_corr": false,
+        "mag": 19.57,
+        "mag_err": 0.01,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 557 (2022arXiv220410864R)",
+        "upperlimit": false
+      },
+      {
+        "band": "wise-w1",
+        "gext_corr": false,
+        "mag": 19.76,
+        "mag_err": 0.05,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 558 (2016AJ....151...36L)",
+        "upperlimit": false
+      }
+    ],
+    "ra": 212.2936125,
+    "redshift": 0.0763,
+    "redshift_err": 0.0002,
+    "source": "Fong+2022"
+  }
+}

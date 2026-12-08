@@ -1,0 +1,92 @@
+{
+  "transient_id": "GRB130131B",
+  "alias": [
+    "BAT 547420"
+  ],
+  "ra": 173.95566,
+  "dec": 15.03818,
+  "T0": "2013-01-31T19:10:08.907360Z",
+  "T0_ref": "Swift/BAT GRB Catalog（batgrbcat，trigger 547420）trigger_time=2013-01-31T19:10:08.907360Z（仓内快照 catalog_data.swift_bat）；GCN 14159 只给 19:10:08 UT；Konus-Wind 目录 19:10:08.907（差 0.36 ms，低于 60 ms 报告线）",
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Swift/BAT",
+  "redshift": 2.539,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 1.8,
+  "pos_ref": "GCN 14165",
+  "redshift_type": "spec",
+  "redshift_ref": "GCN 14286",
+  "comment": "身份：Swift/BAT 触发 547420（GCN 14159：19:10:08 UT 触发并定位，BAT 板上定位 173.952,+15.036 3′）；GCN 14164 BAT 地面精化位 173.957,+15.033（1.7′, 90%）；Konus-Wind 为等待模式同时探测（Tsvetkova+2021），非触发仪器，Trigger_Instrument 已由 Konus-Wind 改正为 Swift/BAT。定位改用 GCN 14165 增强型 XRT 位 RA=173.95566, Dec=+15.03818（1.8″, 90%）：原库坐标 173.95667/+15.03314 实为 GCN 14164 BAT 精化位，误差却套了 14165 的 1.8″，坐标-误差错配已改正。红移 z=2.539 为光谱红移：GCN 14286（Keck-I/LRIS 宿主 g=25.7 AB、I=24.9 Vega 检测于 Feb 10；VLT/X-shooter [O III]4960,5007/[O II]3727 发射线 z=2.539，光谱 2013-03-09，8×900 s）；Konus-Wind 目录 z_type=spectroscopic 一致；redshift_ref 由 catalog:konus_wind 改指原始出处 GCN 14286。sub_tag=lgrb：t90=4.30±0.26 s（GCN 14164 Swift/BAT 精化分析；Swift/BAT 目录 4.3±0.26 s 同值，15-350 keV），按目录 t90 判 lgrb；Konus-Wind 目录 T100=4.736 s 互证。宿主：GCN 14286 自称 likely host（误差圈内唯一检出源且有发射线光谱），按契约候选宿主不建 host_galaxy，宿主测光（Feb 10 LRIS g/I 两行）已在 lc 行 comment 注明为宿主而非暂变体。测光检索（2026-11-04）：仓内 gcn/archive 全文检索 130131B/547420，命中 16 篇通告全部逐篇核对（GCN 14159/14161/14162/14164/14165/14167/14169/14170/14173/14174/14176/14179/14187/14193/14202/14286），补入 GCN 14202 CTIO 0.9m R>20.7/V>20.3 两行（原库漏收）；OpenAlex 检索（含 fulltext.search）命中 17/16 条且全部为 GCN 通告，无研究论文测光；arXiv API 元数据检索 0 命中；Crossref bibliographic 检索无本源专属论文；文献级命中 Selsing+2019（XS-GRB 样本 B.60 节：本源仅宿主光谱、无测光表，唯表 2 Magacq 列给获取相机 R>24 近似限 @Δt=874 hr，已入库 1 行）与 Krühler+2015（宿主发射线，无测光）、Tang+2019 ApJS（X 射线平台期样本，X 射线不在审核范围，未取数）；ADS/SciX 无 API token（HTTP 401）检索受限，已登记 audit/unverified.tsv，不得视为无文献。lc 修订：全表重锚 GCN 原文窗口中点/半宽或 MID-UT（bot 残留时间已改），white_FC 去重（GCN 14159 初报 19.6 → GCN 14169 正式表 20.9，同一 FC 曝光），band w→uvot-white（w 为 Pan-STARRS 键），UVOT 行 mag_system=Vega（Breeveld+2011，通告声明），MITSuME Okayama 行 telescope 补 /Okayama 区分 Akeno，Keck 宿主两行按 9.62 d 重锚并注明宿主属性，RATIR 六波段统一同一观测窗口（原库拆两组时刻无据）；T0 改动后全表 mjd=T0+time 重算（9 位小数），X 射线 16 行（10keV）逐字未动（T0 差仅 0.36 ms，远小于守卫容差）。",
+  "sub_tag": [
+    "lgrb"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": "90",
+  "extra_data": {
+    "audit": {
+      "auditor": "wa1kmoon@zcode",
+      "date": "2026-11-04",
+      "status": "reviewed"
+    },
+    "params": {
+      "eiso": {
+        "err": [
+          4420000000000000000000000000000000000000000000000000,
+          3450000000000000000000000000000000000000000000000000
+        ],
+        "src": "konus_wind",
+        "v": 13510000000000000000000000000000000000000000000000000
+      },
+      "ep_rest": {
+        "err": [
+          431.75800000000004,
+          237.113
+        ],
+        "src": "konus_wind",
+        "v": 796.275
+      },
+      "epeak_obs": {
+        "err": [
+          122.0,
+          67.0
+        ],
+        "src": "konus_wind",
+        "v": 225.0
+      },
+      "lp_iso": {
+        "err": [
+          8050000000000001000000000000000000000000000000000000,
+          6679999999999999000000000000000000000000000000000000
+        ],
+        "src": "konus_wind",
+        "v": 21970000000000000000000000000000000000000000000000000
+      }
+    },
+    "params_computed": "2026-11-04"
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2021ApJ...908...83T,\n       author = {A. Tsvetkova and D. Frederiks and D. Svinkin and R. Aptekar and T. L. Cline and S. Golenetskii and K. Hurley and A. Lysenko and A. Ridnaia and M. Ulanov},\n       title = {The Konus-Wind catalog of gamma-ray bursts with known redshifts. II. Waiting mode bursts simultaneously detected by Swift/BAT},\n       journal = {ApJ 908 83 (2021)},\n       year = {2021},\n       doi = {10.3847/1538-4357/abd569},\n       eprint = {2012.14849},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2021ApJ...908...83T/abstract},\n}",
+      "name": "Tsvetkova+2021",
+      "source": "bot",
+      "title": "The Konus-Wind catalog of gamma-ray bursts with known redshifts. II. Waiting mode bursts simultaneously detected by Swift/BAT",
+      "url": "https://ui.adsabs.harvard.edu/abs/2021ApJ...908...83T/abstract"
+    },
+    {
+      "name": "Selsing+2019",
+      "source": "wa1kmoon@zcode",
+      "title": "The X-shooter GRB afterglow legacy sample (XS-GRB)",
+      "url": "https://doi.org/10.1051/0004-6361/201832835"
+    }
+  ],
+  "host_galaxy": {
+    "comment": "Krühler+2015: Host emission-line spectroscopy from the X-shooter sample; no per-source redshift uncertainty is stated in the CDS table. Coordinates are J2000 eq_FK5 positions from Simbad via the CDS/VizieR table, not new astrometry measured by this paper. The paper states that fluxes, spectra, and photometry are corrected for Galactic foreground reddening; incidental AB magnitudes therefore have gext_corr=true.\nKrühler+2015: Source access: CDS/VizieR J/A+A/581/A125 plus arXiv HTML for paper-only values and appendices; the A&A full-text route returned 403.\nMerged-field decision: host coordinates taken from Krühler+2015 according to the direct-measurement priority rule.\nMerged-field decision: redshift, error, and type taken as one tuple from Krühler+2015 according to the recency/method priority rule.",
+    "dec": 15.03314,
+    "ra": 173.95667,
+    "redshift": 2.5393,
+    "redshift_type": "spec",
+    "source": "Krühler+2015"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "transient_id": "GRB980613A",
+  "alias": [
+    "GRB 980613",
+    "GB980613",
+    "1SAX J1017.9+7127"
+  ],
+  "ra": 154.49125,
+  "dec": 71.45730556,
+  "T0": "1998-06-13T04:51:06Z",
+  "T0_ref": "GCN 99（BeppoSAX 官方通告：GRBM triggered June 13 at 04:51:06 UT、WFC n.2 同步探测定位）；互证：saxgrbmgrb 官方目录 1998-06-13T04:51:06.000Z、heasarc_grbcat（Earth Crossing Time）同值、BATSE GCN 112 June 13.20215 UT、Hjorth+2002 VoR 正文 04:51:06 UT；各源均无亚秒值，不自行补亚秒",
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "BeppoSAX/WFC",
+  "redshift": 1.0969,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 0.27,
+  "pos_ref": "Hjorth+2002（DOI 10.1086/341624）：GSC II 天体测量拟合 RA(J2000)=10h17m57.90s、Dec(J2000)=+71°27′26.3″、rms uncertainty ±0.27″",
+  "redshift_type": "spec-host",
+  "redshift_ref": "Djorgovski+2003（DOI 10.1086/376964）：宿主 component A 光谱 [O II] 3727+[Ne III] 3869 加权均值 z=1.0969±0.0002",
+  "comment": "身份与触发链（1998 年 BeppoSAX 通告体系）：GRBM 于 June 13 04:51:06 UT 触发、WFC n.2 同步探测并定位（GCN 99，Piro & Costa，BeppoSAX 官方通告）；NFI 加测（触发后约 9 h 起约 100 ks）发现衰减 X 源 source A＝X 射线余辉（GCN 104）；heasarc_grbcat 列 observatories＝BATSE-CGRO/BeppoSAX/IPN。T0=1998-06-13T04:51:06Z 维持不变：saxgrbmgrb 官方目录 trigger_time=1998-06-13T04:51:06.000Z、heasarc_grbcat（Earth Crossing Time）同值、BATSE GCN 112 报 June 13.20215 UT（＝04:51:06±0.4 s）、Hjorth+2002 VoR 正文同值；各源均只给到整秒，按契约不自行补亚秒；无 >1 s 的真实时刻调整证据 → T0_offset 不适用。定位（按 2026-11-30 优先级裁定改用已发表光学对应体天体测量位）：Hjorth+2002（VoR）GSC II 拟合 RA(J2000)=10h17m57.90s、Dec(J2000)=+71°27′26.3″、rms uncertainty ±0.27″ → pos_error=0.27″、pos_error_confidence=1sigma（按原文 rms 口径）；旧值 ra=154.441667、dec=71.498333（MPE Greiner 目录转引 SAX/WFC 位 10h17m46s +71°29.9′、4′ 半径；GCN 99 WFC 精化位 154.44/71.499）留作备查。红移＝宿主（component A）光谱加权均值 z=1.0969±0.0002（Djorgovski+2003 VoR，[O II] 3727+[Ne III] 3869）→ spec-host；早期值并列备查：GCN 189 报 [O II] z=1.0964±0.0003、Savaglio+2009 取整 1.097（见 host_galaxy）。sub_tag=lgrb 依据：saxgrbmgrb 官方目录 t90=42.0±22.1 s（40–700 keV），按目录 t90 判 lgrb；旁证：GCN 112 BATSE 单脉冲约 20 s、Hjorth+2002 VoR 单脉冲 ≈15 s（γ）/≈50 s（X）、Minaev+2020 分类 II。alias 出处：GRB 980613（SIMBAD/MPE/saxgrbmgrb 目录用名）；GB980613（GCN 99 原文用名）；1SAX J1017.9+7127（GCN 119 原文用名，＝MECS 衰减 X 源 source A 即本暴余辉）。测光检索留证（2026-12-03）：仓内 gcn/archive 46198 篇全文 grep『980613』命中 18 篇，逐暴相关 16 篇（99/101/102/103/104/105/106/108/109/112/114/117/118/119/134/189）全部逐行读取（其余 2 篇：464 为他暴顺带提及、777 为 HST/STIS 环境研究，均无新 OT 测光）；external/rssgrbag 光变 0 行、grbsn_webtool 无此事件（非 GRB-SN）；uvot/swift 系目录不覆盖 pre-Swift 源；saxgrbmgrb/mpe_greiner/heasarc_grbcat/minaev2020/wang2022 仅作身份与参数互证、无光变表；SciX 检索『GRB 980613』32 篇、全文检索 103 篇，除上述逐暴文献外均为宿主样本与统计文章（Sokolov+2001、Chary+2002、Le Floc’h+2006 等只给宿主测光）；TNS 不覆盖 1998 年事件。结论：除自 Hjorth+2002 Table 1（VoR PDF）补录 2 行（WHT H>20.9、CAHA K′>18.5，均带明确时锚）外无新增可用测光；射电：无余辉探测（rssgrbag radio_ag_flag=N，VLA）。宿主＝component A（与 OT 重合 ≤0.5″ 且光谱同红移）→ 确定宿主，host_galaxy 维持 Savaglio+2009 伪测光元组（VoR 替代路径见其 comment 与 audit/unverified.tsv 2026-11-16 行）。X 射线：BeppoSAX WFC/GRBM/MECS 数据存在（source A 衰减余辉；另 Soffitta+2001 会议报告，Springer 章节全文付费墙未读，不依赖其数值），X 射线行不在审核范围、未入库。lc 层面：原 38 行光学行全部逐行对照 GCN 原通告与 Hjorth+2002/Djorgovski VoR；Dainotti+2024 目录链路 15 行中 9 行时标相对其自身引用出处系统性偏移 ≈2819–3145 s（其中 3 行 reference=Dainotti2024;134 的行不在该目录官方数据文件 grbLC mag_files/980613A_mag.txt 内），已按最初出处去重/改锚（详见 PR 说明）；GCN 102 的 K′=17.5 候选体经 GCN 103 复测判为小行星 → discard=y。",
+  "sub_tag": [
+    "lgrb"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": "1sigma",
+  "extra_data": {
+    "params": {
+      "grb_type": {
+        "src": "minaev2020",
+        "v": "II"
+      },
+      "t90_rest": {
+        "err": null,
+        "src": "minaev2020",
+        "v": 9.5
+      }
+    },
+    "params_computed": "2026-11-04",
+    "audit": {
+      "status": "reviewed",
+      "auditor": "Rusty-Harpoon@Zcode(A)",
+      "date": "2026-12-03"
+    }
+  },
+  "articles": [
+    {
+      "name": "Dainotti+2024",
+      "url": "https://doi.org/10.1093/mnras/stae1484",
+      "title": "An optical gamma-ray burst catalogue with measured redshift - I. Data release of 535 gamma-ray bursts and colour evolution",
+      "bibtex": "@ARTICLE{2024MNRAS.533.4023D,\n       author = {{Dainotti}, M.~G. and {De Simone}, B. and {Mohideen Malik}, R.~F. and {Pasumarti}, V. and {Levine}, D. and {Saha}, N. and {Gendre}, B. and {Kido}, D. and {Watson}, A.~M. and {Becerra}, R.~L. and {Belkin}, S. and {Desai}, S. and {Pedreira do E.~S.}, A.~C.~C. and {Das}, U. and {Li}, L. and {Oates}, S.~R. and {Cenko}, S.~B. and {Pozanenko}, A. and {Volnova}, A. and {Hu}, Y.-D. and {Castro-Tirado}, A.~J. and {Orange}, N.~B. and {Moriya}, T.~J. and {Fraija}, N. and {Niino}, Y. and {Rinaldi}, E. and {Butler}, N.~R. and {González}, J. d. J.~G. and {Kutyrev}, A.~S. and {Lee}, W.~H. and {Prochaska}, X. and {Ramirez-Ruiz}, E. and {Richer}, M. and {Siegel}, M.~H. and {Misra}, K. and {Rossi}, A. and {Lopresti}, C. and {Quadri}, U. and {Strabla}, L. and {Ruocco}, N. and {Leonini}, S. and {Conti}, M. and {Rosi}, P. and {Ramirez}, L.~M.~T. and {Zola}, S. and {Jindal}, I. and {Kumar}, R. and {Chan}, L. and {Fuentes}, M. and {Lambiase}, G. and {Kalinowski}, K.~K. and {Jamal}, W.},\n        title = {{An optical gamma-ray burst catalogue with measured redshift - I. Data release of 535 gamma-ray bursts and colour evolution}},\n      journal = {\\mnras},\n         year = 2024,\n        month = oct,\n       volume = {533},\n       number = {4},\n        pages = {4023-4043},\n          doi = {10.1093/mnras/stae1484},\narchivePrefix = {arXiv},\n       eprint = {2405.02263},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://scixplorer.org/abs/2024MNRAS.533.4023D},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "source": "Rusty-Harpoon@Zcode(A)"
+    },
+    {
+      "name": "Minaev+2020",
+      "url": "https://doi.org/10.1093/mnras/stz3611",
+      "title": "The Ep,i - Eiso correlation: type I gamma-ray bursts and the new classification method",
+      "bibtex": "@ARTICLE{2020MNRAS.492.1919M,\n       author = {{Minaev}, P.~Y. and {Pozanenko}, A.~S.},\n        title = {{The E$_{p,I}$-E$_{iso}$ correlation: type I gamma-ray bursts and the new classification method}},\n      journal = {\\mnras},\n         year = 2020,\n        month = feb,\n       volume = {492},\n       number = {2},\n        pages = {1919-1936},\n          doi = {10.1093/mnras/stz3611},\narchivePrefix = {arXiv},\n       eprint = {1912.09810},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://scixplorer.org/abs/2020MNRAS.492.1919M},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "source": "bot"
+    },
+    {
+      "name": "Djorgovski+2003",
+      "url": "https://doi.org/10.1086/376964",
+      "title": "The Redshift and the Host Galaxy of GRB 980613: A Gamma-Ray Burst From a Merger-Induced Starburst?",
+      "bibtex": "@ARTICLE{2003ApJ...591L..13D,\n       author = {{Djorgovski}, S.~G. and {Bloom}, J.~S. and {Kulkarni}, S.~R.},\n        title = {{The Redshift and the Host Galaxy of GRB 980613: A Gamma-Ray Burst from a Merger-induced Starburst?}},\n      journal = {\\apjl},\n         year = 2003,\n        month = jul,\n       volume = {591},\n       number = {1},\n        pages = {L13-L16},\n          doi = {10.1086/376964},\narchivePrefix = {arXiv},\n       eprint = {astro-ph/0008029},\n primaryClass = {astro-ph},\n       adsurl = {https://scixplorer.org/abs/2003ApJ...591L..13D},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "source": "bot"
+    },
+    {
+      "name": "Hjorth+2002",
+      "url": "https://doi.org/10.1086/341624",
+      "title": "The afterglow and complex environment of the optically dim burst GRB 980613",
+      "bibtex": "@ARTICLE{2002ApJ...576..113H,\n       author = {{Hjorth}, Jens and {Thomsen}, Bjarne and {Nielsen}, Svend R. and {Andersen}, Michael I. and {Holland}, Stephen T. and {Fynbo}, Johan U. and {Pedersen}, Holger and {Jaunsen}, Andreas O. and {Halpern}, Jules P. and {Fesen}, Robert and {Gorosabel}, Javier and {Castro-Tirado}, Alberto and {McMahon}, Richard G. and {Hoenig}, Michael D. and {Björnsson}, Gunnlaugur and {Amati}, Lorenzo and {Tanvir}, Nial R. and {Natarajan}, Priyamvada},\n        title = {{The Afterglow and Complex Environment of the Optically Dim Burst GRB 980613}},\n      journal = {\\apj},\n         year = 2002,\n        month = sep,\n       volume = {576},\n       number = {1},\n        pages = {113-119},\n          doi = {10.1086/341624},\narchivePrefix = {arXiv},\n       eprint = {astro-ph/0205126},\n primaryClass = {astro-ph},\n       adsurl = {https://scixplorer.org/abs/2002ApJ...576..113H},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "source": "bot"
+    },
+    {
+      "name": "Savaglio+2009",
+      "url": "https://doi.org/10.1088/0004-637X/691/1/182",
+      "title": "The Galaxy Population Hosting Gamma-Ray Bursts",
+      "bibtex": "@ARTICLE{2009ApJ...691..182S,\n       author = {{Savaglio}, S. and {Glazebrook}, K. and {Le Borgne}, D.},\n        title = {{The Galaxy Population Hosting Gamma-Ray Bursts}},\n      journal = {\\apj},\n         year = 2009,\n        month = jan,\n       volume = {691},\n       number = {1},\n        pages = {182-211},\n          doi = {10.1088/0004-637X/691/1/182},\narchivePrefix = {arXiv},\n       eprint = {0803.2718},\n primaryClass = {astro-ph},\n       adsurl = {https://scixplorer.org/abs/2009ApJ...691..182S},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "source": "Rusty-Harpoon@Zcode(A)"
+    }
+  ],
+  "host_galaxy": {
+    "comment": "Savaglio+2009: GRB type in Table 1: long. Table 2 is pseudophotometry in AB magnitudes, corrected for Galactic extinction; it is not a complete list of all original observed photometry. No host coordinates, redshift uncertainty, or redshift method are reported in Tables 1-2.\nSavaglio+2009: Source access: arXiv v3 Table 1–2 TeX was used after the IOP VoR/MRT route was blocked; this is a documented substitution.\nMerged-field decision: redshift, error, and type taken as one tuple from Savaglio+2009 according to the recency/method priority rule.",
+    "photometry": [
+      {
+        "band": "B",
+        "gext_corr": true,
+        "mag": 24.98,
+        "mag_err": 0.31,
+        "mag_sys": "AB",
+        "source": "Savaglio et al. 2009, Table 2",
+        "upperlimit": false
+      },
+      {
+        "band": "V",
+        "gext_corr": true,
+        "mag": 24.2,
+        "mag_err": 0.2,
+        "mag_sys": "AB",
+        "source": "Savaglio et al. 2009, Table 2",
+        "upperlimit": false
+      },
+      {
+        "band": "R",
+        "gext_corr": true,
+        "mag": 23.98,
+        "mag_err": 0.06,
+        "mag_sys": "AB",
+        "source": "Savaglio et al. 2009, Table 2",
+        "upperlimit": false
+      },
+      {
+        "band": "F814W",
+        "gext_corr": true,
+        "mag": 23.85,
+        "mag_err": 0.1,
+        "mag_sys": "AB",
+        "source": "Savaglio et al. 2009, Table 2",
+        "upperlimit": false
+      },
+      {
+        "band": "K",
+        "gext_corr": true,
+        "mag": 23.53,
+        "mag_err": 0.22,
+        "mag_sys": "AB",
+        "source": "Savaglio et al. 2009, Table 2",
+        "upperlimit": false
+      }
+    ],
+    "redshift": 1.097,
+    "source": "Savaglio+2009"
+  }
+}

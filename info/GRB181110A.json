@@ -1,0 +1,135 @@
+{
+  "transient_id": "GRB181110A",
+  "alias": [
+    "GRB 181110A",
+    "BAT 871316"
+  ],
+  "ra": 302.31781,
+  "dec": -36.89664,
+  "T0": "2018-11-10T08:43:31.320000Z",
+  "T0_ref": "GCN 23413（Swift/BAT 触发 871316，2018-11-10 08:43:31 UT）；GCN 23424 明文 T0(BAT)=08:43:31.320 UT；Swift/BAT 目录 trigger_time 08:43:31.319640Z 仅亚秒差，不另立 T0",
+  "T0_offset": -110.0,
+  "T0_offset_ref": "GCN 23420（BAT 精化分析：mask-weighted light curve 起于 ~T-110 s，辐射早于自动触发，取负值；先例 GRB080725/GRB191031C）；Konus-Wind waiting mode 于 ~T0(BAT)-42 s 起检测到辐射（GCN 23424）互证",
+  "Trigger_Instrument": "Swift/BAT",
+  "redshift": 1.505,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 0.46,
+  "pos_ref": "GCN 23419（Swift/UVOT preliminary position，0.46 arcsec radius，90% confidence）",
+  "redshift_type": "spec",
+  "redshift_ref": "GCN 23421",
+  "comment": "身份：GRB 181110A＝Swift/BAT 触发 871316（GCN 23413，2018-11-10 08:43:31 UT 触发）；XRT/UVOT 位置互证（GCN 23417/23419）；gcn/archive 检索无 181110B，当日无第二暴。T0=08:43:31.320 UT 为触发仪器 Swift/BAT 值。位置沿革：BAT on-board 302.342/-36.903（3′，90%，GCN 23413）→ XRT enhanced 302.31802/-36.89665（1.4″，90%，GCN 23417）→ UVOT 302.31781/-36.89664（0.46″，90%，GCN 23419，本条采用）。红移 z=1.505（spec，VLT/X-shooter Mg II/Fe II 吸收，GCN 23421；另有介入系统 z≈0.28）。sub_tag=lgrb 依据：t90=138.4±10.9 s（15-350 keV，GCN 23420 Swift-BAT 精化分析；Swift/BAT 目录 138.424±10.928 s），按目录 t90 判 lgrb。测光检索（2026-11-03）：仓内 gcn/archive 检得 12 篇（23413–23424，其中含光学数值 8 篇）、external/rssgrbag 与 external/grbsn_webtool 无本源记录；ADS 检索 '181110A' 命中 12 条＝11 篇 GCN＋1 篇研究论文（Han+2022, Universe 8, 248，出版商整站 403、无 arXiv 镜像，未取得全文，其数值未入库）；UKSSDC Burst Analyser（trigger 00871316）UVOT qdp 已逐行核对并修正星等系统。补行 2 行（GCN 23419 b、v 早期曝光，原导入漏记）。lc 中 263 行 10keV X 射线行（UKSSDC Burst Analyser）按 §3.3 未动；T0 未变，mjd 无需重算。去重记录：Dainotti2024 转引 GCN 23416 的 4 行（band 误标 R）与转引 GCN 23422 的 7 行（time=56910 s 与原文历元不符）已按 §3.4 删除，保留 GCN 原发行。102 行 UVOT（Dainotti2024;BurstAnalyser）星等＝Burst Analyser 流量密度(Jy)的 AB 换算（m=-2.5lg(F/3631Jy)），原 mag_system=Vega 系误标，已改 AB 并留证。Dainotti grbLC 机读表（grblc/data/mag_files/181110A_mag.txt，118 行）与本库原转引行 1:1 对应；其 system 列虽标 Vega，但其官方 magAB 版（magAB_extcorr_files，差值恰为银消光 A_λ、未加 Vega→AB shift）证实该批值本就是 AB——按 §3.10「原文笔误」处理，改标 AB 并留证。",
+  "sub_tag": [
+    "lgrb"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": "90",
+  "extra_data": {
+    "audit": {
+      "auditor": "Rusty-Harpoon@zcode",
+      "date": "2026-11-03",
+      "status": "reviewed"
+    },
+    "params": {
+      "alpha": {
+        "err": [
+          0.05406999999999984,
+          0.05448999999999993
+        ],
+        "src": "swift_bat",
+        "v": -2.02269
+      },
+      "eiso": {
+        "err": [
+          36940000000000000000000000000000000000000000000000000,
+          26380000000000000000000000000000000000000000000000000
+        ],
+        "src": "konus_wind",
+        "v": 207000000000000000000000000000000000000000000000000000
+      },
+      "ep_rest": {
+        "err": [
+          20.04,
+          32.565
+        ],
+        "src": "konus_wind",
+        "v": 102.705
+      },
+      "epeak_obs": {
+        "err": [
+          8.0,
+          13.0
+        ],
+        "src": "konus_wind",
+        "v": 41.0
+      },
+      "grb_type": {
+        "src": "minaev2020",
+        "v": "II"
+      },
+      "lp_iso": {
+        "err": [
+          1939999999999999800000000000000000000000000000000000,
+          2400000000000000000000000000000000000000000000000000
+        ],
+        "src": "konus_wind",
+        "v": 14640000000000000000000000000000000000000000000000000
+      },
+      "t90_obs": {
+        "err": 10.92778,
+        "src": "swift_bat",
+        "v": 138.424
+      },
+      "t90_rest": {
+        "err": 4.362387225548902,
+        "src": "swift_bat",
+        "v": 55.25908183632735
+      },
+      "variability": {
+        "err": 0.007,
+        "src": "guidorzi2025",
+        "v": 0.179
+      }
+    },
+    "params_computed": "2026-11-04"
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2022Univ....8..248H,\n       author = {{Han}, Song and {Li}, Xinyu and {Jiang}, Luyao and {Jin}, Zhiping and {He}, Haoning and {Wang}, Yuanzhu and {Wei}, Daming},\n        title = \"{GRB 181110A: Constraining the Jet Structure, Circumburst Medium and the Initial Lorentz Factor}\",\n      journal = {Universe},\n     keywords = {gamma-ray burst, general, radiation mechanisms, non-thermal, relativistic processes},\n         year = 2022,\n        month = apr,\n       volume = {8},\n       number = {4},\n          eid = {248},\n        pages = {248},\n          doi = {10.3390/universe8040248},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2022Univ....8..248H},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Han+2022",
+      "source": "bot",
+      "title": "GRB 181110A: Constraining the Jet Structure, Circumburst Medium and the Initial Lorentz Factor",
+      "url": "https://ui.adsabs.harvard.edu/abs/2022Univ....8..248H"
+    },
+    {
+      "bibtex": "@ARTICLE{2024MNRAS.533.4023D,\n       author = {{Dainotti}, M.~G. and {De Simone}, B. and {Mohideen Malik}, R.~F. and {Pasumarti}, V. and {Levine}, D. and {Saha}, N. and others},\n        title = {An optical gamma-ray burst catalogue with measured redshift - I. Data release of 535 gamma-ray bursts and colour evolution},\n      journal = {Monthly Notices of the Royal Astronomical Society},\n         year = 2024,\n       volume = {533},\n        pages = {4023},\n         doi = {10.1093/mnras/stae1484}}",
+      "name": "Dainotti+2024",
+      "source": "bot",
+      "title": "An optical gamma-ray burst catalogue with measured redshift - I. Data release of 535 gamma-ray bursts and colour evolution",
+      "url": "https://doi.org/10.1093/mnras/stae1484"
+    },
+    {
+      "bibtex": "@ARTICLE{2019arXiv191209810M,\n       author = {P. Y. Minaev and A. S. Pozanenko},\n       title = {The Ep,i - Eiso correlation: type I gamma-ray bursts and the new classification method},\n       journal = {arXiv e-prints},\n       year = {2020},\n       doi = {10.1093/mnras/stz3611},\n       eprint = {1912.09810},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2019arXiv191209810M/abstract},\n}",
+      "name": "Minaev+2020",
+      "source": "bot",
+      "title": "The Ep,i - Eiso correlation: type I gamma-ray bursts and the new classification method",
+      "url": "https://ui.adsabs.harvard.edu/abs/2019arXiv191209810M/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2021ApJ...908...83T,\n       author = {A. Tsvetkova and D. Frederiks and D. Svinkin and R. Aptekar and T. L. Cline and S. Golenetskii and K. Hurley and A. Lysenko and A. Ridnaia and M. Ulanov},\n       title = {The Konus-Wind catalog of gamma-ray bursts with known redshifts. II. Waiting mode bursts simultaneously detected by Swift/BAT},\n       journal = {ApJ 908 83 (2021)},\n       year = {2021},\n       doi = {10.3847/1538-4357/abd569},\n       eprint = {2012.14849},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2021ApJ...908...83T/abstract},\n}",
+      "name": "Tsvetkova+2021",
+      "source": "bot",
+      "title": "The Konus-Wind catalog of gamma-ray bursts with known redshifts. II. Waiting mode bursts simultaneously detected by Swift/BAT",
+      "url": "https://ui.adsabs.harvard.edu/abs/2021ApJ...908...83T/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2024A&A...690A.261G,\n       author = {C. Guidorzi and R. Maccary and A. Tsvetkova and S. Kobayashi and L. Amati and L. Bazzanini and M. Bulla and A. E. Camisasca and L. Ferro and D. Frederiks and F. Frontera and A. Lysenko and M. Maistrello and A. Ridnaia and D. Svinkin and M. Ulanov},\n       title = {New results on the gamma-ray burst variability-luminosity relation},\n       journal = {A&A, 690, A261 (2024)},\n       year = {2024},\n       doi = {10.1051/0004-6361/202451401},\n       eprint = {2409.01644},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024A&A...690A.261G/abstract},\n}",
+      "name": "Guidorzi+2024",
+      "source": "bot",
+      "title": "New results on the gamma-ray burst variability-luminosity relation",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024A&A...690A.261G/abstract"
+    }
+  ],
+  "host_galaxy": null
+}

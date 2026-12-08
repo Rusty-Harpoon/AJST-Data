@@ -1,0 +1,33 @@
+{
+  "transient_id": "GRB200303A",
+  "alias": [],
+  "ra": 212.7173,
+  "dec": 51.3583,
+  "T0": "2020-03-03T02:34:23Z",
+  "T0_ref": null,
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Swift",
+  "redshift": null,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 1.7,
+  "pos_ref": "GCN 27300",
+  "redshift_type": null,
+  "redshift_ref": null,
+  "comment": null,
+  "sub_tag": [
+    "lgrb"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "bot_created": true,
+    "src": "gcn_llm_extract",
+    "t0_basis": "meta_trigger",
+    "t0_note": "t0 为 meta trigger-time（真实触发时刻）"
+  },
+  "articles": [],
+  "host_galaxy": null
+}

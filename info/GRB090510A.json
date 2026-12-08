@@ -1,0 +1,213 @@
+{
+  "transient_id": "GRB090510A",
+  "alias": [
+    "GRB 090510",
+    "GRB090510A",
+    "GRB090510016",
+    "GRB 090510.016",
+    "bn090510016",
+    "BAT 351588",
+    "Swift 351588",
+    "GRB 090510S"
+  ],
+  "ra": 333.554167,
+  "dec": -26.566667,
+  "T0": "2009-05-10T00:23:00Z",
+  "T0_ref": "GCN 9331（Swift/BAT trigger 351588，00:23:00 UT）；Swift 目录 TRIGTIME 263607780.0（uvot_grb/SWIFTGRB 快照）",
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Swift/BAT",
+  "redshift": 0.903,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 1.4,
+  "pos_ref": "GCN 9339",
+  "redshift_type": "spec",
+  "redshift_ref": "McBreen et al. 2010, A&A, 516, A71（宿主 [OII]/Hβ 发射线，z=0.903±0.001）；GCN 9353（VLT/FORS2，z=0.903±0.003）",
+  "comment": "短暴 GRB 090510A（Swift/BAT trigger 351588；Fermi GBM trigger 263607781/bn090510016；与同日 GRB 090510B（GBM trigger 263634461/090510325，07:47:39.51 UT，GCN 9347）为不同事件，未合并）。T0=Swift/BAT 触发时刻 00:23:00 UT（GCN 9331；Swift 目录 TRIGTIME 263607780.0）。三仪器触发时刻并列：GBM 00:22:59.97（GCN 9336；FERMIGBRST 目录 00:22:59.971）、LAT 机载触发 00:23:01.22（GCN 9334；为修订前本库 T0 的出处，系 LAT 对主峰的机载触发，晚于 GBM 触发 1.25 s）；多个触发仪器矛盾时按提示词 §3.2 取 Swift。BAT 精细化分析 T90=0.3±0.1 s（15–350 keV，GCN 9337）；t90=0.960±0.138 s（50–300 keV，FERMIGBRST），按目录 t90 判 sgrb。红移 z=0.903：McBreen+2010（A&A 516 A71）宿主发射线 z=0.903±0.001（已发表，取为字段依据）；GCN 9353（VLT/FORS2）z=0.903±0.003；redshift_type=spec。定位=Swift/XRT 增强位置 RA=333.55271 Dec=-26.58266（GCN 9339，1.4″，90% 置信）。宿主候选两个（GCN 9351：333.55220,-26.584525 与 333.54963,-26.582294，wh 均 21.61±0.17）——候选未定论，按 §3.10 不建立 host_galaxy。别名均取自 extra_data.catalog_data 各目录 name_alt（FERMIGBRST/2FLGC/AGILE-MCAL/SWIFTGRB/UVOTGRB/MPE Greiner 表；GRB090510A 见 AGILE-MCAL 目录，用于与 090510B 区分）。GRB090510016 与 GRB 090510.016 为 GCN 9334、GCN 9336 通告与 FERMIGBRST/2FLGC 目录的原文用名（Fermi trigger 263607783 / 090510016）。时间轴：全表 T0 统一为 BAT 触发时刻。修订前 info T0 为 LAT 机载触发 00:23:01.22，原 mjd 曾按旧 T0 计算、绝对时刻系统性偏晚 1.22 s；本次把光学/UV 行按 mjd=T0_new+time 重算（time 列本身即各来源 BAT 历元值，未改动），GCN 9332/9342 行 time 按 §3.2/§3.8 由原文窗口重取中点，X 射线行（band=10keV，73 行）保持原样、其 mjd 需维护者按 mjd=T0_new+time 机械重算（2026-10-31 裁定）。测光检索（2026-11-03）：仓内 gcn/archive 命中 25 篇含 090510（其中本暴通告 19 篇、同日 090510B 与后续类比文献 6 篇），含光学数值仅 GCN 9332/9338/9342/9351/9352 五篇；external/rssgrbag、external/grbsn_webtool 无记录，external/uvot_grb 仅目录级参数（用于身份与 T0 互证）。ADS 检索「GRB 090510」命中约 40 篇，其中光学测光实质来源：De Pasquale+2010（UVOT 光变仅图无表，不取数）、McBreen+2010（无测光表）、Nicuesa Guelbenzu+2012 表1（101 行逐值核对入库）、Roming+2017 noc-db（57 行逐值核对入库）。补行 9 行：GCN 9351 白光叠加探测 1 行、GCN 9352 GROND 叠加 g'r'i'z' + J/H/K 上限 7 行、GCN 9354 VLA 8.46 GHz 合并上限 1 行。VizieR 全镜像（CDS/CFA/china-vo/NAOJ）本次会话网络不可达，检索通道受限。",
+  "sub_tag": [
+    "sgrb",
+    "Fermi-LAT"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": "90",
+  "extra_data": {
+    "audit": {
+      "auditor": "Rusty-Harpoon@zcode",
+      "date": "2026-11-03",
+      "status": "reviewed"
+    },
+    "params": {
+      "alpha": {
+        "err": [
+          0.04,
+          0.04
+        ],
+        "src": "liang2023",
+        "v": -0.9
+      },
+      "eiso": {
+        "err": 3700000000000000000000000000000000000000000000000000,
+        "src": "konus_wind",
+        "v": 57100000000000000000000000000000000000000000000000000
+      },
+      "ep_rest": {
+        "err": [
+          913.44,
+          823.999
+        ],
+        "src": "konus_wind",
+        "v": 6690.948
+      },
+      "epeak_obs": {
+        "err": [
+          480.0,
+          433.0
+        ],
+        "src": "konus_wind",
+        "v": 3516.0
+      },
+      "grb_type": {
+        "src": "minaev2020",
+        "v": "I"
+      },
+      "lp_iso": {
+        "err": 46000000000000000000000000000000000000000000000000000,
+        "src": "konus_wind",
+        "v": 409000000000000000000000000000000000000000000000000000
+      },
+      "spec_class": {
+        "src": "liang2023",
+        "v": "CPL"
+      },
+      "t90_obs": {
+        "err": 0.137722,
+        "src": "fermi_gbm",
+        "v": 0.960014
+      },
+      "t90_rest": {
+        "err": 0.07237099316868104,
+        "src": "fermi_gbm",
+        "v": 0.5044739884393065
+      }
+    },
+    "params_computed": "2026-11-04"
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2012PhRvL.108w1103N,\n       author = {{Nemiroff}, Robert J. and {Connolly}, Ryan and {Holmes}, Justin and {Kostinski}, Alexander B.},\n        title = \"{Bounds on Spectral Dispersion from Fermi-Detected Gamma Ray Bursts}\",\n      journal = {\\prl},\n     keywords = {98.70.Rz, 03.30.+p, 04.60.Pp, 14.70.Bh, gamma-ray sources, gamma-ray bursts, Special relativity, Loop quantum gravity quantum geometry spin foams, Photons, Astrophysics - Cosmology and Nongalactic Astrophysics, Astrophysics - High Energy Astrophysical Phenomena, General Relativity and Quantum Cosmology},\n         year = 2012,\n        month = jun,\n       volume = {108},\n       number = {23},\n          eid = {231103},\n        pages = {231103},\n          doi = {10.1103/PhysRevLett.108.231103},\narchivePrefix = {arXiv},\n       eprint = {1109.5191},\n primaryClass = {astro-ph.CO},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2012PhRvL.108w1103N},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Nemiroff+2012",
+      "source": "bot",
+      "title": "Bounds on Spectral Dispersion from Fermi-Detected Gamma Ray Bursts",
+      "url": "https://ui.adsabs.harvard.edu/abs/2012PhRvL.108w1103N"
+    },
+    {
+      "bibtex": "@ARTICLE{2024arXiv240502263D,\n       author = {M. G. Dainotti and B. De Simone and R. F. Mohideen Malik and V. Pasumarti and D. Levine and N. Saha and B. Gendre and D. Kido and A. M. Watson and R. L. Becerra and S. Belkin and S. Desai and A. C. C. do E. S. Pedreira and U. Das and L. Li and S. R. Oates and S. B. Cenko and A. Pozanenko and A. Volnova and Y. -D. Hu and A. J. Castro-Tirado and N. B. Orange and T. J. Moriya and N. Fraija and Y. Niino and E. Rinaldi and N. R. Butler and J. d. J. G. Gonzalez and A. S. Kutyrev and W. H. Lee and X. Prochaska and E. Ramirez-Ruiz and M. Richer and M. H. Siegel and K. Misra and A. Rossi and C. Lopresti and U. Quadri and L. Strabla and N. Ruocco and S. Leonini and M. Conti and P. Rosi and L. M. T. Ramirez and S. Zola and I. Jindal and R. Kumar and L. Chan and M. Fuentes and G. Lambiase and K. K. Kalinowski and W. Jamal},\n       title = {An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution},\n       journal = {arXiv e-prints},\n       year = {2024},\n       eprint = {2405.02263},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract},\n}",
+      "name": "Dainotti+2024",
+      "source": "bot",
+      "title": "An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2019arXiv191209810M,\n       author = {P. Y. Minaev and A. S. Pozanenko},\n       title = {The Ep,i - Eiso correlation: type I gamma-ray bursts and the new classification method},\n       journal = {arXiv e-prints},\n       year = {2020},\n       doi = {10.1093/mnras/stz3611},\n       eprint = {1912.09810},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2019arXiv191209810M/abstract},\n}",
+      "name": "Minaev+2020",
+      "source": "bot",
+      "title": "The Ep,i - Eiso correlation: type I gamma-ray bursts and the new classification method",
+      "url": "https://ui.adsabs.harvard.edu/abs/2019arXiv191209810M/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2021ApJ...908...83T,\n       author = {A. Tsvetkova and D. Frederiks and D. Svinkin and R. Aptekar and T. L. Cline and S. Golenetskii and K. Hurley and A. Lysenko and A. Ridnaia and M. Ulanov},\n       title = {The Konus-Wind catalog of gamma-ray bursts with known redshifts. II. Waiting mode bursts simultaneously detected by Swift/BAT},\n       journal = {ApJ 908 83 (2021)},\n       year = {2021},\n       doi = {10.3847/1538-4357/abd569},\n       eprint = {2012.14849},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2021ApJ...908...83T/abstract},\n}",
+      "name": "Tsvetkova+2021",
+      "source": "bot",
+      "title": "The Konus-Wind catalog of gamma-ray bursts with known redshifts. II. Waiting mode bursts simultaneously detected by Swift/BAT",
+      "url": "https://ui.adsabs.harvard.edu/abs/2021ApJ...908...83T/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2022arXiv221112187L,\n       author = {Liang Li},\n       title = {Revisiting the Spectral-Energy Correlations of GRBs with \\it Fermi Data I: Model-wise Properties},\n       journal = {arXiv e-prints},\n       year = {2023},\n       doi = {10.3847/1538-4365/acc867},\n       eprint = {2211.12187},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2022arXiv221112187L/abstract},\n}",
+      "name": "Li+2023",
+      "source": "bot",
+      "title": "Revisiting the Spectral-Energy Correlations of GRBs with {\\it Fermi} Data I: Model-wise Properties",
+      "url": "https://ui.adsabs.harvard.edu/abs/2022arXiv221112187L/abstract"
+    },
+    {
+      "name": "Nicuesa Guelbenzu+2012",
+      "source": "Rusty-Harpoon@zcode",
+      "title": "The late-time afterglow of the extremely energetic short burst GRB 090510 revisited",
+      "url": "https://ui.adsabs.harvard.edu/abs/2012A%26A...538L...7N/abstract"
+    },
+    {
+      "name": "Roming+2017",
+      "source": "Rusty-Harpoon@zcode",
+      "title": "A Large Catalog of Homogeneous Ultra-Violet/Optical GRB Afterglows: Temporal and Spectral Evolution",
+      "url": "https://ui.adsabs.harvard.edu/abs/2017ApJS..228...13R/abstract"
+    },
+    {
+      "name": "McBreen+2010",
+      "source": "Rusty-Harpoon@zcode",
+      "title": "Optical and near-infrared follow-up observations of four Fermi/LAT GRBs: redshifts, afterglows, energetics, and host galaxies",
+      "url": "https://ui.adsabs.harvard.edu/abs/2010A%26A...516A..71M/abstract"
+    },
+    {
+      "name": "De Pasquale+2010",
+      "source": "Rusty-Harpoon@zcode",
+      "title": "Swift and Fermi Observations of the Early Afterglow of the Short Gamma-Ray Burst 090510A",
+      "url": "https://ui.adsabs.harvard.edu/abs/2010ApJ...709L.146D/abstract"
+    }
+  ],
+  "host_galaxy": {
+    "comment": "Fong+2022: Fong+2022 Table 2 Gold host association; Silver, Bronze, and Inconclusive associations were not imported. Host J2000 coordinates are from Table 2; Table A1 supplies the photometry. All magnitudes are AB and explicitly uncorrected for Galactic extinction in the burst direction. The table does not unambiguously identify the redshift method; redshift_type is null unless explicitly marked D. Host upper limits have no single uniformly stated confidence level; no 3-sigma label was invented.\nMerged-field decision: host coordinates taken from Fong+2022 according to the direct-measurement priority rule.\nMerged-field decision: redshift, error, and type taken as one tuple from Fong+2022 according to the recency/method priority rule.",
+    "dec": -26.582930555555556,
+    "photometry": [
+      {
+        "band": "g",
+        "gext_corr": false,
+        "mag": 23.86,
+        "mag_err": 0.08,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 155 (2010ApJ...725.1202L)",
+        "upperlimit": false
+      },
+      {
+        "band": "i",
+        "gext_corr": false,
+        "mag": 22.45,
+        "mag_err": 0.14,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 156 (2010ApJ...725.1202L)",
+        "upperlimit": false
+      },
+      {
+        "band": "z",
+        "gext_corr": false,
+        "mag": 22.69,
+        "mag_err": 0.17,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 157 (2010ApJ...725.1202L)",
+        "upperlimit": false
+      },
+      {
+        "band": "J",
+        "gext_corr": false,
+        "mag": 21.81,
+        "mag_err": 0.15,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 158 (2010ApJ...725.1202L)",
+        "upperlimit": false
+      },
+      {
+        "band": "F160W",
+        "gext_corr": false,
+        "mag": 21.8,
+        "mag_err": 0.01,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 159 (2013ApJ...776...18F)",
+        "upperlimit": false
+      }
+    ],
+    "ra": 333.5525958333334,
+    "redshift": 0.903,
+    "redshift_err": 0.001,
+    "source": "Fong+2022"
+  }
+}

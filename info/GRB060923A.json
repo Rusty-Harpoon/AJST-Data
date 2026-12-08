@@ -1,0 +1,287 @@
+{
+  "transient_id": "GRB060923A",
+  "alias": [
+    "GRB 060923",
+    "GRB 060923A"
+  ],
+  "ra": 254.6175,
+  "dec": 12.361111,
+  "T0": "2006-09-23T05:12:15.370360Z",
+  "T0_ref": "Swift/BAT 触发 230662（GCN 5583 整秒 05:12:15 UT）；亚秒取触发仪器官方目录：Swift/BAT GRB catalog（batgrbcat）TRIGTIME 2006-09-23T05:12:15.370360Z（仓内快照 external/swift_bat、external/swift_grb 一致；Konus-Wind Tsvetkova+2021 表1 给 05:12:15.370 互证）",
+  "T0_offset": -42.0,
+  "T0_offset_ref": "GCN 5589（Swift-BAT refined analysis：burst started with a 6-sec wide peak at T-42 sec，能谱积分自 T-42.3 s 起）；Konus T100 起点 -42.264 s（Tsvetkova+2021）互证；纯元数据，不改写时间轴",
+  "Trigger_Instrument": "Swift/BAT",
+  "redshift": 2.6,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 6.0,
+  "pos_ref": "GCN 5599",
+  "redshift_type": "phot",
+  "redshift_ref": "Tsvetkova+2021（Konus-Wind 带红移目录 II，J/ApJ/908/83，z_type=p）",
+  "comment": "身份：Swift/BAT trigger 230662（GCN 5583：05:12:15 UT，BAT 在轨位 254.623,+12.379，3'，90% 含系统差）；原名 GRB 060923（GCN 5583 原文用名），GCN 5597 起称 GRB060923A（与同日 B/C 区分）——以上为 alias 出处。定位：原库 ra=254.625,dec=12.383333,3' 与 pos_ref GCN 5583 不符（系 MPE Greiner 目录舍入形 +12°23'00\"），已改用 XRT 精化位（GCN 5599：16h58m28.2s +12d21'40.0\"，6.0\"，90% containment）；UKSSDC 深场位 254.61725,+12.36053（1.5\"，swiftgrbba 快照）备查。红移：z=2.6（phot，Tsvetkova+2021 Konus 目录）；并列备查：Tanvir+2008 宿主谱探到 ~4600 Å 限 z<~2.8、Swift 目录 2.47(+0.33/-0.52)（Perley+2013/Schulze+2015，swift_bat 快照）。t90=58.49±7.13 s（15-350 keV，Swift/BAT 目录，external/swift_bat）；GCN 5589 给 51.7±1 s；按目录 t90 判 lgrb。T0_offset=-42 s：BAT 精化分析 burst started at T-42（GCN 5589），Konus T100 起 -42.264 s 互证；仅元数据不改时间轴。宿主：GCN 5673（Levan+2006）VLT R~25.5 扩展源为 probable host，属候选→未建 host_galaxy。测光检索（2026-11-06）：仓内 gcn/archive（45 889 篇）全文命中 060923 共 34 篇，其中涉本源（060923/A，余为同日 B/C）14 篇（5583/5584/5585/5586/5587/5588/5589/5597/5599/5605/5620/5624/5671/5673）；external/rssgrbag 有记录但 radio_ag_flag=N、无光变行，grbsn_webtool 无此源；GCN 5620/5671 两行 VLA 射电上限已入库；Tanvir+2008 表1 14 行逐值核对（VoR 不可达，取 arXiv v1，见 audit/unverified.tsv）；ADS/SciX API 无 token（通道级 search-limited 已登记），OpenAlex/SemanticScholar/INSPIRE/Crossref 元数据检索未见其他带表文献。X 射线行（10keV）38 行未审不改，仅 mjd 随 T0 机械重算（mjd=T0+time）。",
+  "sub_tag": [
+    "lgrb"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": "90",
+  "extra_data": {
+    "params": {
+      "alpha": {
+        "err": [
+          0.21299,
+          0.2210599999999998
+        ],
+        "src": "swift_bat",
+        "v": -1.78299
+      },
+      "eiso": {
+        "err": [
+          4559999999999999500000000000000000000000000000000000,
+          4379999999999999500000000000000000000000000000000000
+        ],
+        "src": "konus_wind",
+        "v": 22670000000000001000000000000000000000000000000000000
+      },
+      "ep_rest": {
+        "err": [
+          21.6,
+          18.0
+        ],
+        "src": "konus_wind",
+        "v": 169.20000000000002
+      },
+      "epeak_obs": {
+        "err": [
+          6.0,
+          5.0
+        ],
+        "src": "konus_wind",
+        "v": 47.0
+      },
+      "grb_type": {
+        "src": "sub_tag",
+        "v": "II"
+      },
+      "lp_iso": {
+        "err": [
+          3860000000000000000000000000000000000000000000000000,
+          3620000000000000400000000000000000000000000000000000
+        ],
+        "src": "konus_wind",
+        "v": 13800000000000000000000000000000000000000000000000000
+      },
+      "t90_obs": {
+        "err": 7.127251,
+        "src": "swift_bat",
+        "v": 58.492
+      },
+      "t90_rest": {
+        "err": 1.9797919444444445,
+        "src": "swift_bat",
+        "v": 16.247777777777777
+      }
+    },
+    "params_computed": "2026-11-04",
+    "audit": {
+      "status": "reviewed",
+      "auditor": "wa1kmoon@zcode",
+      "date": "2026-11-06"
+    }
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2008MNRAS.388.1743T,\n       author = {{Tanvir}, N.~R. and {Levan}, A.~J. and {Rol}, E. and {Starling}, R.~L.~C. and {Gorosabel}, J. and {Priddey}, R.~S. and {Malesani}, D. and {Jakobsson}, P. and {O'Brien}, P.~T. and {Jaunsen}, A.~O. and {Hjorth}, J. and {Fynbo}, J.~P.~U. and {Melandri}, A. and {Gomboc}, A. and {Milvang-Jensen}, B. and {Fruchter}, A.~S. and {Jarvis}, M. and {Fernandes}, C.~A.~C. and {Wold}, T.},\n        title = \"{The extreme, red afterglow of GRB 060923A: distance or dust?}\",\n      journal = {\\mnras},\n     keywords = {galaxies: high-redshift, gamma-rays: bursts, Astrophysics},\n         year = 2008,\n        month = aug,\n       volume = {388},\n       number = {4},\n        pages = {1743-1750},\n          doi = {10.1111/j.1365-2966.2008.13496.x},\narchivePrefix = {arXiv},\n       eprint = {0803.4100},\n primaryClass = {astro-ph},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2008MNRAS.388.1743T},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Tanvir+2008",
+      "source": "bot",
+      "title": "The extreme, red afterglow of GRB 060923A: distance or dust?",
+      "url": "https://ui.adsabs.harvard.edu/abs/2008MNRAS.388.1743T"
+    },
+    {
+      "bibtex": "@ARTICLE{2024MNRAS.533.4023D,\n       author = {M. G. Dainotti and B. De Simone and R. F. Mohideen Malik and V. Pasumarti and D. Levine and N. Saha and B. Gendre and D. Kido and A. M. Watson and R. L. Becerra and S. Belkin and S. Desai and A. C. C. do E. S. Pedreira and U. Das and L. Li and S. R. Oates and S. B. Cenko and A. Pozanenko and A. Volnova and Y. -D. Hu and A. J. Castro-Tirado and N. B. Orange and T. J. Moriya and N. Fraija and Y. Niino and E. Rinaldi and N. R. Butler and J. d. J. G. Gonzalez and A. S. Kutyrev and W. H. Lee and X. Prochaska and E. Ramirez-Ruiz and M. Richer and M. H. Siegel and K. Misra and A. Rossi and C. Lopresti and U. Quadri and L. Strabla and N. Ruocco and S. Leonini and M. Conti and P. Rosi and L. M. T. Ramirez and S. Zola and I. Jindal and R. Kumar and L. Chan and M. Fuentes and G. Lambiase and K. K. Kalinowski and W. Jamal},\n       title = {An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution},\n       journal = {\\mnras},\n       year = {2024},\n       volume = {533},\n       number = {4},\n       pages = {4023-4043},\n       doi = {10.1093/mnras/stae1484},\narchivePrefix = {arXiv},\n       eprint = {2405.02263},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024MNRAS.533.4023D/abstract},\n}",
+      "name": "Dainotti+2024",
+      "source": "bot",
+      "title": "An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution",
+      "url": "https://doi.org/10.1093/mnras/stae1484"
+    },
+    {
+      "bibtex": "@ARTICLE{2021ApJ...908...83T,\n       author = {A. Tsvetkova and D. Frederiks and D. Svinkin and R. Aptekar and T. L. Cline and S. Golenetskii and K. Hurley and A. Lysenko and A. Ridnaia and M. Ulanov},\n       title = {The Konus-Wind catalog of gamma-ray bursts with known redshifts. II. Waiting mode bursts simultaneously detected by Swift/BAT},\n       journal = {ApJ 908 83 (2021)},\n       year = {2021},\n       doi = {10.3847/1538-4357/abd569},\n       eprint = {2012.14849},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2021ApJ...908...83T/abstract},\n}",
+      "name": "Tsvetkova+2021",
+      "source": "bot",
+      "title": "The Konus-Wind catalog of gamma-ray bursts with known redshifts. II. Waiting mode bursts simultaneously detected by Swift/BAT",
+      "url": "https://ui.adsabs.harvard.edu/abs/2021ApJ...908...83T/abstract"
+    }
+  ],
+  "host_galaxy": {
+    "comment": "Hjorth+2012: TOUGH Table 3 identified host. Redshift note='\\\\nodata', reference(s)='\\\\nodata'; E/AE/AE* denote host emission-line redshifts, A/A* afterglow absorption spectroscopy, and P afterglow photometric redshift. Host R/Ks magnitudes are observed Vega magnitudes, uncorrected for foreground extinction; upper-limit confidence levels were not stated.\nPerley+2013: Perley+2013 Tables 1–2 identified host; Redshift method as published: host_photometric. Host coordinates use the RAH/DEH columns, not the afterglow RAJ2000/DEJ2000 columns. Table 3 magnitudes are uncorrected for foreground Galactic extinction; measurement errors are 1 sigma. Figure 3 describes the upper limits as 2 sigma. Table 4 photometric-redshift 95% uncertainty: lower=-0.52, upper=+0.58; redshift_err remains null because AJST cannot represent asymmetric errors. Redshift provenance: Tables 1–2/CDS give z=2.6; Table 4 gives 2.50 (+0.58/-0.52), and Section 5 gives EaZy best-fit 2.47 with 95% range 1.98–3.08. The Tables 1–2 value is used here without hiding the difference.\nHjorth+2012: Source access: arXiv v2 Table 3 TeX was used after the IOP VoR/MRT route was blocked; this is a documented substitution.\nMerged-field decision: host coordinates taken from Hjorth+2012 according to the direct-measurement priority rule.\nMerged-field decision: redshift, error, and type taken as one tuple from Perley+2013 according to the recency/method priority rule.",
+    "dec": 12.360822222222222,
+    "photometry": [
+      {
+        "band": "R",
+        "gext_corr": false,
+        "mag": 26.07,
+        "mag_err": 0.24,
+        "mag_sys": "Vega",
+        "source": "Hjorth+2012 Table 3",
+        "upperlimit": false
+      },
+      {
+        "band": "Ks",
+        "gext_corr": false,
+        "mag": 21.25,
+        "mag_err": null,
+        "mag_sys": "Vega",
+        "source": "Hjorth+2012 Table 3",
+        "upperlimit": true
+      },
+      {
+        "band": "B",
+        "gext_corr": false,
+        "mag": 26.96,
+        "mag_err": 0.23,
+        "mag_sys": "Vega",
+        "source": "Perley+2013 Table 3 recno 68 (Keck-I/LRIS; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "B",
+        "gext_corr": false,
+        "mag": 27.32,
+        "mag_err": 0.43,
+        "mag_sys": "Vega",
+        "source": "Perley+2013 Table 3 recno 69 (Keck-I/LRIS; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "g",
+        "gext_corr": false,
+        "mag": 26.85,
+        "mag_err": 0.33,
+        "mag_sys": "AB",
+        "source": "Perley+2013 Table 3 recno 70 (Keck-I/LRIS; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "V",
+        "gext_corr": false,
+        "mag": 26.12,
+        "mag_err": 0.3,
+        "mag_sys": "Vega",
+        "source": "Perley+2013 Table 3 recno 71 (Keck-I/LRIS; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "R",
+        "gext_corr": false,
+        "mag": 25.76,
+        "mag_err": 0.3,
+        "mag_sys": "Vega",
+        "source": "Perley+2013 Table 3 recno 72 (Keck-I/LRIS; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "R",
+        "gext_corr": false,
+        "mag": 25.61,
+        "mag_err": 0.18,
+        "mag_sys": "Vega",
+        "source": "Perley+2013 Table 3 recno 73 (VLT-1/FORS2; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "I",
+        "gext_corr": false,
+        "mag": 25.32,
+        "mag_err": 0.48,
+        "mag_sys": "Vega",
+        "source": "Perley+2013 Table 3 recno 74 (Keck-I/LRIS; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "I",
+        "gext_corr": false,
+        "mag": 25.84,
+        "mag_err": 0.36,
+        "mag_sys": "Vega",
+        "source": "Perley+2013 Table 3 recno 75 (Keck-I/LRIS; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "z",
+        "gext_corr": false,
+        "mag": 25.27,
+        "mag_err": 0.48,
+        "mag_sys": "AB",
+        "source": "Perley+2013 Table 3 recno 76 (Keck-I/LRIS; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "F125W",
+        "gext_corr": false,
+        "mag": 24.5,
+        "mag_err": 0.08,
+        "mag_sys": "AB",
+        "source": "Perley+2013 Table 3 recno 77 (HST/WFC3; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "F160W",
+        "gext_corr": false,
+        "mag": 23.67,
+        "mag_err": 0.05,
+        "mag_sys": "AB",
+        "source": "Perley+2013 Table 3 recno 78 (HST/WFC3; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "Ks",
+        "gext_corr": false,
+        "mag": 21.36,
+        "mag_err": 0.29,
+        "mag_sys": "Vega",
+        "source": "Perley+2013 Table 3 recno 79 (VLT-1/ISAAC; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "Spitzer-IRAC.I1",
+        "gext_corr": false,
+        "mag": 19.03,
+        "mag_err": 0.1,
+        "mag_sys": "Vega",
+        "source": "Perley+2013 Table 3 recno 80 (Spitzer/IRAC; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "Spitzer-IRAC.I2",
+        "gext_corr": false,
+        "mag": 18.25,
+        "mag_err": 0.1,
+        "mag_sys": "Vega",
+        "source": "Perley+2013 Table 3 recno 81 (Spitzer/IRAC; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "Spitzer-IRAC.I3",
+        "gext_corr": false,
+        "mag": 17.92,
+        "mag_err": 0.4,
+        "mag_sys": "Vega",
+        "source": "Perley+2013 Table 3 recno 82 (Spitzer/IRAC; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "Spitzer-IRAC.I4",
+        "gext_corr": false,
+        "mag": 16.58,
+        "mag_err": 0.23,
+        "mag_sys": "Vega",
+        "source": "Perley+2013 Table 3 recno 83 (Spitzer/IRAC; ref=not stated)",
+        "upperlimit": false
+      }
+    ],
+    "ra": 254.6173958333333,
+    "redshift": 2.6,
+    "redshift_type": "phot",
+    "source": "Hjorth+2012; Perley+2013"
+  }
+}

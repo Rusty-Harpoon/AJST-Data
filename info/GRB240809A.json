@@ -1,0 +1,33 @@
+{
+  "transient_id": "GRB240809A",
+  "alias": [],
+  "ra": 237.54385,
+  "dec": -2.31751,
+  "T0": "2024-08-09T08:30:29.592500Z",
+  "T0_ref": null,
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Swift/UVOT",
+  "redshift": 1.494,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 2.0,
+  "pos_ref": "GCN 37115",
+  "redshift_type": null,
+  "redshift_ref": "gcn_llm:circulars_meta; GCN 37129",
+  "comment": null,
+  "sub_tag": [
+    "lgrb"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "bot_created": true,
+    "src": "gcn_llm_extract",
+    "t0_basis": "meta_trigger",
+    "t0_note": "t0 为 meta trigger-time（真实触发时刻）"
+  },
+  "articles": [],
+  "host_galaxy": null
+}

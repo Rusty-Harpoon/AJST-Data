@@ -1,0 +1,113 @@
+{
+  "transient_id": "GRB210323A",
+  "alias": [],
+  "ra": 317.94609,
+  "dec": 25.3699,
+  "T0": "2021-03-23T22:02:18.464260Z",
+  "T0_ref": null,
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Swift",
+  "redshift": 0.42,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 1.6,
+  "pos_ref": "GCN 29704",
+  "redshift_type": null,
+  "redshift_ref": "gcn_llm:circulars_meta",
+  "comment": null,
+  "sub_tag": [
+    "sgrb"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "bot_created": true,
+    "src": "gcn_llm_extract",
+    "t0_basis": "meta_trigger",
+    "t0_note": "t0 为 meta trigger-time（真实触发时刻）"
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2024RAA....24h5003S,\n       author = {{Shan}, Yingze and {Liu}, Xiaoxuan and {Yang}, Xing and {Yuan}, Haoyu and {L{\\\"u}}, Houjun},\n        title = \"{GRB 210323A: Signature of Long-lasting Lifetime of Supra-massive Magnetar as the Central Engine from the Merger of Binary Neutron Star}\",\n      journal = {Research in Astronomy and Astrophysics},\n     keywords = {(stars:) gamma-ray burst: general, (stars:) gamma-ray burst: individual (GRB 210323A), stars: magnetars},\n         year = 2024,\n        month = aug,\n       volume = {24},\n       number = {8},\n          eid = {085003},\n        pages = {085003},\n          doi = {10.1088/1674-4527/ad58a7},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024RAA....24h5003S},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Shan+2024",
+      "source": "bot",
+      "title": "GRB 210323A: Signature of Long-lasting Lifetime of Supra-massive Magnetar as the Central Engine from the Merger of Binary Neutron Star",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024RAA....24h5003S"
+    }
+  ],
+  "host_galaxy": {
+    "comment": "Fong+2022: Fong+2022 Table 2 Gold host association; Silver, Bronze, and Inconclusive associations were not imported. Host J2000 coordinates are from Table 2; Table A1 supplies the photometry. All magnitudes are AB and explicitly uncorrected for Galactic extinction in the burst direction. The table does not unambiguously identify the redshift method; redshift_type is null unless explicitly marked D. Host upper limits have no single uniformly stated confidence level; no 3-sigma label was invented.\nMerged-field decision: host coordinates taken from Fong+2022 according to the direct-measurement priority rule.\nMerged-field decision: redshift, error, and type taken as one tuple from Fong+2022 according to the recency/method priority rule.",
+    "dec": 25.36944138888889,
+    "photometry": [
+      {
+        "band": "B",
+        "gext_corr": false,
+        "mag": 24.77,
+        "mag_err": 0.13,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 522 (This work)",
+        "upperlimit": false
+      },
+      {
+        "band": "R",
+        "gext_corr": false,
+        "mag": 24.7,
+        "mag_err": 0.11,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 523 (This work)",
+        "upperlimit": false
+      },
+      {
+        "band": "g",
+        "gext_corr": false,
+        "mag": 24.88,
+        "mag_err": 0.11,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 524 (This work)",
+        "upperlimit": false
+      },
+      {
+        "band": "r",
+        "gext_corr": false,
+        "mag": 24.97,
+        "mag_err": 0.25,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 525 (This work)",
+        "upperlimit": false
+      },
+      {
+        "band": "i",
+        "gext_corr": false,
+        "mag": 23.98,
+        "mag_err": 0.14,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 526 (This work)",
+        "upperlimit": false
+      },
+      {
+        "band": "J",
+        "gext_corr": false,
+        "mag": 24.1,
+        "mag_err": null,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 527 (This work)",
+        "upperlimit": true
+      },
+      {
+        "band": "K",
+        "gext_corr": false,
+        "mag": 23.8,
+        "mag_err": null,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 528 (This work)",
+        "upperlimit": true
+      }
+    ],
+    "ra": 317.9471666666667,
+    "redshift": 0.733,
+    "redshift_err": 0.001,
+    "source": "Fong+2022"
+  }
+}

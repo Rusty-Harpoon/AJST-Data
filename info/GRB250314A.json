@@ -1,0 +1,55 @@
+{
+  "transient_id": "GRB250314A",
+  "alias": [
+    "sb25031405"
+  ],
+  "ra": 201.300666667,
+  "dec": -5.281972222,
+  "T0": "2025-03-14T12:56:42Z",
+  "T0_ref": "GCN 39719",
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "SVOM",
+  "redshift": 7.3,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 0.1,
+  "pos_ref": "GCN 39727（NOT/NOTCam J 带发现位置，Cordier+2025 §2 采用）",
+  "redshift_type": "spec",
+  "redshift_ref": "GCN 39732",
+  "comment": "身份：SVOM/ECLAIRs 触发（GCN 39719，SVOM burst-id sb25031405，触发时刻 2025-03-14T12:56:42 UTC，仅给到整秒），T0 即该触发时刻；Cordier+2025 §2 同记 Tb=2025-03-14 12:56:42 UTC 并明言用作时间基准（arXiv v1，VoR 不可达见 unverified.tsv）。红移：X-shooter 光谱 VIS 臂 Lyman-α 森林起始断点 z~7.3（GCN 39732，低 S/N 未辨认金属线、初步）；光变拟合 z=7.21(+0.18/−0.38)（GCN 39732）、加 GTC z 上限后 photo-z 7.27(+0.14/−0.19)（GCN 39743），mpe_greiner 快照记 7.27，均备查。坐标为 NOT NIR 候选体位置（GCN 39727，来源未标注误差与置信水平）；Swift/XRT 3.5″(90%)（GCN 39734）、EP-FXT 10″(90%)（GCN 39739）备查。T90=11(+3/−2) s（4–100 keV，ECLAIRs）、7.50(+15.80/−5.00) s（15–5000 keV，GRM；GCN 39746 记 7.0(+3.6/−3.7) s）；Cordier+2025 判定 consistent with a classification as a long GRB (type II)，按来源分类与 t90 判 lgrb。alias sb25031405：GCN 39719 原文用名。宿主：Levan+2025 在 109 d NIRCam 蓝端探测到延展暗源、与暗宿主星系一致（候选，不建立 host_galaxy）。测光检索（2026-11-04）：仓内 gcn/archive 全文命中 18 篇（39719/39722/39727/39728/39729/39732/39734/39737/39739/39743/39746/39761/39779/39797/39954/40012/40134/40553），其中 39729/39734/39739 为 X 射线通告（X 射线数据暂不处理）；external/rssgrbag、grbsn_webtool、uvot_grb 无该源记录，mpe_greiner 仅目录参数；ADS 检索命中 23 条，研究论文仅 Cordier+2025（A&A 704 L7）与 Levan+2025（A&A 704 L8）两篇，2026RAA SVOM/VT 仪器文与 COSPAR 摘要无该源测光表。共补 23 行（VT 6、UVOT u 1、X-shooter z 1、NOT J 第二历元 1、ATCA 2、VLA 3、e-MERLIN 1、MeerKAT 6、ALMA 1、DECam i 1），并按 Cordier+2025 重定标/修订既有 10 行（NOT J 与 HAWK-I YJH 改论文定标值、GTC z 上限 24.4→23.9、Keck time 起点→中点、ATCA 窗口补 time_err、VLA/e-MERLIN 补核对注）。GCN 40553 的 NB1008（~23.5 AB 1σ，Apr 2–4）行已于 2026-12-02 按 Issue #1187 补入 1 行（与既有 DECam i 行同取 Apr 3 00:00 UT、半宽 1 d）；Levan+2025 JWST/NIRCam 表 1 共 8 行亦已补入（逐行采用原表绝对 Date 与相应曝光，F090W/F115W 为 2σ 上限、其余误差为 1σ；红端为宿主＋超新星混合光，非纯瞬变）。GCN 39722（VT_R~20，VHF 1bit 快析，13:01:28 UT 起）无曝光时长、中点不可定，仅记于此不入库。【定位更新 2026-11-30（维护者）】坐标精度补全：仍为 NOT/NOTCam NIR 余辉位置（GCN 39727，Cordier+2025 §2 采用），由舍入值 201.3007/−5.282 补足为 201.300666667/−5.281972222，并补 ±0.1″ 不确定度；JWST 相对天体测量（Levan+2025 Appendix B，配准 RMS 0.037″）确认 JWST 源与该位置一致。",
+  "sub_tag": [
+    "lgrb"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "audit": {
+      "auditor": "Rusty-Harpoon@zcode",
+      "date": "2026-11-04",
+      "status": "reviewed"
+    },
+    "bot_created": true,
+    "src": "gcn_llm_extract",
+    "t0_basis": "meta_trigger",
+    "t0_note": "t0 为 meta trigger-time（真实触发时刻）"
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2025A&A...704L...7C,\n       author = {{Cordier}, B. and {Wei}, J.~Y. and {Tanvir}, N.~R. and {Vergani}, S.~D. and {Malesani}, D.~B. and {Fynbo}, J.~P.~U. and {de Ugarte Postigo}, A. and {Saccardi}, A. and {Daigne}, F. and {Atteia}, J.-L. and {Godet}, O. and {G{\\\"o}tz}, D. and {Qiu}, Y.~L. and {Schanne}, S. and {Xin}, L.~P. and {Zhang}, B. and {Zhang}, S.~N. and {Nayana}, A.~J. and {Piro}, L. and {Fausey}, H. and {Schneider}, B. and {Levan}, A.~J. and {Thakur}, A.~L. and {Zhu}, Z.~P. and {Corcoran}, G. and {Rakotondrainibe}, N.~A. and {D'Elia}, V. and {Turpin}, D. and {Ag{\\\"u}{\\'\\i} Fern{\\'a}ndez}, J.~F. and {Aloy}, M.~A. and {An}, J. and {Bai}, M. and {Basa}, S. and {Bernardini}, M.~G. and {Bochenek}, A. and {Brivio}, R. and {Brunet}, M. and {Bruni}, G. and {Cenko}, S.~B. and {Cheng}, Q. and {Chrimes}, A. and {Christensen}, L. and {Claret}, A. and {Coleiro}, A. and {Cotter}, L. and {Crepaldi}, S. and {Deng}, J.~S. and {Dimple} and {Dong}, Y.~W. and {Dornic}, D. and {Evans}, P.~A. and {Eyles-Ferris}, R.~A.~J. and {Ferro}, M. and {Galbany}, L. and {Garnichey}, M. and {Gianfagna}, G. and {Gompertz}, B.~P. and {Goto}, H. and {Habeeb}, N. and {Han}, P.~Y. and {Han}, X.~H. and {Hartmann}, D.~H. and {Heintz}, K.~E. and {Hu}, J.~Y. and {Huang}, M.~H. and {Izzo}, L. and {Jakobsson}, P. and {Kennea}, J.~A. and {Lachaud}, C. and {Laskar}, T. and {Li}, D. and {Li}, H.~L. and {Li}, R.~Z. and {Liu}, X. and {Liu}, Y. and {Lombardi}, G. and {Louvin}, H. and {Maggi}, P. and {Maiolino}, T. and {Mao}, Q.~Y. and {Martin-Carrillo}, A. and {Mercier}, K. and {O'Brien}, P. and {Palmerio}, J.~T. and {Petitjean}, P. and {Pieterse}, D.~L.~A. and {Piron}, F. and {Pugliese}, G. and {Rayson}, B.~C. and {Reynolds}, T. and {Robinet}, F. and {Rossi}, A. and {Salvaterra}, R. and {Th{\\\"o}ne}, C.~C. and {Top{\\c{c}}u}, B. and {Wang}, C.~W. and {Wang}, J. and {Wang}, Y. and {Wu}, C. and {Xiong}, S.~L. and {Xu}, D. and {Yang}, H.~N. and {Yuan}, W.~M. and {Zhang}, Y.~H. and {Zhang}, X.~F. and {Zheng}, S.~J.},\n        title = \"{SVOM GRB 250314A at z ≃ 7.3: An exploding star in the era of re-ionization}\",\n      journal = {\\aap},\n     keywords = {gamma-ray burst: general, galaxies: high-redshift, gamma-ray burst: individual: GRB250314A, High Energy Astrophysical Phenomena},\n         year = 2025,\n        month = dec,\n       volume = {704},\n          eid = {L7},\n        pages = {L7},\n          doi = {10.1051/0004-6361/202556580},\narchivePrefix = {arXiv},\n       eprint = {2507.18783},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2025A&A...704L...7C},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Cordier+2025",
+      "source": "bot",
+      "title": "SVOM GRB 250314A at z ≃ 7.3: An exploding star in the era of re-ionization",
+      "url": "https://ui.adsabs.harvard.edu/abs/2025A&A...704L...7C"
+    },
+    {
+      "bibtex": "@ARTICLE{2025A&A...704L...8L,\n       author = {{Levan}, A.~J. and {Schneider}, B. and {Le Floc'h}, E. and {Brammer}, G. and {Tanvir}, N.~R. and {Malesani}, D.~B. and {Martin-Carrillo}, A. and {Rossi}, A. and {Saccardi}, A. and {Sneppen}, A. and {Vergani}, S.~D. and {An}, J. and {Atteia}, J.-L. and {Bauer}, F.~E. and {Buat}, V. and {Campana}, S. and {Chrimes}, A. and {Corcoran}, G. and {Cordier}, B. and {Cotter}, L. and {Daigne}, F. and {D'Elia}, V. and {De Pasquale}, M. and {de Ugarte Postigo}, A. and {Eyles-Ferris}, R.~A.~J. and {Fausey}, H. and {Fruchter}, A.~S. and {Godet}, O. and {Gompertz}, B.~P. and {G{\\\"o}tz}, D. and {Habeeb}, N. and {Hartmann}, D.~H. and {Izzo}, L. and {Jakobsson}, P. and {Laskar}, T. and {Melandri}, A. and {O'Brien}, P.~T. and {Palmerio}, J.~T. and {Piro}, L. and {Pugliese}, G. and {Qiu}, Y.~L. and {Rayson}, B.~C. and {Salvaterra}, R. and {Schanne}, S. and {Thakur}, A.~L. and {Th{\\\"o}ne}, C.~C. and {Watson}, D. and {Wei}, J.~Y. and {Wiersema}, K. and {Wijers}, R.~A.~M.~J. and {Xin}, L.~P. and {Xu}, D. and {Zhang}, S.~N.},\n        title = \"{JWST reveals a supernova following a gamma-ray burst at z ≃ 7.3}\",\n      journal = {\\aap},\n     keywords = {gamma-ray burst: general, gamma-ray burst: individual: GRB 250314A, galaxies: high-redshift, High Energy Astrophysical Phenomena},\n         year = 2025,\n        month = dec,\n       volume = {704},\n          eid = {L8},\n        pages = {L8},\n          doi = {10.1051/0004-6361/202556581},\narchivePrefix = {arXiv},\n       eprint = {2507.18784},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2025A&A...704L...8L},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Levan+2025",
+      "source": "bot",
+      "title": "JWST reveals a supernova following a gamma-ray burst at z ≃ 7.3",
+      "url": "https://ui.adsabs.harvard.edu/abs/2025A&A...704L...8L"
+    }
+  ],
+  "host_galaxy": null
+}

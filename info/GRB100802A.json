@@ -1,0 +1,67 @@
+{
+  "transient_id": "GRB100802A",
+  "alias": [],
+  "ra": 2.468625068664551,
+  "dec": 47.755306243896484,
+  "T0": "2010-08-02T05:45:36Z",
+  "T0_ref": null,
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Swift/BAT",
+  "redshift": 3.1,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 0.7799999713897705,
+  "pos_ref": "SGA (UVOTGRB)",
+  "redshift_type": null,
+  "redshift_ref": "catalog:mpe_greiner",
+  "comment": "由 UVOTGRB noc-db 光变数据导入新建 (Roming et al. 2017, ApJS, 228, 13)",
+  "sub_tag": [],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": null,
+  "articles": [],
+  "host_galaxy": {
+    "comment": "Perley+2016: Table 3 reports only a host photometric redshift upper limit z<3.1; the AJST redshift value is deliberately null. Table 3 coordinates are explicitly afterglow positions and were not imported as host coordinates. Table 4 photometry is uncorrected for foreground extinction.",
+    "photometry": [
+      {
+        "band": "B",
+        "gext_corr": false,
+        "mag": 26.44,
+        "mag_err": 0.16,
+        "mag_sys": "Vega",
+        "source": "Perley+2016 Table 4 (Keck/LRIS)",
+        "upperlimit": false
+      },
+      {
+        "band": "R",
+        "gext_corr": false,
+        "mag": 25.23,
+        "mag_err": 0.25,
+        "mag_sys": "Vega",
+        "source": "Perley+2016 Table 4 (Keck/LRIS)",
+        "upperlimit": false
+      },
+      {
+        "band": "i",
+        "gext_corr": false,
+        "mag": 26.23,
+        "mag_err": 0.32,
+        "mag_sys": "AB",
+        "source": "Perley+2016 Table 4 (Keck/LRIS)",
+        "upperlimit": false
+      },
+      {
+        "band": "Spitzer-IRAC.I1",
+        "gext_corr": false,
+        "mag": 25.47,
+        "mag_err": 0.43,
+        "mag_sys": "AB",
+        "source": "Perley+2016 Table 4 (Spitzer/IRAC)",
+        "upperlimit": false
+      }
+    ],
+    "source": "Perley+2016"
+  }
+}

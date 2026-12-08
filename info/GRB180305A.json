@@ -1,0 +1,30 @@
+{
+  "transient_id": "GRB180305A",
+  "alias": [
+    "GRB 180305393"
+  ],
+  "ra": 49.66999816894531,
+  "dec": 32.099998474121094,
+  "T0": "2018-03-05T09:26:13.660000Z",
+  "T0_ref": null,
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Fermi/GBM",
+  "redshift": null,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 1.7,
+  "pos_ref": "GCN 22462",
+  "redshift_type": null,
+  "redshift_ref": null,
+  "comment": "由 Fermi LAT 2FLGC 光变数据导入新建 (Ajello+2019)",
+  "sub_tag": [
+    "Fermi-LAT"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": null,
+  "articles": [],
+  "host_galaxy": null
+}

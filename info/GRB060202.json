@@ -1,0 +1,149 @@
+{
+  "transient_id": "GRB060202",
+  "alias": [
+    "BAT 179968"
+  ],
+  "ra": 35.84558,
+  "dec": 38.38436,
+  "T0": "2006-02-02T08:40:55.008000Z",
+  "T0_ref": null,
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Konus-Wind",
+  "redshift": 0.785,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": null,
+  "pos_ref": null,
+  "redshift_type": null,
+  "redshift_ref": "catalog:konus_wind",
+  "comment": "catalog-only: Konus-Wind GRB Catalog with redshifts (Tsvetkova+2017/2021)",
+  "sub_tag": [],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "params": {
+      "eiso": {
+        "err": [
+          4099999999999999400000000000000000000000000000000000,
+          2430000000000000300000000000000000000000000000000000
+        ],
+        "src": "konus_wind",
+        "v": 11119999999999999000000000000000000000000000000000000
+      },
+      "ep_rest": {
+        "err": [
+          551.565,
+          83.89500000000001
+        ],
+        "src": "konus_wind",
+        "v": 221.34000000000003
+      },
+      "epeak_obs": {
+        "err": [
+          309.0,
+          47.0
+        ],
+        "src": "konus_wind",
+        "v": 124.0
+      },
+      "lp_iso": {
+        "err": [
+          560000000000000040000000000000000000000000000000000,
+          479999999999999950000000000000000000000000000000000
+        ],
+        "src": "konus_wind",
+        "v": 1260000000000000000000000000000000000000000000000000
+      }
+    },
+    "params_computed": "2026-11-04"
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2007ApJ...656.1001B,\n       author = {{Butler}, N.~R.},\n        title = \"{On the Early-Time X-Ray Spectra of Swift Afterglows. I. Evidence for Anomalous Soft X-Ray Emission}\",\n      journal = {\\apj},\n     keywords = {Gamma Rays: Bursts, Stars: Supernovae: General, X-Rays: General, Astrophysics},\n         year = 2007,\n        month = feb,\n       volume = {656},\n       number = {2},\n        pages = {1001-1018},\n          doi = {10.1086/510548},\narchivePrefix = {arXiv},\n       eprint = {astro-ph/0604083},\n primaryClass = {astro-ph},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2007ApJ...656.1001B},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Butler+2007",
+      "source": "bot",
+      "title": "On the Early-Time X-Ray Spectra of Swift Afterglows. I. Evidence for Anomalous Soft X-Ray Emission",
+      "url": "https://ui.adsabs.harvard.edu/abs/2007ApJ...656.1001B"
+    },
+    {
+      "bibtex": "@ARTICLE{2024ApJ...977..206Z,\n       author = {{Zhang}, Biao and {Zhong}, Shu-Qing and {Li}, Long and {Dai}, Zi-Gao},\n        title = \"{Signature of Triaxially Precessing Magnetars in Gamma-Ray Burst X-Ray Afterglows}\",\n      journal = {\\apj},\n     keywords = {Gamma-ray bursts, Magnetars, 629, 992, Astrophysics - High Energy Astrophysical Phenomena, Astrophysics - Solar and Stellar Astrophysics},\n         year = 2024,\n        month = dec,\n       volume = {977},\n       number = {2},\n          eid = {206},\n        pages = {206},\n          doi = {10.3847/1538-4357/ad9005},\narchivePrefix = {arXiv},\n       eprint = {2411.15883},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024ApJ...977..206Z},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Zhang+2024",
+      "source": "bot",
+      "title": "Signature of Triaxially Precessing Magnetars in Gamma-Ray Burst X-Ray Afterglows",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024ApJ...977..206Z"
+    },
+    {
+      "bibtex": "@ARTICLE{2021ApJ...908...83T,\n       author = {A. Tsvetkova and D. Frederiks and D. Svinkin and R. Aptekar and T. L. Cline and S. Golenetskii and K. Hurley and A. Lysenko and A. Ridnaia and M. Ulanov},\n       title = {The Konus-Wind catalog of gamma-ray bursts with known redshifts. II. Waiting mode bursts simultaneously detected by Swift/BAT},\n       journal = {ApJ 908 83 (2021)},\n       year = {2021},\n       doi = {10.3847/1538-4357/abd569},\n       eprint = {2012.14849},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2021ApJ...908...83T/abstract},\n}",
+      "name": "Tsvetkova+2021",
+      "source": "bot",
+      "title": "The Konus-Wind catalog of gamma-ray bursts with known redshifts. II. Waiting mode bursts simultaneously detected by Swift/BAT",
+      "url": "https://ui.adsabs.harvard.edu/abs/2021ApJ...908...83T/abstract"
+    }
+  ],
+  "host_galaxy": {
+    "comment": "Perley+2013: Perley+2013 Tables 1–2 identified host; Redshift method as published: nonphotometric_in_VizieR; Table 1 says GRB or host. Host coordinates use the RAH/DEH columns, not the afterglow RAJ2000/DEJ2000 columns. Table 3 magnitudes are uncorrected for foreground Galactic extinction; measurement errors are 1 sigma. Figure 3 describes the upper limits as 2 sigma.\nMerged-field decision: host coordinates taken from Perley+2013 according to the direct-measurement priority rule.\nMerged-field decision: redshift, error, and type taken as one tuple from Perley+2013 according to the recency/method priority rule.",
+    "dec": 38.38455833333333,
+    "photometry": [
+      {
+        "band": "g",
+        "gext_corr": false,
+        "mag": 24.45,
+        "mag_err": 0.07,
+        "mag_sys": "AB",
+        "source": "Perley+2013 Table 3 recno 32 (Keck-I/LRIS; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "R",
+        "gext_corr": false,
+        "mag": 23.51,
+        "mag_err": 0.1,
+        "mag_sys": "Vega",
+        "source": "Perley+2013 Table 3 recno 33 (Keck-I/LRIS; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "I",
+        "gext_corr": false,
+        "mag": 22.9,
+        "mag_err": 0.3,
+        "mag_sys": "Vega",
+        "source": "Perley+2013 Table 3 recno 34 (Keck-I-LRIS; ref=b)",
+        "upperlimit": false
+      },
+      {
+        "band": "K",
+        "gext_corr": false,
+        "mag": 21.31,
+        "mag_err": 0.2,
+        "mag_sys": "Vega",
+        "source": "Perley+2013 Table 3 recno 35 (Gemini-N/NIRI; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "Spitzer-IRAC.I1",
+        "gext_corr": false,
+        "mag": 19.56,
+        "mag_err": 0.14,
+        "mag_sys": "Vega",
+        "source": "Perley+2013 Table 3 recno 36 (Spitzer/IRAC; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "Spitzer-IRAC.I2",
+        "gext_corr": false,
+        "mag": 19.52,
+        "mag_err": 0.21,
+        "mag_sys": "Vega",
+        "source": "Perley+2013 Table 3 recno 37 (Spitzer/IRAC; ref=not stated)",
+        "upperlimit": false
+      }
+    ],
+    "ra": 35.84554166666666,
+    "redshift": 0.785,
+    "redshift_type": "spec",
+    "source": "Perley+2013"
+  }
+}

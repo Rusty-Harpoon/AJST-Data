@@ -1,0 +1,122 @@
+{
+  "transient_id": "GRB190106A",
+  "alias": [
+    "AT2019aacx",
+    "GRB 190106A",
+    "GRB190106.57",
+    "BAT 882252"
+  ],
+  "ra": 29.879958333333335,
+  "dec": 23.845775,
+  "T0": "2019-01-06T13:34:44.611040Z",
+  "T0_ref": "GCN 23615 (Swift/BAT trigger 13:34:44 UT, trigger=882252); 亚秒值取触发仪器官方目录 external/swift_bat (trigger_time=2019-01-06T13:34:44.611040Z, name_alt BAT 882252)",
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Swift/BAT",
+  "redshift": 1.861,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": null,
+  "pos_ref": "Zhu+2023, ApJ 948, 30, doi:10.3847/1538-4357/acbd96 (NEXT 首图 OT 天测位置, Astrometry.net 定标)",
+  "redshift_type": "spec",
+  "redshift_ref": "Zhu+2023, ApJ 948, 30, doi:10.3847/1538-4357/acbd96 (Xinglong 2.16m BFOSC 光谱合并 z=1.861±0.002)",
+  "comment": "T0改锚(§3.2/§3.8):旧值2019-01-06T13:34:47.602Z系Konus-Wind触发时刻(GCN 23637原文\"triggered Konus-Wind at T0=48887.602 s UT (13:34:47.602)\"),非Swift/BAT触发;新值取BAT触发:GCN 23615原文\"At 13:34:44 UT\"(整秒),亚秒以触发仪器官方目录external/swift_bat为准(2019-01-06T13:34:44.611040Z,BAT 882252)。时间轴处置:206行10keV(XRT/Burst Analyser)的time本即BAT触发历元(wt模式107行qdp逐值核对一致,pc 99行按同一历元公式重算mjd),按§3.8路径②保time、重算mjd;GCN行原以47.602锚(+2.990960s平移)、Dainotti+2024 MRT行以44.000锚(−0.611040s平移),均保绝对时刻,逐行comment注明。定位(§3.1,2026-11-30裁定):旧值ra=29.880045833333334,dec=23.845461111111111(TNS AT2019aacx,pos_error=0.5arcsec)留此备查;新值取已发表文献光学对应体天测位置:Zhu+2023(ApJ 948,30)NEXT首图OT坐标R.A.=01h59m31.19s,Dec=+23d50m44.79s(Astrometry.net定标);论文未声明误差与置信水平,pos_error/pos_error_confidence留空。备查:UVOT(GCN 23626)29.87985,23.84552(0.42arcsec,90%);XRT enhanced(GCN 23619)29.88004,23.84544(1.8arcsec,90%)。红移:旧值1.859(GCN 23632,VLT/X-shooter)备查;链条:GCN 23623初报z~0.896(低置信中间值,后撤)→GCN 23629 z=1.86(Xinglong更新)→GCN 23630 z~1.86(GMG)→GCN 23632 z=1.859(VLT/X-shooter)→Zhu+2023 z=1.861±0.002(spec,采纳)。sub_tag依据:t90=78.096±2.085 s(external/swift_bat BAT目录,15-350 keV)→按目录t90判lgrb(§3.9);互证:GCN 23625 T90=76.8±2.4 s;Zhu+2023分类type II,GCN 23637(Konus)亦长暴。alias证据串:新增\"GRB 190106A\"←GCN 23615原文用名;新增\"GRB190106.57\"←GCN 23614原文用名(MASTER对Swift触发之通称,GCN 23616同);新增\"BAT 882252\"←官方目录external/swift_bat的name_alt(BAT 882252)。宿主候选:Zhu+2023 Fig.1该位置处r~24.0 quiescent object(Legacy Survey r-band)为可能宿主,未定论,不建host_galaxy(§3.10)。测光检索留证(2026-12-06):仓内gcn/archive全文检索\"190106A\"命中30篇(23614–23744,24986),逐篇核对后入库/标注;external/rssgrbag无该源,external/grbsn_webtool无该事件;GCN 24986正文实为GRB 190627A晚期DCT观测(其引用GCN 24888/24889均为190627A通告,subject正确),不入本源;GCN 23614 MASTER限值16.06与GCN 23616首组限值16.5同帧互斥且与检出矛盾,仅留comment不入行;GCN 23635另有Jan7 13:30UT非探测(无限值,不可入库)已注于ICSP行;ADS/SciX通道受限(无token,search-limited),主要文献VoR已实取:Zhu+2023 ApJ 948,30(OA PDF,iopscience)+Dainotti+2024 MNRAS 533,4023数据(作者官方grbLC仓库MRT,逐值与GCN互证),VoR MRT原始页面(OUP)反爬未达,已登记audit/unverified.tsv。Gext_corr逐行n的证据:Zhu+2023 Tab.1\"not corrected for Galactic extinction (E(B−V)=0.08)\";GCN 23615/23626 UVOT\"No correction…E(B-V)=0.09\";GCN 23624\"not corrected for galactic dust extinction\";其余各组(GCN 23616/23617/23620/23622/23627/23628/23632/23634/23635/23636/23638/23640/23660/23661/23665/23668/23744)全文检索均无银消改正声明,BOOTES/MASTER(noc-db)行另据Dainotti MRT extcorr=n列——逐行comment已注明。noc-db伪星等家族(§系统性):50行MASTER noc-db行(多位小数幅值：45行5位＋4行4位、零误差、时标不可溯源;FILTER≠NORM_TO且SCALE_FACT≠1.0)置discard=y;11行值与GCN 23616自动测光逐一对应者已按时标修复保留。",
+  "sub_tag": [
+    "lgrb"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "params": {
+      "alpha": {
+        "err": [
+          0.051670000000000105,
+          0.05177999999999994
+        ],
+        "src": "swift_bat",
+        "v": -1.58844
+      },
+      "eiso": {
+        "err": [
+          22500000000000000000000000000000000000000000000000000,
+          15500000000000000000000000000000000000000000000000000
+        ],
+        "src": "minaev2020",
+        "v": 99600000000000000000000000000000000000000000000000000
+      },
+      "ep_rest": {
+        "err": [
+          257.0,
+          120.0
+        ],
+        "src": "minaev2020",
+        "v": 489.0
+      },
+      "grb_type": {
+        "src": "minaev2020",
+        "v": "II"
+      },
+      "lp_iso": {
+        "err": [
+          21436367588340154000000000000000000000000000000000000,
+          13650582864790630000000000000000000000000000000000000
+        ],
+        "src": "guidorzi2025",
+        "v": 37583740428844663000000000000000000000000000000000000
+      },
+      "t90_obs": {
+        "err": 2.085136,
+        "src": "swift_bat",
+        "v": 78.096
+      },
+      "t90_rest": {
+        "err": 0.7293235396991955,
+        "src": "swift_bat",
+        "v": 27.315844700944385
+      },
+      "variability": {
+        "err": 0.009,
+        "src": "guidorzi2025",
+        "v": 0.429
+      }
+    },
+    "params_computed": "2026-11-04",
+    "audit": {
+      "status": "reviewed",
+      "auditor": "Rusty-Harpoon@Zcode(A)",
+      "date": "2026-12-06"
+    }
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2023ApJ...948...30Z,\n       author = {{Zhu}, Zi-Pei and {Xu}, Dong and {Fynbo}, Johan P.~U. and {Fu}, Shao-Yu and {Zhang}, Jun-Bo and {Liu}, Xing and {Jiang}, Shuai-Qing and {Xiao}, Shuo and {Xie}, Wei and {Zou}, Yuan-Chuan and {Gao}, He and {Hartmann}, Dieter and {de Ugarte Postigo}, Antonio and {Kann}, David Alexander and {Della Valle}, Massimo and {Jakobsson}, Pall and {Zafar}, Tayyaba and {D'Elia}, Valerio and {Xin}, Li-Ping and {Wei}, Jian-Yan and {Gao}, Xing and {Liu}, Jin-Zhong and {Lu}, Tian-Hua and {Lei}, Wei-Hua},\n        title = \"{Photometric and Spectroscopic Observations of GRB 190106A: Emission from Reverse and Forward Shocks with Late-time Energy Injection}\",\n      journal = {\\apj},\n     keywords = {Gamma-ray bursts, 629, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2023,\n        month = may,\n       volume = {948},\n       number = {1},\n          eid = {30},\n        pages = {30},\n          doi = {10.3847/1538-4357/acbd96},\narchivePrefix = {arXiv},\n       eprint = {2302.09722},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2023ApJ...948...30Z},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Zhu+2023",
+      "source": "bot",
+      "title": "Photometric and Spectroscopic Observations of GRB 190106A: Emission from Reverse and Forward Shocks with Late-time Energy Injection",
+      "url": "https://ui.adsabs.harvard.edu/abs/2023ApJ...948...30Z"
+    },
+    {
+      "bibtex": "@ARTICLE{2024arXiv240502263D,\n       author = {M. G. Dainotti and B. De Simone and R. F. Mohideen Malik and V. Pasumarti and D. Levine and N. Saha and B. Gendre and D. Kido and A. M. Watson and R. L. Becerra and S. Belkin and S. Desai and A. C. C. do E. S. Pedreira and U. Das and L. Li and S. R. Oates and S. B. Cenko and A. Pozanenko and A. Volnova and Y. -D. Hu and A. J. Castro-Tirado and N. B. Orange and T. J. Moriya and N. Fraija and Y. Niino and E. Rinaldi and N. R. Butler and J. d. J. G. Gonzalez and A. S. Kutyrev and W. H. Lee and X. Prochaska and E. Ramirez-Ruiz and M. Richer and M. H. Siegel and K. Misra and A. Rossi and C. Lopresti and U. Quadri and L. Strabla and N. Ruocco and S. Leonini and M. Conti and P. Rosi and L. M. T. Ramirez and S. Zola and I. Jindal and R. Kumar and L. Chan and M. Fuentes and G. Lambiase and K. K. Kalinowski and W. Jamal},\n       title = {An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution},\n       journal = {arXiv e-prints},\n       year = {2024},\n       eprint = {2405.02263},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract},\n}",
+      "name": "Dainotti+2024",
+      "source": "bot",
+      "title": "An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2019arXiv191209810M,\n       author = {P. Y. Minaev and A. S. Pozanenko},\n       title = {The Ep,i - Eiso correlation: type I gamma-ray bursts and the new classification method},\n       journal = {arXiv e-prints},\n       year = {2020},\n       doi = {10.1093/mnras/stz3611},\n       eprint = {1912.09810},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2019arXiv191209810M/abstract},\n}",
+      "name": "Minaev+2020",
+      "source": "bot",
+      "title": "The Ep,i - Eiso correlation: type I gamma-ray bursts and the new classification method",
+      "url": "https://ui.adsabs.harvard.edu/abs/2019arXiv191209810M/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2024A&A...690A.261G,\n       author = {C. Guidorzi and R. Maccary and A. Tsvetkova and S. Kobayashi and L. Amati and L. Bazzanini and M. Bulla and A. E. Camisasca and L. Ferro and D. Frederiks and F. Frontera and A. Lysenko and M. Maistrello and A. Ridnaia and D. Svinkin and M. Ulanov},\n       title = {New results on the gamma-ray burst variability-luminosity relation},\n       journal = {A&A, 690, A261 (2024)},\n       year = {2024},\n       doi = {10.1051/0004-6361/202451401},\n       eprint = {2409.01644},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024A&A...690A.261G/abstract},\n}",
+      "name": "Guidorzi+2024",
+      "source": "bot",
+      "title": "New results on the gamma-ray burst variability-luminosity relation",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024A&A...690A.261G/abstract"
+    }
+  ],
+  "host_galaxy": null
+}

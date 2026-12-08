@@ -1,0 +1,194 @@
+{
+  "transient_id": "GRB050904A",
+  "alias": [
+    "GRB 050904",
+    "BAT 153514",
+    "Swift 153514"
+  ],
+  "ra": 13.71179167,
+  "dec": 14.08611111,
+  "T0": "2005-09-04T01:51:44.29Z",
+  "T0_ref": "GCN 3910（Swift/BAT 官方触发通告：At 01:51:44 UT, Swift-BAT triggered and located GRB050904 (trigger=153514)）；亚秒 0.29 s 取触发仪器官方目录 external/swift_bat trigger_time=2005-09-04T01:51:44.29Z（external/swift_grb、external/konus_wind 同值互证）；亚秒级差异直接改 T0，未写 T0_offset（§3.2/§3.8）",
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Swift/BAT",
+  "redshift": 6.295,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": null,
+  "pos_ref": "Tagliaferri et al. 2005, A&A 443, L1 (arXiv:astro-ph/0509766) 正文：alpha_J2000=00h54m50.83s, delta_J2000=+14d05'10.0\"（VLT ISAAC/CAHA 光学与 NIR 对应体天测位；原文未给定位误差）",
+  "redshift_type": "spec",
+  "redshift_ref": "Kawai et al. 2006, Nature 440, 184（z=6.295，光谱）；GCN 3937（z=6.29±0.01，Subaru/FOCAS）；旁证：Totani et al. 2006, PASJ 58, 485（z_metal=6.295）、Berger et al. 2006 正文、external/swift_grb redshift 6.295(S)",
+  "comment": "定位改判（§3.1 定位优先级）：ra/dec 13.670833,+14.133333（external/mpe_greiner 快照位 13.670833,+14.133333 原样转录，3′ 级；备查 GCN 3910 BAT 在轨位 13.670,+14.138 ±3′(90%)——RA 相合、Dec 不合）→ 13.71179167,+14.08611111（已发表 VoR 光学/NIR 对应体天测位，Tagliaferri et al. 2005 A&A 443,L1：00h54m50.83s +14d05'10.0\"）。旧值留此备查。原文未给定位误差→pos_error 留空；pos_error_confidence 不沿用 XRT 的 90% 口径，留空（原文未标注置信水平）。备查：GCN 3920 XRT 精化位 00:54:50.6 +14:05:04.5（6\" 半径 90%）；GCN 3922 SOAR 天测位 00:54:50.794 ±1.6\"(RA) ±2.3\"(Dec)；GCN 3921 VLT/TNG 位 00:54:50.8 +14:05:10.0；Berger et al. 2006 HST/IRTF 天测 1σ≈0.05\"（其 NICMOS 印出坐标为宿主天体，位于余辉位东南 0.08\"）；external/swift_grb、external/konus_wind、external/uvot_grb、external/rssgrbag 均收 13.7116,+14.0859。T0：原 01:51:44Z（GCN 3910 整秒）→ 01:51:44.29Z（触发仪器官方目录 external/swift_bat 亚秒值，swift_grb/konus_wind 同值互证）；只差亚秒直接改 T0、不写 T0_offset。T0 改动后全表 mjd=T0+time 重算（§3.8「保 time、重算 mjd」路径：XRT/BA 行的 time 本以 BAT 触发为纪元），411 行 10keV 行只动 mjd 一列、source 列保持空（1:1 断言）。红移 z=6.295 光谱红移（Kawai+2006 Nature 440,184；GCN 3937 z=6.29±0.01；Totani+2006 PASJ 58,485 金属线证认 z_metal=6.295）；redshift_type 由 null 改 spec。alias 证据：GRB 050904＝GCN 3910 原文用名；BAT 153514＝external/swift_bat name_alt（官方 Swift/BAT 目录名）；Swift 153514＝external/swift_grb name_alt（官方 Swift 目录名）。sub_tag=lgrb 依据：t90=181.576±16.306 s（15-350 keV，external/swift_bat 官方目录，即 params.t90_obs），GCN 3938 精化分析另给 T90=225±10 s（15-350 keV）；均 >120 s，按目录 t90 判 lgrb。测光检索留证（2026-12-06）：仓内 gcn/archive 全文检索 \"050904\" 命中 32 篇，其中 3910/3911/3912/3913/3916/3917/3920/3921/3922/3923/3924/3925/3929/3932/3937/3938/3939/5300/6018 为本源观测或参数通告（其余仅提及，无测光）；external/rssgrbag 命中 1 行（VLA 8.46GHz 0.076±0.014 mJy @35.3 d，与 lc 行逐值一致）；external/grbsn_webtool 无 050904 事件目录；external/uvot_grb 仅目录级参数（UVOT 测光经 GCN 3923 官方通告逐值核对，无 Dainotti grbLC \"Oates\" 块冲突，UVOT mag_system=Vega 经官方零点惯例核对无误）；Dainotti+2024 grbLC 数据发布 (github.com/SLAC-Gamma-Rays/grbLC) 050904A_mag.txt 61 行逐行核对。本次补录：GCN 3916 Cordell-Lorenz 极限 20.5 (G)、Tagliaferri+2005 Table 1 漏录 FORS2 I2=24.10±0.18、Berger+2006 NICMOS F160W=26.1±0.2 (AB)；新增 3 行、修订 86 行（非 X 射线，含复查补齐的行413），411 行 X 射线仅 mjd 随 T0 重算。文献渠道受阻留痕（均登记 audit/unverified.tsv）：Nature（idp cookie wall）、A&A aanda.org（DataDome 403）、IOP（Cloudflare）、OUP/PASJ（403）、AIP（Cloudflare 403）、CDS-VizieR（连接失败）——分别以 arXiv 版替代（Haislip astro-ph/0509660、Tagliaferri astro-ph/0509766、Totani astro-ph/0512154、Berger astro-ph/0603689）；Kawai+2006 Nature 无 arXiv 版，z=6.295 由 GCN 3937+Totani+官方目录 z_ref 三方互证；Boër+2006（AIP Conf. Proc. 836, 271，grbLC 6 行 Ic=15.2-15.8 的标注出处）完全不可达，该 6 行系 noc-db 归一化伪星等已 discard=y。host_galaxy：Savaglio+2009 表 2 H=26.79±0.32 AB 伪测光保留原样；Berger+2006 宿主 F160W=26.7±0.2、GCN 6018 2006-07-22 F160W>27.2 为宿主主导（余辉已灭），未入本源 lc。",
+  "sub_tag": [
+    "lgrb"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "params": {
+      "alpha": {
+        "err": [
+          0.06623000000000001,
+          0.0657700000000001
+        ],
+        "src": "swift_bat",
+        "v": -1.23274
+      },
+      "e_gamma": {
+        "err": [
+          568999999999999960000000000000000000000000000000000,
+          555999999999999950000000000000000000000000000000000
+        ],
+        "src": "konus_wind",
+        "v": 2221000000000000000000000000000000000000000000000000
+      },
+      "eiso": {
+        "err": [
+          204000000000000000000000000000000000000000000000000000,
+          187500000000000000000000000000000000000000000000000000
+        ],
+        "src": "konus_wind",
+        "v": 1477000000000000000000000000000000000000000000000000000
+      },
+      "ep_rest": {
+        "err": [
+          809.745,
+          576.305
+        ],
+        "src": "konus_wind",
+        "v": 2866.935
+      },
+      "epeak_obs": {
+        "err": [
+          111.0,
+          79.0
+        ],
+        "src": "konus_wind",
+        "v": 393.0
+      },
+      "grb_type": {
+        "src": "minaev2020",
+        "v": "II"
+      },
+      "lp_iso": {
+        "err": [
+          38479999999999996000000000000000000000000000000000000,
+          37340000000000003000000000000000000000000000000000000
+        ],
+        "src": "konus_wind",
+        "v": 170900000000000010000000000000000000000000000000000000
+      },
+      "t90_obs": {
+        "err": 16.30626,
+        "src": "swift_bat",
+        "v": 181.576
+      },
+      "t90_rest": {
+        "err": 2.2352652501713504,
+        "src": "swift_bat",
+        "v": 24.890472926662095
+      },
+      "variability": {
+        "err": 0.028,
+        "src": "guidorzi2025",
+        "v": 0.078
+      }
+    },
+    "params_computed": "2026-11-04",
+    "audit": {
+      "status": "reviewed",
+      "auditor": "Rusty-Harpoon@Zcode(A)",
+      "date": "2026-12-06"
+    }
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2024arXiv240502263D,\n       author = {M. G. Dainotti and B. De Simone and R. F. Mohideen Malik and V. Pasumarti and D. Levine and N. Saha and B. Gendre and D. Kido and A. M. Watson and R. L. Becerra and S. Belkin and S. Desai and A. C. C. do E. S. Pedreira and U. Das and L. Li and S. R. Oates and S. B. Cenko and A. Pozanenko and A. Volnova and Y. -D. Hu and A. J. Castro-Tirado and N. B. Orange and T. J. Moriya and N. Fraija and Y. Niino and E. Rinaldi and N. R. Butler and J. d. J. G. Gonzalez and A. S. Kutyrev and W. H. Lee and X. Prochaska and E. Ramirez-Ruiz and M. Richer and M. H. Siegel and K. Misra and A. Rossi and C. Lopresti and U. Quadri and L. Strabla and N. Ruocco and S. Leonini and M. Conti and P. Rosi and L. M. T. Ramirez and S. Zola and I. Jindal and R. Kumar and L. Chan and M. Fuentes and G. Lambiase and K. K. Kalinowski and W. Jamal},\n       title = {An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution},\n       journal = {arXiv e-prints},\n       year = {2024},\n       eprint = {2405.02263},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract},\n}",
+      "name": "Dainotti+2024",
+      "source": "bot",
+      "title": "An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2019arXiv191209810M,\n       author = {P. Y. Minaev and A. S. Pozanenko},\n       title = {The Ep,i - Eiso correlation: type I gamma-ray bursts and the new classification method},\n       journal = {arXiv e-prints},\n       year = {2020},\n       doi = {10.1093/mnras/stz3611},\n       eprint = {1912.09810},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2019arXiv191209810M/abstract},\n}",
+      "name": "Minaev+2020",
+      "source": "bot",
+      "title": "The Ep,i - Eiso correlation: type I gamma-ray bursts and the new classification method",
+      "url": "https://ui.adsabs.harvard.edu/abs/2019arXiv191209810M/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2021ApJ...908...83T,\n       author = {A. Tsvetkova and D. Frederiks and D. Svinkin and R. Aptekar and T. L. Cline and S. Golenetskii and K. Hurley and A. Lysenko and A. Ridnaia and M. Ulanov},\n       title = {The Konus-Wind catalog of gamma-ray bursts with known redshifts. II. Waiting mode bursts simultaneously detected by Swift/BAT},\n       journal = {ApJ 908 83 (2021)},\n       year = {2021},\n       doi = {10.3847/1538-4357/abd569},\n       eprint = {2012.14849},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2021ApJ...908...83T/abstract},\n}",
+      "name": "Tsvetkova+2021",
+      "source": "bot",
+      "title": "The Konus-Wind catalog of gamma-ray bursts with known redshifts. II. Waiting mode bursts simultaneously detected by Swift/BAT",
+      "url": "https://ui.adsabs.harvard.edu/abs/2021ApJ...908...83T/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2024A&A...690A.261G,\n       author = {C. Guidorzi and R. Maccary and A. Tsvetkova and S. Kobayashi and L. Amati and L. Bazzanini and M. Bulla and A. E. Camisasca and L. Ferro and D. Frederiks and F. Frontera and A. Lysenko and M. Maistrello and A. Ridnaia and D. Svinkin and M. Ulanov},\n       title = {New results on the gamma-ray burst variability-luminosity relation},\n       journal = {A&A, 690, A261 (2024)},\n       year = {2024},\n       doi = {10.1051/0004-6361/202451401},\n       eprint = {2409.01644},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024A&A...690A.261G/abstract},\n}",
+      "name": "Guidorzi+2024",
+      "source": "bot",
+      "title": "New results on the gamma-ray burst variability-luminosity relation",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024A&A...690A.261G/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2005astro1205Z,\n       author = {Y. C. Zou and Z. G. Dai and D. Xu},\n       title = {Is GRB 050904 a super-long burst?},\n       journal = {Astrophys.J.646:1098-1103,2006},\n       year = {2005},\n       doi = {10.1086/504965},\n       eprint = {astro-ph/0511205},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2005astro1205Z/abstract},\n}",
+      "name": "Zou+2005",
+      "source": "bot",
+      "title": "Is GRB 050904 a super-long burst?",
+      "url": "https://ui.adsabs.harvard.edu/abs/2005astro1205Z/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2006Natur.440..181H,\n       author = {J. Haislip and M. Nysewander and D. Reichart and A. Levan and N. Tanvir and S. Cenko and D. Fox and P. Price and A. Castro-Tirado and J. Gorosabel and C. Evans and E. Figueredo and C. MacLeod and J. Kirschbrown and M. Jelinek and S. Guziy and A. de Ugarte Postigo and E. Cypriano and A. LaCluyze and J. Graham and R. Priddey and R. Chapman and J. Rhoads and A. Fruchter and D. Lamb and C. Kouveliotou and R. Wijers and B. Schmidt and A. Soderberg and S. Kulkarni and F. Harrison and D. Moon and A. Gal-Yam and M. Kasliwal and R. Hudec and S. Vitek and P. Kubanek and J. Crain and A. Foster and M. Bayliss and J. Clemens and J. Bartelme},\n       title = {Discovery and identification of the very high redshift afterglow of GRB 050904},\n       journal = {Nature 440:181-183,2006},\n       year = {2005},\n       doi = {10.1038/nature04552},\n       eprint = {astro-ph/0509660},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2006Natur.440..181H/abstract},\n}",
+      "name": "Haislip+2005",
+      "source": "bot",
+      "title": "Discovery and identification of the very high redshift afterglow of GRB 050904",
+      "url": "https://ui.adsabs.harvard.edu/abs/2006Natur.440..181H/abstract"
+    },
+    {
+      "name": "Tagliaferri+2005",
+      "url": "https://arxiv.org/abs/astro-ph/0509766",
+      "title": "GRB 050904 at redshift 6.3: observations of the most distant GRB",
+      "bibtex": "@ARTICLE{2005A&A...443L...1T,\n  author = {G. Tagliaferri and others},\n  title = {GRB 050904 at redshift 6.3: observations of the most distant GRB},\n  journal = {A\\&A},\n  year = {2005},\n  volume = {443},\n  pages = {L1},\n  eprint = {astro-ph/0509766}\n}",
+      "source": "Rusty-Harpoon@Zcode(A)"
+    },
+    {
+      "name": "Kawai+2006",
+      "url": "https://ui.adsabs.harvard.edu/abs/2006Natur.440..184K/abstract",
+      "title": "An optical spectrum of the afterglow of a gamma-ray burst at a redshift of z = 6.295",
+      "bibtex": "@ARTICLE{2006Natur.440..184K,\n  author = {N. Kawai and others},\n  title = {An optical spectrum of the afterglow of a gamma-ray burst at a redshift of z = 6.295},\n  journal = {Nature},\n  year = {2006},\n  volume = {440},\n  pages = {184},\n}",
+      "source": "Rusty-Harpoon@Zcode(A)"
+    },
+    {
+      "name": "Totani+2006",
+      "url": "https://arxiv.org/abs/astro-ph/0512154",
+      "title": "Implications for Cosmic Reionization from the Optical Afterglow Spectrum of the Gamma-Ray Burst 050904 at z = 6.3",
+      "bibtex": "@ARTICLE{2006PASJ...58..485T,\n  author = {T. Totani and N. Kawai and G. Kosugi and others},\n  title = {Implications for Cosmic Reionization from the Optical Afterglow Spectrum of the Gamma-Ray Burst 050904 at z = 6.3},\n  journal = {PASJ},\n  year = {2006},\n  volume = {58},\n  pages = {485},\n  doi = {10.1093/pasj/58.3.485},\n  eprint = {astro-ph/0512154}\n}",
+      "source": "Rusty-Harpoon@Zcode(A)"
+    },
+    {
+      "name": "Berger+2006",
+      "url": "https://doi.org/10.1086/519511",
+      "title": "Hubble Space Telescope and Spitzer Observations of the Afterglow and Host Galaxy of GRB 050904 at z = 6.295",
+      "bibtex": "@ARTICLE{2007ApJ...665..102B,\n  author = {E. Berger and R. Chary and L. L. Cowie and others},\n  title = {Hubble Space Telescope and Spitzer Observations of the Afterglow and Host Galaxy of GRB 050904 at z = 6.295},\n  journal = {ApJ},\n  year = {2007},\n  volume = {665},\n  pages = {102},\n  doi = {10.1086/519511},\n  eprint = {astro-ph/0603689}\n}",
+      "source": "Rusty-Harpoon@Zcode(A)"
+    }
+  ],
+  "host_galaxy": {
+    "comment": "Savaglio+2009: GRB type in Table 1: long. Table 2 is pseudophotometry in AB magnitudes, corrected for Galactic extinction; it is not a complete list of all original observed photometry. No host coordinates, redshift uncertainty, or redshift method are reported in Tables 1-2.\nSavaglio+2009: Source access: arXiv v3 Table 1–2 TeX was used after the IOP VoR/MRT route was blocked; this is a documented substitution.\nMerged-field decision: redshift, error, and type taken as one tuple from Savaglio+2009 according to the recency/method priority rule.",
+    "photometry": [
+      {
+        "band": "H",
+        "gext_corr": true,
+        "mag": 26.79,
+        "mag_err": 0.32,
+        "mag_sys": "AB",
+        "source": "Savaglio et al. 2009, Table 2",
+        "upperlimit": false
+      }
+    ],
+    "redshift": 6.295,
+    "source": "Savaglio+2009"
+  }
+}

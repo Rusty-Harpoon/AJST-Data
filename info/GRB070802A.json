@@ -1,0 +1,152 @@
+{
+  "transient_id": "GRB070802A",
+  "alias": [],
+  "ra": 36.85,
+  "dec": -55.533333,
+  "T0": "2007-08-02T07:07:25Z",
+  "T0_ref": null,
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Swift/BAT",
+  "redshift": 2.45,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 2.1,
+  "pos_ref": "GCN 6702",
+  "redshift_type": null,
+  "redshift_ref": null,
+  "comment": null,
+  "sub_tag": [
+    "lgrb"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "params": {
+      "alpha": {
+        "err": [
+          0.24644,
+          0.25845000000000007
+        ],
+        "src": "swift_bat",
+        "v": -1.75011
+      },
+      "grb_type": {
+        "src": "sub_tag",
+        "v": "II"
+      },
+      "t90_obs": {
+        "err": 2.500653,
+        "src": "swift_bat",
+        "v": 15.8
+      },
+      "t90_rest": {
+        "err": 0.7248269565217391,
+        "src": "swift_bat",
+        "v": 4.579710144927537
+      }
+    },
+    "params_computed": "2026-11-04"
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2024arXiv240502263D,\n       author = {M. G. Dainotti and B. De Simone and R. F. Mohideen Malik and V. Pasumarti and D. Levine and N. Saha and B. Gendre and D. Kido and A. M. Watson and R. L. Becerra and S. Belkin and S. Desai and A. C. C. do E. S. Pedreira and U. Das and L. Li and S. R. Oates and S. B. Cenko and A. Pozanenko and A. Volnova and Y. -D. Hu and A. J. Castro-Tirado and N. B. Orange and T. J. Moriya and N. Fraija and Y. Niino and E. Rinaldi and N. R. Butler and J. d. J. G. Gonzalez and A. S. Kutyrev and W. H. Lee and X. Prochaska and E. Ramirez-Ruiz and M. Richer and M. H. Siegel and K. Misra and A. Rossi and C. Lopresti and U. Quadri and L. Strabla and N. Ruocco and S. Leonini and M. Conti and P. Rosi and L. M. T. Ramirez and S. Zola and I. Jindal and R. Kumar and L. Chan and M. Fuentes and G. Lambiase and K. K. Kalinowski and W. Jamal},\n       title = {An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution},\n       journal = {arXiv e-prints},\n       year = {2024},\n       eprint = {2405.02263},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract},\n}",
+      "name": "Dainotti+2024",
+      "source": "bot",
+      "title": "An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract"
+    }
+  ],
+  "host_galaxy": {
+    "comment": "Hjorth+2012: TOUGH Table 3 identified host. Redshift note='A*', reference(s)='41,3'; E/AE/AE* denote host emission-line redshifts, A/A* afterglow absorption spectroscopy, and P afterglow photometric redshift. Host R/Ks magnitudes are observed Vega magnitudes, uncorrected for foreground extinction; upper-limit confidence levels were not stated.\nPerley+2013: Perley+2013 Tables 1–2 identified host; Redshift method as published: nonphotometric_in_VizieR; Table 1 says GRB or host. Host coordinates use the RAH/DEH columns, not the afterglow RAJ2000/DEJ2000 columns. Table 3 magnitudes are uncorrected for foreground Galactic extinction; measurement errors are 1 sigma. Figure 3 describes the upper limits as 2 sigma.\nKrühler+2015: Host emission-line spectroscopy from the X-shooter sample; no per-source redshift uncertainty is stated in the CDS table. Coordinates are J2000 eq_FK5 positions from Simbad via the CDS/VizieR table, not new astrometry measured by this paper. The paper states that fluxes, spectra, and photometry are corrected for Galactic foreground reddening; incidental AB magnitudes therefore have gext_corr=true.\nHjorth+2012: Source access: arXiv v2 Table 3 TeX was used after the IOP VoR/MRT route was blocked; this is a documented substitution.\nKrühler+2015: Source access: CDS/VizieR J/A+A/581/A125 plus arXiv HTML for paper-only values and appendices; the A&A full-text route returned 403.\nMerged-field decision: host coordinates taken from Hjorth+2012 according to the direct-measurement priority rule.\nMerged-field decision: redshift, error, and type taken as one tuple from Krühler+2015 according to the recency/method priority rule.",
+    "dec": -55.527433333333335,
+    "photometry": [
+      {
+        "band": "R",
+        "gext_corr": false,
+        "mag": 25.11,
+        "mag_err": 0.21,
+        "mag_sys": "Vega",
+        "source": "Hjorth+2012 Table 3",
+        "upperlimit": false
+      },
+      {
+        "band": "Ks",
+        "gext_corr": false,
+        "mag": 21.27,
+        "mag_err": 0.41,
+        "mag_sys": "Vega",
+        "source": "Hjorth+2012 Table 3",
+        "upperlimit": false
+      },
+      {
+        "band": "i",
+        "gext_corr": false,
+        "mag": 25.5,
+        "mag_err": 0.3,
+        "mag_sys": "AB",
+        "source": "Perley+2013 Table 3 recno 127 (NTT/EFOSC; ref=c)",
+        "upperlimit": false
+      },
+      {
+        "band": "F105W",
+        "gext_corr": false,
+        "mag": 24.75,
+        "mag_err": 0.09,
+        "mag_sys": "AB",
+        "source": "Perley+2013 Table 3 recno 128 (HST/WFC3; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "J",
+        "gext_corr": false,
+        "mag": 23.6,
+        "mag_err": 0.3,
+        "mag_sys": "Vega",
+        "source": "Perley+2013 Table 3 recno 129 (VLT/HAWK-I; ref=c)",
+        "upperlimit": false
+      },
+      {
+        "band": "F160W",
+        "gext_corr": false,
+        "mag": 24.05,
+        "mag_err": 0.05,
+        "mag_sys": "AB",
+        "source": "Perley+2013 Table 3 recno 130 (HST/WFC3; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "K",
+        "gext_corr": false,
+        "mag": 21.27,
+        "mag_err": 0.41,
+        "mag_sys": "Vega",
+        "source": "Perley+2013 Table 3 recno 131 (VLT/ISAAC; ref=a)",
+        "upperlimit": false
+      },
+      {
+        "band": "Spitzer-IRAC.I1",
+        "gext_corr": false,
+        "mag": 21.54,
+        "mag_err": 0.4,
+        "mag_sys": "Vega",
+        "source": "Perley+2013 Table 3 recno 132 (Spitzer/IRAC; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "Spitzer-IRAC.I2",
+        "gext_corr": false,
+        "mag": 20.33,
+        "mag_err": 0.24,
+        "mag_sys": "Vega",
+        "source": "Perley+2013 Table 3 recno 133 (Spitzer/IRAC; ref=not stated)",
+        "upperlimit": false
+      }
+    ],
+    "ra": 36.89884166666666,
+    "redshift": 2.4538,
+    "redshift_type": "spec",
+    "source": "Hjorth+2012; Perley+2013; Krühler+2015"
+  }
+}

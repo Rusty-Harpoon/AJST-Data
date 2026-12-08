@@ -1,0 +1,33 @@
+{
+  "transient_id": "GRB061202",
+  "alias": [],
+  "ra": 105.255,
+  "dec": -74.602,
+  "T0": "2006-12-02T08:11:45Z",
+  "T0_ref": null,
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Swift/BAT",
+  "redshift": 2.2543,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 348.0,
+  "pos_ref": "GCN 5887",
+  "redshift_type": null,
+  "redshift_ref": "catalog:mpe_greiner",
+  "comment": "由 UKSSDC Burst Analyser XRT 光变导入新建 (Evans+2007,2009)",
+  "sub_tag": [],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": null,
+  "articles": [],
+  "host_galaxy": {
+    "comment": "Krühler+2015: Host emission-line spectroscopy from the X-shooter sample; no per-source redshift uncertainty is stated in the CDS table. Coordinates are J2000 eq_FK5 positions from Simbad via the CDS/VizieR table, not new astrometry measured by this paper. The paper states that fluxes, spectra, and photometry are corrected for Galactic foreground reddening; incidental AB magnitudes therefore have gext_corr=true.\nKrühler+2015: Source access: CDS/VizieR J/A+A/581/A125 plus arXiv HTML for paper-only values and appendices; the A&A full-text route returned 403.\nMerged-field decision: host coordinates taken from Krühler+2015 according to the direct-measurement priority rule.\nMerged-field decision: redshift, error, and type taken as one tuple from Krühler+2015 according to the recency/method priority rule.",
+    "dec": -74.69858,
+    "ra": 105.52579,
+    "redshift": 2.2543,
+    "redshift_type": "spec",
+    "source": "Krühler+2015"
+  }
+}

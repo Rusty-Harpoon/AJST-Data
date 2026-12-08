@@ -1,0 +1,48 @@
+{
+  "transient_id": "ZTF19abvizsw",
+  "alias": [
+    "AT2019pim"
+  ],
+  "ra": 279.4732,
+  "dec": 61.4988,
+  "T0": "2019-09-01T00:00:00Z",
+  "T0_ref": "GCN 25639/25982 记录的发现日期（2019-09-01）；精确首次探测为 MJD 58728.1798≈2019-09-02T04:19Z（Perley+2025），为与既有 lc 的 time 偏移自洽，T0 维持原值",
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Fermi/GBM",
+  "redshift": 1.2592,
+  "tag": [
+    "grb",
+    "orphan-afterglow"
+  ],
+  "pos_error": null,
+  "pos_ref": "Perley+2025；与 TNS（279.4728197, +61.4979839）一致",
+  "redshift_type": "spec",
+  "redshift_ref": "Perley+2025（2025MNRAS.537.2362P）：吸收线 z=1.2592±0.0004（技术上为下限，z<2.2 上限）",
+  "comment": "2026-11-04 SciX 补充：该源即 AT2019pim（Perley+2025，慢升起亮 orphan afterglow，GW 触发 S190901ap 随访中发现但与引力波无关）；修正红移/坐标/T0，补 orphan-afterglow 标签与别名，移除误挂的 Ho+2020（2020blt）文献（仅元数据）。",
+  "sub_tag": [],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "bot_created": true,
+    "src": "gcn_llm_extract",
+    "t0_basis": "meta_trigger",
+    "t0_note": "t0 为 meta trigger-time（真实触发时刻）"
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2022JApA...43...11G,\n       author = {{Gupta}, Rahul and {Kumar}, Amit and {Pandey}, Shashi Bhushan and {Castro-Tirado}, A.~J. and {Ghosh}, Ankur and {Dimple} and {Hu}, Y.-D. and {Fern{\\'a}ndez-Garc{\\'\\i}a}, E. and {Caballero-Garc{\\'\\i}a}, M.~D. and {Castro-Tirado}, M. {\\'A}. and {Hedrosa}, R.~P. and {Hermelo}, I. and {Vico}, I. and {Misra}, Kuntal and {Kumar}, Brajesh and {Aryan}, Amar and {Tiwari}, Sugriva Nath},\n        title = \"{Revealing nature of GRB 210205A, ZTF21aaeyldq (AT2021any) and follow-up observations with the 4K{\\texttimes}4K CCD imager + 3.6m DOT}\",\n      journal = {Journal of Astrophysics and Astronomy},\n     keywords = {Gamma-ray burst: general{\\textemdash}gamma-ray burst: individual: GRB 210205A and ZTF21aaeyldq{\\textemdash}methods: data analysis{\\textemdash}telescope, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2022,\n        month = jun,\n       volume = {43},\n       number = {1},\n          eid = {11},\n        pages = {11},\n          doi = {10.1007/s12036-021-09794-4},\narchivePrefix = {arXiv},\n       eprint = {2111.11795},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2022JApA...43...11G},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Gupta+2022",
+      "source": "bot",
+      "title": "Revealing nature of GRB 210205A, ZTF21aaeyldq (AT2021any) and follow-up observations with the 4Ktexttimes4K CCD imager + 3.6m DOT",
+      "url": "https://ui.adsabs.harvard.edu/abs/2022JApA...43...11G"
+    },
+    {
+      "name": "Perley+2025",
+      "source": "bot",
+      "title": "The luminous, slow-rising orphan afterglow AT2019pim as a candidate magnetar-driven outburst",
+      "url": "https://ui.adsabs.harvard.edu/abs/2025MNRAS.537.2362P"
+    }
+  ],
+  "host_galaxy": null
+}

@@ -1,0 +1,99 @@
+{
+  "transient_id": "GRB230307A",
+  "alias": [
+    "AT2023vfi",
+    "GRB230307656"
+  ],
+  "ra": 60.8584167,
+  "dec": -75.3785444,
+  "T0": "2023-03-07T15:44:06.67Z",
+  "T0_ref": "GCN 33405/33407（Fermi GBM trigger 699896651，原文 15:44:06.67 UT on 07 March 2023）；external/fermi_gbm trigger_time=2023-03-07T15:44:06.671Z（1 ms 差备查）；旧值 2023-03-07T15:44:06Z（整数秒）",
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Fermi/GBM",
+  "redshift": 0.0646,
+  "tag": [
+    "grb",
+    "kilonova"
+  ],
+  "pos_error": 0.05,
+  "pos_ref": "https://doi.org/10.1038/s41586-023-06759-1",
+  "redshift_type": "spec",
+  "redshift_ref": "10.1038/s41586-023-06759-1（G1 光谱红移，MUSE；旧值 catalog:guidorzi2025 备查）",
+  "comment": "2026-12-05 审核（Rusty-Harpoon@Zcode(A)，PR #1481）。\n定位：原导入 ra=60.858371, dec=-75.378561（TNS AT2023vfi 发现包坐标，0.5″，浮点残渣已清）→ 按 §3.1 改用已发表文献光学对应体天体测量位 ra=04:03:26.02, dec=-75:22:42.76（60.8584167,-75.3785444，0.05″/轴，由 JWST 成像测定；Levan+2024 Methods 明文，doi:10.1038/s41586-023-06759-1）；论文未标注置信水平 → pos_error_confidence 留空；XRT enhanced 60.85935,-75.37884（3.2″ 90%，GCN 33465）留作备查。\nT0：旧值 2023-03-07T15:44:06Z → 2023-03-07T15:44:06.67Z（Fermi GBM 触发亚秒值，GCN 33407/33405 trigger 699896651；GBM 目录 15:44:06.671Z 差 1 ms 备查）。本源 lc 无 X 射线行，无需时间轴平移。前导峰起于 T0−0.064 s（Dichiara+2023 ApJL 954 L29），亚秒级，T0_offset 不适用。GECAM-B 触发 15:44:06.650（GCN 33406）、Konus-Wind 15:44:05.615（GCN 33427）备查。\nTrigger_Instrument：旧值 Konus-Wind → Fermi/GBM（触发通告 GCN 33405/33407 trigger 699896651 为本源主触发依据，后续 Swift/UVOT/XRT 等通告均以 Fermi/GBM 触发为纪元；旧值系导入管线取值，仓内无 Konus 目录快照支持）。同暴探测：GECAM-B、Konus-Wind、INTEGRAL、Swift/BAT（编码视场外）、STIX、AGILE、AstroSat、GRBAlpha、VZLUSAT-2、ASO-S/HXI、HEND（IPN）。\n红移：z=0.0646±0.0001（spec，G1 旋涡星系 MUSE 谱，距爆位 30.2″/38.9 kpc 投影，Levan+2024 摘要；其 ED表3 记 0.0645 备查）；0.3″ 处 H1 星系 z=3.87 被原作者判为无关背景天体；宿主未定论（G1 Pchance=0.09 vs H1 0.05）→ host_galaxy 不建立；旧 redshift_ref=catalog:guidorzi2025 备查。\n分类：sub_tag=lgrb 按 t90=34.56±0.57 s（FERMIGBRST 目录 50–300 keV，external/fermi_gbm 快照；GCN 33411 亦给 ~35 s）判。kilonova 标签依据 JWST 证实 r-process（Levan+2024; Gillanders+2025），2026-11-04 SciX 补充。\nalias 证据：AT2023vfi（TNS 官方命名）；GRB230307656（GCN 33405 原文用名 trigger 699896651/230307656；external/fermi_gbm name_alt 亦列 GRB230307656/GRB 230307.656/bn230307656）。\n测光检索留证（2026-12-05）：仓内 gcn/archive 全文命中 52 篇（GRB230307A/AT2023vfi，已逐篇过读：GCN 33443 ATLAS 爆前上限×3、GCN 33434 BOOTES-7 上限×1、GCN 33441 MASTER 检出×1 共 5 行入库；33449 GECKO/33453 TESS 数值无表不可入库）；external/rssgrbag 0 行；external/grbsn_webtool 无该源事件；文献侧 Levan+2024 Nature VoR（含 ED 表1/2 全量，新增 54 行——另 3 行 JWST F070W/F150W 因 filters.json 缺键缓议，见 PR 待决①）；Fausnaugh+2023 RNAAS 原生 TESS Tmag 2 行（prompt 峰 14.49±0.05 与下一 FFI >17.79）因无 tess 波段键一并缓议（待决②）；TNS AT2023vfi（身份与发现时刻佐证）。X 射线数据（XRT/Chandra/NuSTAR/LEIA）存在，按契约暂不入库。本源 lc 原 11 行 → 70 行（新增 59、修改 11，无 X 射线行）。",
+  "sub_tag": [
+    "lgrb"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "params": {
+      "lp_iso": {
+        "err": [
+          113298792874743240000000000000000000000000000000000,
+          110719797486562300000000000000000000000000000000000
+        ],
+        "src": "guidorzi2025",
+        "v": 4864072056914589000000000000000000000000000000000000
+      },
+      "variability": {
+        "err": 0.001,
+        "src": "guidorzi2025",
+        "v": 0.159
+      }
+    },
+    "params_computed": "2026-11-04",
+    "audit": {"status": "reviewed", "auditor": "Rusty-Harpoon@Zcode(A)", "date": "2026-12-05"}
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2023RNAAS...7...56F,\n       author = {{Fausnaugh}, Michael M. and {Jayaraman}, Rahul and {Vanderspek}, Roland and {Ricker}, George R. and {Burke}, Christopher J. and {Col{\\'o}n}, Knicole D. and {Fleming}, Scott W. and {Lewis}, Hannah M. and {Mullally}, Susan and {Youngblood}, Allison and {Barclay}, Thomas and {Burns}, Eric and {Latham}, David W. and {Seager}, S. and {Winn}, Joshua N. and {Jenkins}, Jon M.},\n        title = \"{Observations of GRB 230307A by TESS}\",\n      journal = {Research Notes of the American Astronomical Society},\n     keywords = {Gamma-ray bursts, Gamma-ray transient sources, 629, 1853, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2023,\n        month = mar,\n       volume = {7},\n       number = {3},\n          eid = {56},\n        pages = {56},\n          doi = {10.3847/2515-5172/acc4c5},\narchivePrefix = {arXiv},\n       eprint = {2303.07319},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2023RNAAS...7...56F},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Fausnaugh+2023",
+      "source": "bot",
+      "title": "Observations of GRB 230307A by TESS",
+      "url": "https://ui.adsabs.harvard.edu/abs/2023RNAAS...7...56F"
+    },
+    {
+      "bibtex": "@ARTICLE{2023ApJ...954L..29D,\n       author = {{Dichiara}, S. and {Tsang}, D. and {Troja}, E. and {Neill}, D. and {Norris}, J.~P. and {Yang}, Y.-H.},\n        title = \"{A Luminous Precursor in the Extremely Bright GRB 230307A}\",\n      journal = {\\apjl},\n     keywords = {Gamma-ray bursts, Neutron stars, Gravitational wave astronomy, 629, 1108, 675, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2023,\n        month = sep,\n       volume = {954},\n       number = {1},\n          eid = {L29},\n        pages = {L29},\n          doi = {10.3847/2041-8213/acf21d},\narchivePrefix = {arXiv},\n       eprint = {2307.02996},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2023ApJ...954L..29D},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Dichiara+2023",
+      "source": "bot",
+      "title": "A Luminous Precursor in the Extremely Bright GRB 230307A",
+      "url": "https://ui.adsabs.harvard.edu/abs/2023ApJ...954L..29D"
+    },
+    {
+      "bibtex": "@ARTICLE{2025MNRAS.538.1663G,\n       author = {{Gillanders}, J.~H. and {Smartt}, S.~J.},\n        title = \"{Analysis of the JWST spectra of the kilonova AT 2023vfi accompanying GRB 230307A}\",\n      journal = {\\mnras},\n     keywords = {atomic data, line: identification, gamma-ray burst: individual: GRB 230307A, neutron star mergers, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2025,\n        month = apr,\n       volume = {538},\n       number = {3},\n        pages = {1663-1689},\n          doi = {10.1093/mnras/staf287},\narchivePrefix = {arXiv},\n       eprint = {2408.11093},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2025MNRAS.538.1663G},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Gillanders+2025",
+      "source": "bot",
+      "title": "Analysis of the JWST spectra of the kilonova AT 2023vfi accompanying GRB 230307A",
+      "url": "https://ui.adsabs.harvard.edu/abs/2025MNRAS.538.1663G"
+    },
+    {
+      "bibtex": "@ARTICLE{2025ApJ...994...17D,\n       author = {{Dalessi}, S. and {Veres}, P. and {Hui}, C.~M. and {Bala}, S. and {Lesage}, S. and {Briggs}, M.~S. and {Goldstein}, A. and {Burns}, E. and {Wilson-Hodge}, C.~A. and {Fletcher}, C. and {Roberts}, O.~J. and {Bhat}, P.~N. and {Bissaldi}, E. and {Cleveland}, W.~H. and {Giles}, M.~M. and {Godwin}, M. and {Hamburg}, R. and {Hristov}, B.~A. and {Kocevski}, D. and {Mailyan}, B. and {Malacaria}, C. and {Mukherjee}, O. and {Scotton}, L. and {von Kienlin}, A. and {Wood}, J.},\n        title = \"{Fermi-GBM Observations of GRB 230307A: An Exceptionally Bright Long-duration Gamma-ray Burst with an Associated Kilonova}\",\n      journal = {\\apj},\n     keywords = {Gamma-ray bursts, 629, High Energy Astrophysical Phenomena},\n         year = 2025,\n        month = nov,\n       volume = {994},\n       number = {1},\n          eid = {17},\n        pages = {17},\n          doi = {10.3847/1538-4357/ae0a1d},\narchivePrefix = {arXiv},\n       eprint = {2507.12637},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2025ApJ...994...17D},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Dalessi+2025",
+      "source": "bot",
+      "title": "Fermi-GBM Observations of GRB 230307A: An Exceptionally Bright Long-duration Gamma-ray Burst with an Associated Kilonova",
+      "url": "https://ui.adsabs.harvard.edu/abs/2025ApJ...994...17D"
+    },
+    {
+      "bibtex": "@ARTICLE{2026ApJ..1001L..37B,\n       author = {{Bom}, Clecio R. and {Rodrigues}, Davi C. and {Cortesi}, Arianna and {Araujo-Carvalho}, Amanda E. and {Ruschel-Dutra}, Daniel and {Iorio}, Giuliano and {Santana-Silva}, Luidhy and {Kilpatrick}, Charles D. and {Ferrari}, Fabricio and {Lomel{\\'\\i}-N{\\'u}{\\~n}ez}, Luis and {Harvey}, Thomas and {Austin}, Duncan and {Conselice}, Christopher J. and {Adams}, Nathan and {Cid Fernandes}, Roberto},\n        title = \"{Probing the Origin of the Kilonova Candidate GRB 230307A: Analysis of Host Galaxy and Offset}\",\n      journal = {\\apjl},\n     keywords = {Time domain astronomy, Transient sources, Gamma-ray bursts, Neutron stars, Compact objects, 2109, 1851, 629, 1108, 288, High Energy Astrophysical Phenomena, Astrophysics of Galaxies},\n         year = 2026,\n        month = apr,\n       volume = {1001},\n       number = {2},\n          eid = {L37},\n        pages = {L37},\n          doi = {10.3847/2041-8213/ae4fbe},\narchivePrefix = {arXiv},\n       eprint = {2512.09036},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2026ApJ..1001L..37B},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Bom+2026",
+      "source": "bot",
+      "title": "Probing the Origin of the Kilonova Candidate GRB 230307A: Analysis of Host Galaxy and Offset",
+      "url": "https://ui.adsabs.harvard.edu/abs/2026ApJ..1001L..37B"
+    },
+    {
+      "bibtex": "@ARTICLE{2024A&A...690A.261G,\n       author = {C. Guidorzi and R. Maccary and A. Tsvetkova and S. Kobayashi and L. Amati and L. Bazzanini and M. Bulla and A. E. Camisasca and L. Ferro and D. Frederiks and F. Frontera and A. Lysenko and M. Maistrello and A. Ridnaia and D. Svinkin and M. Ulanov},\n       title = {New results on the gamma-ray burst variability-luminosity relation},\n       journal = {A&A, 690, A261 (2024)},\n       year = {2024},\n       doi = {10.1051/0004-6361/202451401},\n       eprint = {2409.01644},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024A&A...690A.261G/abstract},\n}",
+      "name": "Guidorzi+2024",
+      "source": "bot",
+      "title": "New results on the gamma-ray burst variability-luminosity relation",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024A&A...690A.261G/abstract"
+    },
+    {
+      "name": "Levan+2024",
+      "source": "bot",
+      "title": "Heavy-element production in a compact object merger observed by JWST",
+      "url": "https://doi.org/10.1038/s41586-023-06759-1"
+    }
+  ],
+  "host_galaxy": null
+}

@@ -1,0 +1,94 @@
+{
+  "transient_id": "GRB051016B",
+  "alias": [],
+  "ra": 132.066667,
+  "dec": 13.65,
+  "T0": "2005-10-16T18:28:09Z",
+  "T0_ref": null,
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Swift/BAT",
+  "redshift": 0.9364,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 96.0,
+  "pos_ref": "GCN 4104",
+  "redshift_type": null,
+  "redshift_ref": "GCN 4186",
+  "comment": null,
+  "sub_tag": [],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "params": {
+      "alpha": {
+        "err": [
+          0.21283999999999992,
+          0.23008000000000006
+        ],
+        "src": "swift_bat",
+        "v": -2.33658
+      },
+      "grb_type": {
+        "src": "t90_obs:swift_bat",
+        "v": "II"
+      },
+      "t90_obs": {
+        "err": 0.4482187,
+        "src": "swift_bat",
+        "v": 4.0
+      },
+      "t90_rest": {
+        "err": 0.23147009915306757,
+        "src": "swift_bat",
+        "v": 2.065688907250568
+      }
+    },
+    "params_computed": "2026-11-04"
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2010A&A...523A...5X,\n       author = {{Xu}, M. and {Huang}, Y.~F.},\n        title = \"{Early rebrightenings of X-ray afterglows from ring-shaped GRB jets}\",\n      journal = {\\aap},\n     keywords = {gamma-ray burst: general, ISM: jets and outflows, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2010,\n        month = nov,\n       volume = {523},\n          eid = {A5},\n        pages = {A5},\n          doi = {10.1051/0004-6361/201014352},\narchivePrefix = {arXiv},\n       eprint = {1008.1686},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2010A&A...523A...5X},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Xu+2010",
+      "source": "bot",
+      "title": "Early rebrightenings of X-ray afterglows from ring-shaped GRB jets",
+      "url": "https://ui.adsabs.harvard.edu/abs/2010A&A...523A...5X"
+    },
+    {
+      "bibtex": "@ARTICLE{2024arXiv240502263D,\n       author = {M. G. Dainotti and B. De Simone and R. F. Mohideen Malik and V. Pasumarti and D. Levine and N. Saha and B. Gendre and D. Kido and A. M. Watson and R. L. Becerra and S. Belkin and S. Desai and A. C. C. do E. S. Pedreira and U. Das and L. Li and S. R. Oates and S. B. Cenko and A. Pozanenko and A. Volnova and Y. -D. Hu and A. J. Castro-Tirado and N. B. Orange and T. J. Moriya and N. Fraija and Y. Niino and E. Rinaldi and N. R. Butler and J. d. J. G. Gonzalez and A. S. Kutyrev and W. H. Lee and X. Prochaska and E. Ramirez-Ruiz and M. Richer and M. H. Siegel and K. Misra and A. Rossi and C. Lopresti and U. Quadri and L. Strabla and N. Ruocco and S. Leonini and M. Conti and P. Rosi and L. M. T. Ramirez and S. Zola and I. Jindal and R. Kumar and L. Chan and M. Fuentes and G. Lambiase and K. K. Kalinowski and W. Jamal},\n       title = {An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution},\n       journal = {arXiv e-prints},\n       year = {2024},\n       eprint = {2405.02263},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract},\n}",
+      "name": "Dainotti+2024",
+      "source": "bot",
+      "title": "An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract"
+    }
+  ],
+  "host_galaxy": {
+    "comment": "Hjorth+2012: TOUGH Table 3 identified host. Redshift note='E', reference(s)='22'; E/AE/AE* denote host emission-line redshifts, A/A* afterglow absorption spectroscopy, and P afterglow photometric redshift. Host R/Ks magnitudes are observed Vega magnitudes, uncorrected for foreground extinction; upper-limit confidence levels were not stated.\nKrühler+2015: Host emission-line spectroscopy from the X-shooter sample; no per-source redshift uncertainty is stated in the CDS table. Coordinates are J2000 eq_FK5 positions from Simbad via the CDS/VizieR table, not new astrometry measured by this paper. The paper states that fluxes, spectra, and photometry are corrected for Galactic foreground reddening; incidental AB magnitudes therefore have gext_corr=true.\nHjorth+2012: Source access: arXiv v2 Table 3 TeX was used after the IOP VoR/MRT route was blocked; this is a documented substitution.\nKrühler+2015: Source access: CDS/VizieR J/A+A/581/A125 plus arXiv HTML for paper-only values and appendices; the A&A full-text route returned 403.\nMerged-field decision: host coordinates taken from Hjorth+2012 according to the direct-measurement priority rule.\nMerged-field decision: redshift, error, and type taken as one tuple from Krühler+2015 according to the recency/method priority rule.",
+    "dec": 13.655575,
+    "photometry": [
+      {
+        "band": "R",
+        "gext_corr": false,
+        "mag": 22.64,
+        "mag_err": 0.03,
+        "mag_sys": "Vega",
+        "source": "Hjorth+2012 Table 3",
+        "upperlimit": false
+      },
+      {
+        "band": "Ks",
+        "gext_corr": false,
+        "mag": 20.04,
+        "mag_err": 0.2,
+        "mag_sys": "Vega",
+        "source": "Hjorth+2012 Table 3",
+        "upperlimit": false
+      }
+    ],
+    "ra": 132.11601666666667,
+    "redshift": 0.9358,
+    "redshift_type": "spec",
+    "source": "Hjorth+2012; Krühler+2015"
+  }
+}

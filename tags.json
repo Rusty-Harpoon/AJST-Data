@@ -1,0 +1,194 @@
+[
+  {
+    "name": "cv",
+    "kind": "main",
+    "description": "Cataclysmic Variable",
+    "color": null
+  },
+  {
+    "name": "fbot",
+    "kind": "main",
+    "description": "Fast Blue Optical Transient",
+    "color": null
+  },
+  {
+    "name": "fxt",
+    "kind": "main",
+    "description": "Fast X-ray Transient",
+    "color": "#e74c3c"
+  },
+  {
+    "name": "grb",
+    "kind": "main",
+    "description": "Gamma-Ray Burst",
+    "color": "#3498db"
+  },
+  {
+    "name": "kilonova",
+    "kind": "main",
+    "description": "Kilonova（千新星，双致密星并合 r-过程余辉）",
+    "color": null
+  },
+  {
+    "name": "nova",
+    "kind": "main",
+    "description": "Novae",
+    "color": null
+  },
+  {
+    "name": "orphan-afterglow",
+    "kind": "main",
+    "description": "Orphan GRB Afterglow（无高能触发的 GRB 余辉）",
+    "color": null
+  },
+  {
+    "name": "sgr",
+    "kind": "main",
+    "description": "Soft Gamma Repeater / Magnetar giant flare",
+    "color": "#e67e22"
+  },
+  {
+    "name": "sn",
+    "kind": "main",
+    "description": "Supernovae",
+    "color": "#2ecc71"
+  },
+  {
+    "name": "stellar-flare",
+    "kind": "main",
+    "description": "Stellar Flare",
+    "color": null
+  },
+  {
+    "name": "tde",
+    "kind": "main",
+    "description": "Tidal Disruption Event",
+    "color": "#9b59b6"
+  },
+  {
+    "name": "xrb",
+    "kind": "main",
+    "description": "X-ray Burst (Type I)",
+    "color": "#f1c40f"
+  },
+  {
+    "name": "EE",
+    "kind": "sub",
+    "description": "GRB with extended emission",
+    "color": null
+  },
+  {
+    "name": "Fermi-LAT",
+    "kind": "sub",
+    "description": "Detected by Fermi-LAT（Fermi LAT 有探测）",
+    "color": "#8e44ad"
+  },
+  {
+    "name": "Ia",
+    "kind": "sub",
+    "description": "SN Ia（热核爆炸，无 H/He，有 Si II）",
+    "color": null
+  },
+  {
+    "name": "Ib",
+    "kind": "sub",
+    "description": "SN Ib（剥离包层、无 H、有 He）",
+    "color": null
+  },
+  {
+    "name": "Ibn",
+    "kind": "sub",
+    "description": "SN Ibn（窄 He 发射线、CSM 相互作用）",
+    "color": null
+  },
+  {
+    "name": "Ic",
+    "kind": "sub",
+    "description": "SN Ic（无 H、无 He）",
+    "color": null
+  },
+  {
+    "name": "Ic-BL",
+    "kind": "sub",
+    "description": "SN Ic-BL（宽线 Ic，高膨胀速度）",
+    "color": null
+  },
+  {
+    "name": "Icn",
+    "kind": "sub",
+    "description": "SN Icn（Ic 伴窄 He/CSM 线、多为快演化）",
+    "color": null
+  },
+  {
+    "name": "II",
+    "kind": "sub",
+    "description": "SN II（有 H）",
+    "color": null
+  },
+  {
+    "name": "IIb",
+    "kind": "sub",
+    "description": "SN IIb（H 由有到无，后期似 Ib）",
+    "color": null
+  },
+  {
+    "name": "IIn",
+    "kind": "sub",
+    "description": "SN IIn（窄 H 发射线、CSM 相互作用）",
+    "color": null
+  },
+  {
+    "name": "lgrb",
+    "kind": "sub",
+    "description": "long GRB",
+    "color": null
+  },
+  {
+    "name": "sgrb",
+    "kind": "sub",
+    "description": "short GRB",
+    "color": null
+  },
+  {
+    "name": "SN-candidate",
+    "kind": "sub",
+    "description": null,
+    "color": null
+  },
+  {
+    "name": "SN-lc",
+    "kind": "sub",
+    "description": null,
+    "color": null
+  },
+  {
+    "name": "SN-spec",
+    "kind": "sub",
+    "description": null,
+    "color": null
+  },
+  {
+    "name": "UL",
+    "kind": "sub",
+    "description": null,
+    "color": null
+  },
+  {
+    "name": "ulgrb",
+    "kind": "sub",
+    "description": null,
+    "color": null
+  },
+  {
+    "name": "XRF",
+    "kind": "sub",
+    "description": null,
+    "color": null
+  },
+  {
+    "name": "XRR",
+    "kind": "sub",
+    "description": null,
+    "color": null
+  }
+]

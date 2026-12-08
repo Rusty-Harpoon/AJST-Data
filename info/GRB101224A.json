@@ -1,0 +1,138 @@
+{
+  "transient_id": "GRB101224A",
+  "alias": [
+    "GRB 101224.227",
+    "bn101224227"
+  ],
+  "ra": 285.925,
+  "dec": 45.71666666666667,
+  "T0": "2010-12-24T05:26:53Z",
+  "T0_ref": null,
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Fermi/GBM",
+  "redshift": 0.718,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": null,
+  "pos_ref": "catalog:mpe_greiner",
+  "redshift_type": null,
+  "redshift_ref": "catalog:liang2023",
+  "comment": "catalog-only: Liang+2023 Fermi-GBM spectral-energy sample (ApJS 266, 31)",
+  "sub_tag": [
+    "sgrb"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "params": {
+      "grb_type": {
+        "src": "liang2023",
+        "v": "I"
+      },
+      "t90_obs": {
+        "err": 1.68,
+        "src": "liang2023",
+        "v": 1.728
+      },
+      "t90_rest": {
+        "err": 0.9778812572759022,
+        "src": "liang2023",
+        "v": 1.0058207217694994
+      }
+    },
+    "params_computed": "2026-11-04"
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2022arXiv221112187L,\n       author = {Liang Li},\n       title = {Revisiting the Spectral-Energy Correlations of GRBs with \\it Fermi Data I: Model-wise Properties},\n       journal = {arXiv e-prints},\n       year = {2023},\n       doi = {10.3847/1538-4365/acc867},\n       eprint = {2211.12187},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2022arXiv221112187L/abstract},\n}",
+      "name": "Li+2023",
+      "source": "bot",
+      "title": "Revisiting the Spectral-Energy Correlations of GRBs with {\\it Fermi} Data I: Model-wise Properties",
+      "url": "https://ui.adsabs.harvard.edu/abs/2022arXiv221112187L/abstract"
+    }
+  ],
+  "host_galaxy": {
+    "comment": "Fong+2022: Fong+2022 Table 2 Gold host association; Silver, Bronze, and Inconclusive associations were not imported. Host J2000 coordinates are from Table 2; Table A1 supplies the photometry. All magnitudes are AB and explicitly uncorrected for Galactic extinction in the burst direction. The table does not unambiguously identify the redshift method; redshift_type is null unless explicitly marked D. Host upper limits have no single uniformly stated confidence level; no 3-sigma label was invented.\nMerged-field decision: host coordinates taken from Fong+2022 according to the direct-measurement priority rule.\nMerged-field decision: redshift, error, and type taken as one tuple from Fong+2022 according to the recency/method priority rule.",
+    "dec": 45.713572222222226,
+    "photometry": [
+      {
+        "band": "g",
+        "gext_corr": false,
+        "mag": 22.66,
+        "mag_err": 0.07,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 198 (This work)",
+        "upperlimit": false
+      },
+      {
+        "band": "r",
+        "gext_corr": false,
+        "mag": 22.07,
+        "mag_err": 0.05,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 199 (This work)",
+        "upperlimit": false
+      },
+      {
+        "band": "i",
+        "gext_corr": false,
+        "mag": 21.61,
+        "mag_err": 0.05,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 200 (This work)",
+        "upperlimit": false
+      },
+      {
+        "band": "z",
+        "gext_corr": false,
+        "mag": 21.72,
+        "mag_err": 0.09,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 201 (This work)",
+        "upperlimit": false
+      },
+      {
+        "band": "Y",
+        "gext_corr": false,
+        "mag": 21.79,
+        "mag_err": 0.18,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 202 (This work)",
+        "upperlimit": false
+      },
+      {
+        "band": "J",
+        "gext_corr": false,
+        "mag": 21.72,
+        "mag_err": 0.01,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 203 (This work)",
+        "upperlimit": false
+      },
+      {
+        "band": "H",
+        "gext_corr": false,
+        "mag": 22.1,
+        "mag_err": null,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 204 (This work)",
+        "upperlimit": true
+      },
+      {
+        "band": "K",
+        "gext_corr": false,
+        "mag": 21.43,
+        "mag_err": 0.18,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 205 (This work)",
+        "upperlimit": false
+      }
+    ],
+    "ra": 285.9246625,
+    "redshift": 0.454,
+    "redshift_err": 0.0007,
+    "source": "Fong+2022"
+  }
+}

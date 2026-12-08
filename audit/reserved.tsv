@@ -1,0 +1,23 @@
+# audit/reserved.tsv — 维护者预留台账（**人工维护；外部协作者只读**）
+#
+# 用途：把一批源暂时自留，使其**不进入可认领队列**，外部合作者不得认领/审核。
+# 机制：`tools/audit_queue.py` 读取本文件，派生 `reserved` 状态 → 不出现在
+#       --limit / --bucket / --pack 的候选里，--id 必显示预留与截止日。
+# 与 audit/state.tsv 的分工：state.tsv 是**机器生成**的 PR 认领快照（勿手改）；
+#       本文件是**人写**的权威预留（只由维护者改），不进 state.tsv。
+# 与 audit/leads/ 的分工：线索卡不参与状态机；本文件**参与**（reserved 是一个状态）。
+# 铁律：预留状态**不写进** info/*.json（认领/预留一律不进数据文件）。
+#
+# 列（TAB 分隔）：source_id  holder  since  until  reason  ref
+#   holder  预留人，`人名@角色`（外部只读，不接受 PR 改这一列）
+#   until   截止日 YYYY-MM-DD；到期后工具标 reserved-expired 并可走 48 h 沟通接手
+#           （**不要留空**：无截止日＝硬锁，会把源永久占死）
+#   ref     关联记录（Issue/PR/内部批次），可空
+#
+# 续期：改 until 一行提交即可。撤销：删掉该行。已 reviewed 的行应删除。
+source_id	holder	since	until	reason	ref
+GRB080913A	ajst@maintainer	2026-11-30	2026-12-31	维护者单独处理（20261130批次）	
+GRB090429B	ajst@maintainer	2026-11-30	2026-12-31	维护者单独处理（20261130批次）	
+GRB100905A	ajst@maintainer	2026-11-30	2026-12-31	维护者单独处理（20261130批次）	
+GRB120923A	ajst@maintainer	2026-11-30	2026-12-31	维护者单独处理（20261130批次）	
+GRB140515A	ajst@maintainer	2026-11-30	2026-12-31	维护者单独处理（20261130批次）	

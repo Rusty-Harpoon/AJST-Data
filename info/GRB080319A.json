@@ -1,0 +1,177 @@
+{
+  "transient_id": "GRB080319A",
+  "alias": [],
+  "ra": 206.354167,
+  "dec": 44.083333,
+  "T0": "2008-03-19T05:45:42Z",
+  "T0_ref": null,
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Swift/BAT",
+  "redshift": 2.0265,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 1.8,
+  "pos_ref": "GCN 7448",
+  "redshift_type": null,
+  "redshift_ref": null,
+  "comment": null,
+  "sub_tag": [
+    "lgrb"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "params": {
+      "alpha": {
+        "err": [
+          0.11559999999999993,
+          0.11569999999999991
+        ],
+        "src": "swift_bat",
+        "v": -1.54288
+      },
+      "grb_type": {
+        "src": "sub_tag",
+        "v": "II"
+      },
+      "t90_obs": {
+        "err": 5.540074,
+        "src": "swift_bat",
+        "v": 43.616
+      },
+      "t90_rest": {
+        "err": 1.8305217247645795,
+        "src": "swift_bat",
+        "v": 14.411366264662153
+      }
+    },
+    "params_computed": "2026-11-04"
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2024arXiv240502263D,\n       author = {M. G. Dainotti and B. De Simone and R. F. Mohideen Malik and V. Pasumarti and D. Levine and N. Saha and B. Gendre and D. Kido and A. M. Watson and R. L. Becerra and S. Belkin and S. Desai and A. C. C. do E. S. Pedreira and U. Das and L. Li and S. R. Oates and S. B. Cenko and A. Pozanenko and A. Volnova and Y. -D. Hu and A. J. Castro-Tirado and N. B. Orange and T. J. Moriya and N. Fraija and Y. Niino and E. Rinaldi and N. R. Butler and J. d. J. G. Gonzalez and A. S. Kutyrev and W. H. Lee and X. Prochaska and E. Ramirez-Ruiz and M. Richer and M. H. Siegel and K. Misra and A. Rossi and C. Lopresti and U. Quadri and L. Strabla and N. Ruocco and S. Leonini and M. Conti and P. Rosi and L. M. T. Ramirez and S. Zola and I. Jindal and R. Kumar and L. Chan and M. Fuentes and G. Lambiase and K. K. Kalinowski and W. Jamal},\n       title = {An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution},\n       journal = {arXiv e-prints},\n       year = {2024},\n       eprint = {2405.02263},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract},\n}",
+      "name": "Dainotti+2024",
+      "source": "bot",
+      "title": "An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract"
+    }
+  ],
+  "host_galaxy": {
+    "comment": "Perley+2016: Table 3: host spectroscopic redshift z=2.0265; supersedes the early photometric estimate discussed in the paper. Table 3 coordinates are explicitly afterglow positions and were not imported as host coordinates. Table 4 photometry is uncorrected for foreground extinction.\nMerged-field decision: redshift, error, and type taken as one tuple from Perley+2016 according to the recency/method priority rule.",
+    "photometry": [
+      {
+        "band": "u",
+        "gext_corr": false,
+        "mag": 25.3,
+        "mag_err": 0.13,
+        "mag_sys": "AB",
+        "source": "Perley+2016 Table 4 (Keck/LRIS)",
+        "upperlimit": false
+      },
+      {
+        "band": "B",
+        "gext_corr": false,
+        "mag": 25.02,
+        "mag_err": 0.1,
+        "mag_sys": "Vega",
+        "source": "Perley+2016 Table 4 (Keck/LRIS)",
+        "upperlimit": false
+      },
+      {
+        "band": "g",
+        "gext_corr": false,
+        "mag": 24.5,
+        "mag_err": 0.04,
+        "mag_sys": "AB",
+        "source": "Perley+2016 Table 4 (Keck/LRIS)",
+        "upperlimit": false
+      },
+      {
+        "band": "R",
+        "gext_corr": false,
+        "mag": 24.06,
+        "mag_err": 0.12,
+        "mag_sys": "Vega",
+        "source": "Perley+2016 Table 4 (Keck/LRIS)",
+        "upperlimit": false
+      },
+      {
+        "band": "i",
+        "gext_corr": false,
+        "mag": 24.24,
+        "mag_err": 0.08,
+        "mag_sys": "AB",
+        "source": "Perley+2016 Table 4 (Keck/LRIS)",
+        "upperlimit": false
+      },
+      {
+        "band": "z",
+        "gext_corr": false,
+        "mag": 24.26,
+        "mag_err": 0.12,
+        "mag_sys": "AB",
+        "source": "Perley+2016 Table 4 (Keck/LRIS)",
+        "upperlimit": false
+      },
+      {
+        "band": "Y",
+        "gext_corr": false,
+        "mag": 23.61,
+        "mag_err": 0.17,
+        "mag_sys": "Vega",
+        "source": "Perley+2016 Table 4 (Keck/MOSFIRE)",
+        "upperlimit": false
+      },
+      {
+        "band": "J",
+        "gext_corr": false,
+        "mag": 22.6,
+        "mag_err": 0.12,
+        "mag_sys": "Vega",
+        "source": "Perley+2016 Table 4 (Keck/MOSFIRE)",
+        "upperlimit": false
+      },
+      {
+        "band": "H",
+        "gext_corr": false,
+        "mag": 21.64,
+        "mag_err": 0.12,
+        "mag_sys": "Vega",
+        "source": "Perley+2016 Table 4 (Keck/MOSFIRE)",
+        "upperlimit": false
+      },
+      {
+        "band": "Ks",
+        "gext_corr": false,
+        "mag": 21.05,
+        "mag_err": 0.13,
+        "mag_sys": "Vega",
+        "source": "Perley+2016 Table 4 (Keck/MOSFIRE)",
+        "upperlimit": false
+      },
+      {
+        "band": "Spitzer-IRAC.I1",
+        "gext_corr": false,
+        "mag": 22.63,
+        "mag_err": 0.03,
+        "mag_sys": "AB",
+        "source": "Perley+2016 Table 4 (Spitzer/IRAC)",
+        "upperlimit": false
+      },
+      {
+        "band": "Spitzer-IRAC.I2",
+        "gext_corr": false,
+        "mag": 22.6,
+        "mag_err": 0.04,
+        "mag_sys": "AB",
+        "source": "Perley+2016 Table 4 (Spitzer/IRAC)",
+        "upperlimit": false
+      }
+    ],
+    "redshift": 2.0265,
+    "redshift_type": "spec",
+    "source": "Perley+2016"
+  }
+}

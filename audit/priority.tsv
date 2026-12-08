@@ -1,0 +1,21 @@
+# audit/priority.tsv — 临时优先顺序台账（**维护者维护；外部协作者只读**）
+#
+# 用途：把一批源在**默认乱序队列**（`audit_queue.py --limit/--pack`）里排到最前，
+#       让协作者下一次取队首时先挑它们。典型场景：维护者释放一批自留源后，希望
+#       这批源先被审核。
+#
+# 不改变任何状态：`claimable`、认领、预留、`state.tsv` 全不受影响；只影响 `--sort shuffle`
+#       的排列顺序（层内仍按 `audit/queue_salt.txt` 的哈希序，多人同时取 --limit 不会挤在
+#       同一个源）。`--bucket` 分片不变，`--sort rows/id` 不受影响。
+#
+# 自动失效：源一旦 `reviewed`，或过了 `until`，该行即不再生效，队列回到原始哈希序——
+#       所以这是**一次性调度**，不是永久加权。批次审完把这些行删掉（或删整个文件）即可，
+#       当前状态不留痕迹（只在 git 历史里有这次调度的记录）。
+#
+# 列（TAB 分隔）：source_id  since  until  reason  ref
+#   until   必填 YYYY-MM-DD；缺失/非法的行**不生效**（临时优先必须有截止日）
+#   reason  为什么优先（协作者看到的就是这句）
+#   ref     关联记录（批次目录 / Issue），可空
+#
+# 铁律：不写进 info/*.json；不要手改 audit/state.tsv；外部协作者不得改本文件。
+source_id	since	until	reason	ref

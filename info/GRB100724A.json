@@ -1,0 +1,74 @@
+{
+  "transient_id": "GRB100724A",
+  "alias": [
+    "BAT 429868"
+  ],
+  "ra": 194.54312,
+  "dec": -11.10263,
+  "T0": "2010-07-24T00:42:19.202780Z",
+  "T0_ref": "GCN 10968 (Swift/BAT trigger 429868, 00:42:19.202780 UT; Swift/BAT 目录同值)",
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Swift/BAT",
+  "redshift": 1.288,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 1.5,
+  "pos_ref": "GCN 10974 (Swift-XRT enhanced position)",
+  "redshift_type": "spec",
+  "redshift_ref": "GCN 10971",
+  "comment": "身份与时间基准：Swift/BAT trigger 429868，GCN 10968 报触发时刻 00:42:19 UT；BAT 官方目录给 00:42:19.202780 UT，T0 按触发仪器亚秒值写。定位：原 ra/dec=194.566667,-11.116667 为 BAT 星上定位（GCN 10968，误差 3′，90%）；pos_ref 原写 GCN 10974 但坐标并非 10974 之值，属错配，已改。现值 194.54312,-11.10263 为 GCN 10974 的 Swift-XRT 增强定位（XRT-UVOT 对准 USNO-B1，1.5″，90% 包含半径，自动生成通告）；GROND 光学对应体（GCN 10969）12:58:10.4,-11:06:09（角分级精度，无正式误差）与之相容，未单列。红移：GCN 10971（VLT/X-shooter RRM 光谱）Fe II、Mg II、Mg I 吸收线共同 z=1.288，redshift_type=spec。分类：BAT T90=1.4±0.2 s（15-350 keV，GCN 10972），但 GCN 10976 谱滞后分析（25-50→50-100 keV 滞后 316±82 ms）与软谱均指向长暴，原文结论“likely to be in the long burst category”；BAT 目录备注同。t90 数值与通告分类矛盾，按 §3.9 sub_tag 留空，PR 待决事项报告。测光检索（2026-12-02）：仓内 gcn/archive 命中 GRB 100724A 通告 9 篇（GCN 10968-10976，10973 含 9 个 UVOT 测光/上限窗口已逐行入库：4 行去重 + 5 行独立测量，其中 white FC/u FC 为 finding chart 单次曝光、与 noc-db 同波段窗口为不同曝光非重复）；GCN 站全文检索同 9 篇；UVOTGRB HLSP noc-db（Roming+2017, ApJS 228, 13）28 行与库内 Dainotti/Roming 行逐值吻合；SciX/ADS API 无凭据（HTTP 401），VoR 路线见 audit/unverified.tsv；未发现其他可引用光学测光表，未新增行。Dainotti/Roming 行（28 行）时间基准排查：时间非 GCN 窗口、亦非 +3.48 s 偏移，而是 UVOTGRB noc-db 的加权曝光中心 TIME（与 TSTART/TSTOP 自洽），逐值核对无误；time_err 原为 0，已按 noc-db EXPOSURE/2 回填。",
+  "sub_tag": [],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": "90",
+  "extra_data": {
+    "params": {
+      "alpha": {
+        "err": [
+          0.20124999999999993,
+          0.2138899999999999
+        ],
+        "src": "swift_bat",
+        "v": -1.92336
+      },
+      "grb_type": {
+        "src": "sub_tag",
+        "v": "I"
+      },
+      "t90_obs": {
+        "err": 0.1557947,
+        "src": "swift_bat",
+        "v": 1.388
+      },
+      "t90_rest": {
+        "err": 0.06809208916083916,
+        "src": "swift_bat",
+        "v": 0.6066433566433566
+      }
+    },
+    "params_computed": "2026-11-04",
+    "audit": {
+      "status": "reviewed",
+      "auditor": "Rusty-Harpoon@Sage",
+      "date": "2026-12-02"
+    }
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2024arXiv240502263D,\n       author = {M. G. Dainotti and B. De Simone and R. F. Mohideen Malik and V. Pasumarti and D. Levine and N. Saha and B. Gendre and D. Kido and A. M. Watson and R. L. Becerra and S. Belkin and S. Desai and A. C. C. do E. S. Pedreira and U. Das and L. Li and S. R. Oates and S. B. Cenko and A. Pozanenko and A. Volnova and Y. -D. Hu and A. J. Castro-Tirado and N. B. Orange and T. J. Moriya and N. Fraija and Y. Niino and E. Rinaldi and N. R. Butler and J. d. J. G. Gonzalez and A. S. Kutyrev and W. H. Lee and X. Prochaska and E. Ramirez-Ruiz and M. Richer and M. H. Siegel and K. Misra and A. Rossi and C. Lopresti and U. Quadri and L. Strabla and N. Ruocco and S. Leonini and M. Conti and P. Rosi and L. M. T. Ramirez and S. Zola and I. Jindal and R. Kumar and L. Chan and M. Fuentes and G. Lambiase and K. K. Kalinowski and W. Jamal},\n       title = {An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution},\n       journal = {arXiv e-prints},\n       year = {2024},\n       eprint = {2405.02263},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract},\n}",
+      "name": "Dainotti+2024",
+      "source": "bot",
+      "title": "An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract"
+    }
+  ],
+  "host_galaxy": {
+    "comment": "Krühler+2015: Host emission-line spectroscopy from the X-shooter sample; no per-source redshift uncertainty is stated in the CDS table. Coordinates are J2000 eq_FK5 positions from Simbad via the CDS/VizieR table, not new astrometry measured by this paper. The paper states that fluxes, spectra, and photometry are corrected for Galactic foreground reddening; incidental AB magnitudes therefore have gext_corr=true.\nKrühler+2015: Source access: CDS/VizieR J/A+A/581/A125 plus arXiv HTML for paper-only values and appendices; the A&A full-text route returned 403.\nMerged-field decision: host coordinates taken from Krühler+2015 according to the direct-measurement priority rule.\nMerged-field decision: redshift, error, and type taken as one tuple from Krühler+2015 according to the recency/method priority rule.",
+    "dec": -11.09492,
+    "ra": 194.56875,
+    "redshift": 1.289,
+    "redshift_type": "spec",
+    "source": "Krühler+2015"
+  }
+}

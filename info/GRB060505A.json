@@ -1,0 +1,157 @@
+{
+  "transient_id": "GRB060505A",
+  "alias": [],
+  "ra": 331.766667,
+  "dec": -27.816667,
+  "T0": "2006-05-05T06:36:01Z",
+  "T0_ref": null,
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Swift/BAT",
+  "redshift": 0.089,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": null,
+  "pos_ref": "GCN 5076",
+  "redshift_type": null,
+  "redshift_ref": null,
+  "comment": null,
+  "sub_tag": [
+    "lgrb"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "params": {
+      "alpha": {
+        "err": [
+          0.29274900000000004,
+          0.2911999999999999
+        ],
+        "src": "swift_bat",
+        "v": -1.23268
+      },
+      "grb_type": {
+        "src": "sub_tag",
+        "v": "II"
+      },
+      "t90_obs": {
+        "err": null,
+        "src": "swift_bat",
+        "v": 4.0
+      },
+      "t90_rest": {
+        "err": null,
+        "src": "swift_bat",
+        "v": 3.6730945821854912
+      }
+    },
+    "params_computed": "2026-11-04"
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2024arXiv240502263D,\n       author = {M. G. Dainotti and B. De Simone and R. F. Mohideen Malik and V. Pasumarti and D. Levine and N. Saha and B. Gendre and D. Kido and A. M. Watson and R. L. Becerra and S. Belkin and S. Desai and A. C. C. do E. S. Pedreira and U. Das and L. Li and S. R. Oates and S. B. Cenko and A. Pozanenko and A. Volnova and Y. -D. Hu and A. J. Castro-Tirado and N. B. Orange and T. J. Moriya and N. Fraija and Y. Niino and E. Rinaldi and N. R. Butler and J. d. J. G. Gonzalez and A. S. Kutyrev and W. H. Lee and X. Prochaska and E. Ramirez-Ruiz and M. Richer and M. H. Siegel and K. Misra and A. Rossi and C. Lopresti and U. Quadri and L. Strabla and N. Ruocco and S. Leonini and M. Conti and P. Rosi and L. M. T. Ramirez and S. Zola and I. Jindal and R. Kumar and L. Chan and M. Fuentes and G. Lambiase and K. K. Kalinowski and W. Jamal},\n       title = {An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution},\n       journal = {arXiv e-prints},\n       year = {2024},\n       eprint = {2405.02263},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract},\n}",
+      "name": "Dainotti+2024",
+      "source": "bot",
+      "title": "An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2007arXiv07080833L,\n       author = {Emily M. Levesque and Lisa J. Kewley},\n       title = {The Host Galaxy of GRB 060505: Host ISM Properties},\n       journal = {arXiv e-prints},\n       year = {2007},\n       doi = {10.1086/522117},\n       eprint = {0708.0833},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2007arXiv07080833L/abstract},\n}",
+      "name": "Levesque+2007",
+      "source": "bot",
+      "title": "The Host Galaxy of GRB 060505: Host ISM Properties",
+      "url": "https://ui.adsabs.harvard.edu/abs/2007arXiv07080833L/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2007astro3407T,\n       author = {Christina C. Thoene and Johan P. U. Fynbo and Goeran Oestlin and Bo Milvang-Jensen and Klaas Wiersema and Daniele Malesani and Desiree Della Monica Ferreira and Javier Gorosabel and D. Alexander Kann and Darach Watson and Michal J. Michalowski and Andrew S. Fruchter and Andrew J. Levan and Jens Hjorth and Jesper Sollerman},\n       title = {Spatially resolved properties of the GRB 060505 host: implications for the nature of the progenitor},\n       journal = {Astrophys.J.676:1151-1161,2008},\n       year = {2007},\n       doi = {10.1086/528943},\n       eprint = {astro-ph/0703407},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2007astro3407T/abstract},\n}",
+      "name": "Thoene+2007",
+      "source": "bot",
+      "title": "Spatially resolved properties of the GRB 060505 host: implications for the nature of the progenitor",
+      "url": "https://ui.adsabs.harvard.edu/abs/2007astro3407T/abstract"
+    }
+  ],
+  "host_galaxy": {
+    "comment": "Savaglio+2009: GRB type in Table 1: long?. Table 2 is pseudophotometry in AB magnitudes, corrected for Galactic extinction; it is not a complete list of all original observed photometry. No host coordinates, redshift uncertainty, or redshift method are reported in Tables 1-2.\nHjorth+2012: TOUGH Table 3 identified host. Redshift note='E', reference(s)='42,43,44'; E/AE/AE* denote host emission-line redshifts, A/A* afterglow absorption spectroscopy, and P afterglow photometric redshift. Host R/Ks magnitudes are observed Vega magnitudes, uncorrected for foreground extinction; upper-limit confidence levels were not stated.\nSavaglio+2009: Source access: arXiv v3 Table 1–2 TeX was used after the IOP VoR/MRT route was blocked; this is a documented substitution.\nHjorth+2012: Source access: arXiv v2 Table 3 TeX was used after the IOP VoR/MRT route was blocked; this is a documented substitution.\nMerged-field decision: host coordinates taken from Hjorth+2012 according to the direct-measurement priority rule.\nMerged-field decision: redshift, error, and type taken as one tuple from Hjorth+2012 according to the recency/method priority rule.",
+    "dec": -27.81543611111111,
+    "photometry": [
+      {
+        "band": "u",
+        "gext_corr": true,
+        "mag": 19.18,
+        "mag_err": 0.05,
+        "mag_sys": "AB",
+        "source": "Savaglio et al. 2009, Table 2",
+        "upperlimit": false
+      },
+      {
+        "band": "B",
+        "gext_corr": true,
+        "mag": 18.77,
+        "mag_err": 0.02,
+        "mag_sys": "AB",
+        "source": "Savaglio et al. 2009, Table 2",
+        "upperlimit": false
+      },
+      {
+        "band": "V",
+        "gext_corr": true,
+        "mag": 18.26,
+        "mag_err": 0.02,
+        "mag_sys": "AB",
+        "source": "Savaglio et al. 2009, Table 2",
+        "upperlimit": false
+      },
+      {
+        "band": "R",
+        "gext_corr": true,
+        "mag": 18.07,
+        "mag_err": 0.02,
+        "mag_sys": "AB",
+        "source": "Savaglio et al. 2009, Table 2",
+        "upperlimit": false
+      },
+      {
+        "band": "F814W",
+        "gext_corr": true,
+        "mag": 17.94,
+        "mag_err": 0.02,
+        "mag_sys": "AB",
+        "source": "Savaglio et al. 2009, Table 2",
+        "upperlimit": false
+      },
+      {
+        "band": "K",
+        "gext_corr": true,
+        "mag": 17.73,
+        "mag_err": 0.04,
+        "mag_sys": "AB",
+        "source": "Savaglio et al. 2009, Table 2",
+        "upperlimit": false
+      },
+      {
+        "band": "R",
+        "gext_corr": false,
+        "mag": 17.9,
+        "mag_err": 0.0,
+        "mag_sys": "Vega",
+        "source": "Hjorth+2012 Table 3",
+        "upperlimit": false
+      },
+      {
+        "band": "Ks",
+        "gext_corr": false,
+        "mag": 16.22,
+        "mag_err": 0.01,
+        "mag_sys": "Vega",
+        "source": "Hjorth+2012 Table 3",
+        "upperlimit": false
+      }
+    ],
+    "ra": 331.76458333333335,
+    "redshift": 0.0889,
+    "redshift_type": "spec",
+    "source": "Savaglio+2009; Hjorth+2012"
+  }
+}

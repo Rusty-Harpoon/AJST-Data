@@ -1,0 +1,185 @@
+{
+  "transient_id": "GRB090323A",
+  "alias": [
+    "GRB 090323",
+    "GRB090323002",
+    "GRB 090323.002",
+    "bn090323002"
+  ],
+  "ra": 190.7094,
+  "dec": 17.0539,
+  "T0": "2009-03-23T00:02:42.630000Z",
+  "T0_ref": "GCN 9021（Fermi/GBM 触发通告：At 00:02:42.63 UT on 23 March 2009, the Fermi Gamma-Ray Burst Monitor (GBM) triggered）",
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Fermi/GBM",
+  "redshift": 3.568,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 2.7,
+  "pos_ref": "GCN 9024",
+  "redshift_type": "spec",
+  "redshift_ref": "Cenko+2011 (ApJ 732, 29)",
+  "comment": "身份：Fermi/GBM trigger 259459364 / 090323002，T0=00:02:42.63 UT（GCN 9021 原文，触发仪器通告）；FERMIGBRST bn090323002 trigger_time=00:02:42.627Z（external/fermi_gbm 快照，亚秒差 3 ms，取通告精度）；Konus-Wind 于 T0+174.632 s 自身触发（GCN 9030）非零点；Swift 为 TOO 跟测（19:27 UT 起，GCN 9024），lc 内 XRT 行 time 已按本 T0 自洽。T0_offset 不写（GBM 触发即设备自动触发）。alias 出处：'GRB 090323'、'GRB090323002'、'GRB 090323.002'、'bn090323002' 为 GCN 9021 原文用名（原文「triggered and located GRB 090323 (trigger 259459364 / 090323002)」）与 FERMIGBRST 目录 name_alt 形态（external/fermi_gbm 快照）。坐标：原 ra/dec=190.691667/17.083333 系 mpe_greiner 快照粗定位（other.Error=8），与 pos_error=2.7″/pos_ref=GCN 9024 张冠李戴；已改 GCN 9024 XRT enhanced 坐标 190.70940/17.05390（2.7″ radius, 90% confidence → confidence=90）；LAT 侦察定位 190.69/17.08（68%/90% 包含半径 0.09°/0.14°，GCN 9021）；GROND 190.70954/17.05322（±0.5″，GCN 9026；12h42m50.29s 精确换算）；UVOT 白光定位 ±0.8″（GCN 9032）；Swift SGA 目录 190.70955/17.053306 ±0.6″（external/swift_grb、uvot_grb 快照 POS_ERR=0.6）。红移：3.568±0.004（Gemini-South GMOS-S 窄线 C IV/O I/C II/Si IV，Cenko+2011 ApJ 732, 29 VoR）；GCN 9028 初报 z=3.57；Savaglio+2012（MNRAS 420, 627）主吸收体 G0 z=3.5774〔原文宏 zr〕、G1 z=3.5673〔原文宏 zb〕，单 Ly-α 拟合 3.5690；宿主发射线红移 3.5832（Krühler+2015 A&A 581, A125，见 host_galaxy；已核对 VizieR J/A+A/581/A125 行 47）。sub_tag：lgrb 按 t90=133.89±0.572 s（50-300 keV，FERMIGBRST 目录）判；Konus T90=132.992±1.642 s（Tsvetkova+2017）；GCN 9021 时标 ~150 s。Fermi-LAT：GCN 9021 LAT >5σ 侦测、能量达数 GeV、持续至千秒量级；external/fermi_lat 快照 tl100=5312 s、like_best_ts=392。params 补充：Eiso=5.81±0.44E54 erg（1-10^4 keV rest，Tsvetkova+2017 Konus）；Egamma,iso=(3.99±0.53)E54 erg（Cenko+2011，rest 1-10^4 keV）；fluence=2.02E-4 erg/cm2（20 keV-10 MeV，GCN 9030）；Epeak=697±51 keV（CPL，GCN 9035）；t90=133.89 s（FERMIGBRST）。测光检索（2026-11-22）：仓内 gcn/archive 命中 22 篇（GCN 9021-9063 共 21 篇 + 9324，另有 14576 转引）；external/rssgrbag 1 行（C&F 2012 拟合峰值，已置 discard）、external/grbsn_webtool 0、external/uvot_grb 无测光；SciX 检索「GRB 090323」命中 32 条（20 条 GCN + 12 条研究文献）；据此补 GCN 原值 5 行（9033/9034/9036/9041/9042）、Cenko+2011 T2 射电 20 行，删 Dainotti2024 转引 GROND 7 行（与 GCN 9026 同值去重）。UVOT white 7 行经 Roming+2017（ApJS 228, 13）官方数据产品 MAST HLSP UVOTGRB noc-db.fits 逐值核对全同（TIME/MAG/MAG_ERR；IOP suppdata 反爬、UKSSDC 维护中，HLSP 为目录官方分发渠道）；C&F 2012 逐次测量表仅在 IOP suppdata（反爬拦截）未取，射电已由 Cenko+2011 T2 全覆盖。X 射线 18 行（band=10keV，UKSSDC Burst Analyser）按范围豁免，未改未删。",
+  "sub_tag": [
+    "lgrb",
+    "Fermi-LAT"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": "90",
+  "extra_data": {
+    "params": {
+      "alpha": {
+        "err": [
+          0.1,
+          0.12
+        ],
+        "src": "liang2023",
+        "v": -0.75
+      },
+      "eiso": {
+        "err": 440000000000000000000000000000000000000000000000000000,
+        "src": "konus_wind",
+        "v": 5810000000000000000000000000000000000000000000000000000
+      },
+      "ep_rest": {
+        "err": [
+          205.65,
+          205.65
+        ],
+        "src": "konus_wind",
+        "v": 1905.69
+      },
+      "epeak_obs": {
+        "err": [
+          45.0,
+          45.0
+        ],
+        "src": "konus_wind",
+        "v": 417.0
+      },
+      "grb_type": {
+        "src": "minaev2020",
+        "v": "II"
+      },
+      "lp_iso": {
+        "err": 78000000000000000000000000000000000000000000000000000,
+        "src": "konus_wind",
+        "v": 770000000000000000000000000000000000000000000000000000
+      },
+      "spec_class": {
+        "src": "liang2023",
+        "v": "Band"
+      },
+      "t90_obs": {
+        "err": 0.572446,
+        "src": "fermi_gbm",
+        "v": 133.89
+      },
+      "t90_rest": {
+        "err": 0.12526170678336981,
+        "src": "fermi_gbm",
+        "v": 29.29759299781181
+      },
+      "variability": {
+        "err": 0.004,
+        "src": "guidorzi2025",
+        "v": 0.302
+      }
+    },
+    "params_computed": "2026-11-04",
+    "audit": {
+      "status": "reviewed",
+      "auditor": "Rusty-Harpoon@zcode",
+      "date": "2026-11-22"
+    }
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2024arXiv240502263D,\n       author = {M. G. Dainotti and B. De Simone and R. F. Mohideen Malik and V. Pasumarti and D. Levine and N. Saha and B. Gendre and D. Kido and A. M. Watson and R. L. Becerra and S. Belkin and S. Desai and A. C. C. do E. S. Pedreira and U. Das and L. Li and S. R. Oates and S. B. Cenko and A. Pozanenko and A. Volnova and Y. -D. Hu and A. J. Castro-Tirado and N. B. Orange and T. J. Moriya and N. Fraija and Y. Niino and E. Rinaldi and N. R. Butler and J. d. J. G. Gonzalez and A. S. Kutyrev and W. H. Lee and X. Prochaska and E. Ramirez-Ruiz and M. Richer and M. H. Siegel and K. Misra and A. Rossi and C. Lopresti and U. Quadri and L. Strabla and N. Ruocco and S. Leonini and M. Conti and P. Rosi and L. M. T. Ramirez and S. Zola and I. Jindal and R. Kumar and L. Chan and M. Fuentes and G. Lambiase and K. K. Kalinowski and W. Jamal},\n       title = {An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution},\n       journal = {arXiv e-prints},\n       year = {2024},\n       eprint = {2405.02263},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract},\n}",
+      "name": "Dainotti+2024",
+      "source": "bot",
+      "title": "An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2019arXiv191209810M,\n       author = {P. Y. Minaev and A. S. Pozanenko},\n       title = {The Ep,i - Eiso correlation: type I gamma-ray bursts and the new classification method},\n       journal = {arXiv e-prints},\n       year = {2020},\n       doi = {10.1093/mnras/stz3611},\n       eprint = {1912.09810},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2019arXiv191209810M/abstract},\n}",
+      "name": "Minaev+2020",
+      "source": "bot",
+      "title": "The Ep,i - Eiso correlation: type I gamma-ray bursts and the new classification method",
+      "url": "https://ui.adsabs.harvard.edu/abs/2019arXiv191209810M/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2017ApJ...850..161T,\n       author = {A. Tsvetkova and D. Frederiks and D. Svinkin and R. Aptekar and T. L. Cline and S. Golenetskii and K. Hurley and A. Lysenko and A. Ridnaia and M. Ulanov},\n       title = {The Konus-Wind Catalog of Gamma-Ray Bursts with Known Redshifts. I. Bursts Detected in the Triggered Mode},\n       journal = {ApJ, 850, 161 (2017)},\n       year = {2017},\n       doi = {10.3847/1538-4357/aa96af},\n       eprint = {1710.08746},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2017ApJ...850..161T/abstract},\n}",
+      "name": "Tsvetkova+2017",
+      "source": "bot",
+      "title": "The Konus-Wind Catalog of Gamma-Ray Bursts with Known Redshifts. I. Bursts Detected in the Triggered Mode",
+      "url": "https://ui.adsabs.harvard.edu/abs/2017ApJ...850..161T/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2024A&A...690A.261G,\n       author = {C. Guidorzi and R. Maccary and A. Tsvetkova and S. Kobayashi and L. Amati and L. Bazzanini and M. Bulla and A. E. Camisasca and L. Ferro and D. Frederiks and F. Frontera and A. Lysenko and M. Maistrello and A. Ridnaia and D. Svinkin and M. Ulanov},\n       title = {New results on the gamma-ray burst variability-luminosity relation},\n       journal = {A&A, 690, A261 (2024)},\n       year = {2024},\n       doi = {10.1051/0004-6361/202451401},\n       eprint = {2409.01644},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024A&A...690A.261G/abstract},\n}",
+      "name": "Guidorzi+2024",
+      "source": "bot",
+      "title": "New results on the gamma-ray burst variability-luminosity relation",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024A&A...690A.261G/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2022arXiv221112187L,\n       author = {Liang Li},\n       title = {Revisiting the Spectral-Energy Correlations of GRBs with \\it Fermi Data I: Model-wise Properties},\n       journal = {arXiv e-prints},\n       year = {2023},\n       doi = {10.3847/1538-4365/acc867},\n       eprint = {2211.12187},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2022arXiv221112187L/abstract},\n}",
+      "name": "Li+2023",
+      "source": "bot",
+      "title": "Revisiting the Spectral-Energy Correlations of GRBs with {\\it Fermi} Data I: Model-wise Properties",
+      "url": "https://ui.adsabs.harvard.edu/abs/2022arXiv221112187L/abstract"
+    },
+    {
+      "bibtex": "@INPROCEEDINGS{2010AIPC.1223..183B,\n       author = {E. Bissaldi},\n       title = {The Fermi Gamma-Ray Burst Monitor: Results from the first year and spectral analysis of GRB 090323 and GRB 090328},\n       booktitle = {Gamma-Ray Bursts 2009: The Shocking Universe (AIPC 1223)},\n       year = {2010},\n       volume = {1223},\n       pages = {183},\n       doi = {10.1063/1.3395984},\n       eprint = {1002.4194},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2010AIPC.1223..183B/abstract},\n}",
+      "name": "Bissaldi+2010",
+      "source": "bot",
+      "title": "The Fermi Gamma-Ray Burst Monitor: Results from the first year and spectral analysis of GRB 090323 and GRB 090328",
+      "url": "https://ui.adsabs.harvard.edu/abs/2010AIPC.1223..183B/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2012MNRAS.420..627S,\n       author = {S. Savaglio and A. Rau and J. Greiner and T. Krühler and S. McBreen and D. H. Hartmann and A. C. Updike and R. Filgas and S. Klose and P. Afonso and C. Clemens and A. Küpcü Yoldaş and F. Olivares E. and V. Sudilovsky and G. Szokoly},\n       title = {Super-solar metal abundances in two galaxies at z ∼ 3.57 revealed by the GRB 090323 afterglow spectrum},\n       journal = {MNRAS, 420, 627 (2012)},\n       year = {2012},\n       doi = {10.1111/j.1365-2966.2011.20074.x},\n       eprint = {1110.4642},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2012MNRAS.420..627S/abstract},\n}",
+      "name": "Savaglio+2012",
+      "source": "bot",
+      "title": "Super-solar metal abundances in two galaxies at z ∼ 3.57 revealed by the GRB 090323 afterglow spectrum",
+      "url": "https://ui.adsabs.harvard.edu/abs/2012MNRAS.420..627S/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2011ApJ...732...29C,\n       author = {S. B. Cenko and D. A. Frail and F. A. Harrison and J. B. Haislip and D. E. Reichart and N. R. Butler and B. E. Cobb and A. Cucchiara and E. Berger and J. S. Bloom and P. Chandra and D. B. Fox and others},\n       title = {Afterglow Observations of Fermi Large Area Telescope Gamma-ray Bursts and the Emerging Class of Hyper-energetic Events},\n       journal = {ApJ, 732, 29 (2011)},\n       year = {2011},\n       doi = {10.1088/0004-637X/732/1/29},\n       eprint = {1004.2900},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2011ApJ...732...29C/abstract},\n}",
+      "name": "Cenko+2011",
+      "source": "Rusty-Harpoon@zcode",
+      "title": "Afterglow Observations of Fermi Large Area Telescope Gamma-ray Bursts and the Emerging Class of Hyper-energetic Events",
+      "url": "https://ui.adsabs.harvard.edu/abs/2011ApJ...732...29C/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2010ApJ...720.1513K,\n       author = {D. A. Kann and S. Klose and B. Zhang and D. Malesani and E. Nakar and A. Pozanenko and A. C. Wilson and N. R. Butler and P. Jakobsson and S. Schulze and others},\n       title = {The Afterglows of Swift-era Gamma-ray Bursts. I. Comparing pre-Swift and Swift-era Long/Soft (Type II) GRB Optical Afterglows},\n       journal = {ApJ, 720, 1513 (2010)},\n       year = {2010},\n       doi = {10.1088/0004-637X/720/2/1513},\n       eprint = {0712.2186},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2010ApJ...720.1513K/abstract},\n}",
+      "name": "Kann+2010",
+      "source": "Rusty-Harpoon@zcode",
+      "title": "The Afterglows of Swift-era Gamma-ray Bursts. I. Comparing pre-Swift and Swift-era Long/Soft (Type II) GRB Optical Afterglows",
+      "url": "https://ui.adsabs.harvard.edu/abs/2010ApJ...720.1513K/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2010A&A...516A..71M,\n       author = {S. McBreen and T. Krühler and A. Rau and J. Greiner and D. A. Kann and S. Savaglio and P. Afonso and C. Clemens and R. Filgas and S. Klose and A. Küpcü Yoldaş and F. Olivares E. and others},\n       title = {Optical and near-infrared follow-up observations of four Fermi/LAT GRBs: redshifts, afterglows, energetics, and host galaxies},\n       journal = {A&A, 516, A71 (2010)},\n       year = {2010},\n       doi = {10.1051/0004-6361/200913734},\n       eprint = {1003.3885},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2010A&A...516A..71M/abstract},\n}",
+      "name": "McBreen+2010",
+      "source": "Rusty-Harpoon@zcode",
+      "title": "Optical and near-infrared follow-up observations of four Fermi/LAT GRBs: redshifts, afterglows, energetics, and host galaxies",
+      "url": "https://ui.adsabs.harvard.edu/abs/2010A&A...516A..71M/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2015A&A...581A.125K,\n       author = {T. Krühler and J. P. U. Fynbo and A. Rossi and others},\n       title = {GRB hosts through cosmic time. VLT/X-Shooter emission-line spectroscopy of 96 γ-ray-burst-selected galaxies at 0.1<z<3.6},\n       journal = {A&A, 581, A125 (2015)},\n       year = {2015},\n       doi = {10.1051/0004-6361/201425561},\n       eprint = {1505.06743},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2015A&A...581A.125K/abstract},\n}",
+      "name": "Krühler+2015",
+      "source": "Rusty-Harpoon@zcode",
+      "title": "GRB hosts through cosmic time. VLT/X-Shooter emission-line spectroscopy of 96 γ-ray-burst-selected galaxies at 0.1<z<3.6",
+      "url": "https://ui.adsabs.harvard.edu/abs/2015A&A...581A.125K/abstract"
+    }
+  ],
+  "host_galaxy": {
+    "comment": "Krühler+2015: Host emission-line spectroscopy from the X-shooter sample; no per-source redshift uncertainty is stated in the CDS table. Coordinates are J2000 eq_FK5 positions from Simbad via the CDS/VizieR table, not new astrometry measured by this paper. The paper states that fluxes, spectra, and photometry are corrected for Galactic foreground reddening; incidental AB magnitudes therefore have gext_corr=true.\nKrühler+2015: Source access: CDS/VizieR J/A+A/581/A125 plus arXiv HTML for paper-only values and appendices; the A&A full-text route returned 403.\nMerged-field decision: host coordinates taken from Krühler+2015 according to the direct-measurement priority rule.\nMerged-field decision: redshift, error, and type taken as one tuple from Krühler+2015 according to the recency/method priority rule.",
+    "dec": 17.05331,
+    "ra": 190.7095,
+    "redshift": 3.5832,
+    "redshift_type": "spec",
+    "source": "Krühler+2015"
+  }
+}

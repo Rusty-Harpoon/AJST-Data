@@ -1,0 +1,110 @@
+{
+  "transient_id": "GRB221009A",
+  "alias": [
+    "SN2022xiw",
+    "Swift J1913.1+1946",
+    "GRB221009553"
+  ],
+  "ra": 288.26458663,
+  "dec": 19.77339692,
+  "T0": "2022-10-09T13:16:59.990000Z",
+  "T0_ref": "GCN 32642（Fermi GBM Team：\"At 13:16:59.99 UT on 09 October 2022\"）；GCN 32658/32665/32916 同值 13:16:59.99；GCN 32636 初报整秒 13:16:59；FERMIGBRST 目录（external/fermi_gbm）trigger_time MJD 59861.553472078 → 13:16:59.988（与 GCN 差 2.5 ms，备查）。闰秒核查（Issue #67 族）：目录 MJD↔MET 687014219.99（Fermi MET 为 UTC 秒）换算一致，无漏扣闰秒",
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Fermi/GBM",
+  "redshift": 0.151,
+  "tag": [
+    "grb",
+    "sn"
+  ],
+  "pos_error": 0.0002,
+  "pos_ref": "GCN 32907 (VLBA 15.2 GHz, Atri et al.)",
+  "redshift_type": "spec",
+  "redshift_ref": "GCN 32648",
+  "comment": "【通告集清点】仓内 gcn/archive（45947 篇）按全部别名穷尽检索（GRB221009A/221009/Swift J1913.1+1946/J1913/2022xiw/687014224），命中 138 篇：其中本暴通告 127 篇（GCN 32632–32949 主段 + 32973/32995/33038/33243/33305/33676），另 11 篇为他暴通告中的对比性提及（33414/33418/33427/33431/33472＝GRB 230307A 族；39366/40979/41014/44096/45750/45751），逐篇甄别排除；GCN 32836（Leung ATCA）仓内 archive 缺失，其谱值经 GCN 32766 完整转述不损失测光。同日甄别：GRB 221008A（Swift，10-08）与 GRB221009A（本暴）通告集无交叠；Swift J1913.1+1946＝BAT trigger 1126853/1126854（GCN 32632）＝Fermi GBM trigger 687014224/bn221009553＝SN 2022xiw（TNS；Fulton+2023/Srinivasaragavan+2023/Levan+2023 均用此名），多仪器互证无疑。【身份】BAT on-board 288.263/+19.803（3',90%）；GBM on-ground 290.4/+22.3（1°，GCN 32636）；IPN（GCN 32641/32805）；XRT 288.2643/+19.7712（5.6\",90%，GCN 32632）；UVOT 初报 288.26452/+19.77350（0.61\",90%，GCN 32632）；VLA 射电 19:13:03.50±0.01/+19:46:24.23±0.01（GCN 32757）；VLBA 19:13:03.500792(2)/19:46:24.22891(7)（GCN 32907）——info 采 VLBA mas 级位（pos_error=0.0002\"＝fit+系统差包络；来源未标注置信水平 → pos_error_confidence 留空）；TNS（SN2022xiw）位 288.26459/+19.77341（~0.5\"）与 MASTER OT J191303.50+194624.2 一致，备查。【T0】GBM 触发 13:16:59.99（GCN 32642/32658）；Swift BAT 触发 14:10:17.995220（batgrbcat，external/swift_bat）＝爆发后 3198.005 s，系 BAT 对第二辐射期的触发（GCN 32632），非爆发电历时基；T0_offset 无（|Δ|>1 s 的真实爆发前移证据无）。【分类与高能备查】t90=325.831±6.785 s（FERMIGBRST 50-300 keV，external/fermi_gbm）按目录 t90 判 lgrb；swift_bat t90=1104.752±7.637 s（15-350 keV）一致；Eiso≈2×10^54 erg（GCN 32648/32642）；最亮 VHE 光子 ~18 TeV（LHAASO，GCN 32677）。【红移与宿主】z=0.151（X-shooter/VLT 吸收线，GCN 32648，spec）；GTC CaII H&K z=0.1505（GCN 32686）并列；宿主发射线 Hα/Paα z=0.151（GCN 32765）；宿主＝HST NE 延伸源（GCN 32921/Levan+2023，见 host_galaxy）。【SN 关联】SN 2022xiw（TNS 2022-3047；GCN 32800/32850 光谱 SN 特征；Fulton+2023/Srinivasaragavan+2023 测光分解）。【别名】Swift J1913.1+1946（GCN 32632 等原文用名）；GRB221009553（FERMIGBRST trigger_name，external/fermi_gbm name_alt；证据串：GCN 32642 原文 \"trigger 687014224/221009553\"——豁免 §3.10 伪形普查）；SN2022xiw（TNS/文献）。【逐行核对与去重】lc 621→549 行（复查 P1 修复后账目：删 143 行＝原 127 行转引/勘误块 + 复查补删 Dainotti2024;33038 转引块 16 行〔与 GCN33038 直录行同测量、含 −12 h bug 历元〕；补 71 行＝原 69 行漏录 + 复查补录 GCN 32758 PS2 i=19.88±0.02 与 Kann T6 GMG z=18.40±0.11 两行）：删 127 行（GCN 直录行与 Dainotti 目录转录行互为同次测量转引，按 §3.4 保留时标正确/指向初源的一套：含 GCN32743 直录 29 行的 −12 h 导入 bug 块、GCN32795/32934 直录块、UVOT/LOAO/Nickel/Assy/COATLI/LCOGT/Konkoly/Sayan/Gemini/RTT-150/GRANDMA 等的 Dainotti 重复块、Kann+2023 表6 与 GCN 32934 同测量的 10 行、Srinivasaragavan 表1 3.6 d LDT r/i 与 GCN 32739 重复 2 行、勘误前值 2 行、T0 历元错置块等）；改约 300 行（时间历元换算/中点与半宽/系统推定/仪器名/勘误链/时间锚修正）；增 69 行（GCN 32638/32640/32643/32649/32666/32766 补频/32758 补 i/33038 补 r/33243 补 8.3GHz、射电 32700/32707/32740/32761/32791/32949、Fulton 附录A CSV 三个 HST 历元、Kann 表6 漏录行 CFHT-Megacam×4+GMG 第二历元+KNC-HAO+VIRT 闪光极限 15 行）。系统性导入 bug（本暴内）：① GCN32743 直录块 T-T0 全体 −12 h（43200 s）；② Dainotti 目录对 GCN 表 T-T0（IKI FuN/MASTER 系 BAT 历元）未换算至 GBM T0（32634/32645/32656/32662/32692/32693/32705/32709/32727/32729/32738/32739/32749/32750/32752/32753/32759/32765/32771/32799/32803/32860 等）；③ Dainotti 目录 GCN33038 历元混乱（首历元 −97 s、余 −12.01 h）——同类「GCN 表计时列历元误置」在他源再现的可能性高，建议开 Issue 普查。【X 射线】本源 lc 无 X 射线行（band 无能量串）；XRT/NICER/NuSTAR/ART-XC/MAXI 等按 §3.3/§7 不入 lc。【检索留证】测光检索（2026-11-13）：仓内 gcn/archive 全文库按 6 组别名检索命中 138 篇（本暴通告 127 篇逐篇核对），external/rssgrbag（射电余辉 74 源）与 grbsn_webtool（GRB221009A-SN2022xiw 仅 XRT 光变）无光学/射电新表；external/fermi_gbm、swift_bat、swiftgrbba、heasarc_grbcat、konus_wind、agile_mcal、fermi_lat、mpe_greiner、uvot_grb 用于身份/T0/定位互证（目录级，不入 lc）；文献 5 篇实际取数（Fulton+2023 附录A CSV＝arXiv v2 源码；Kann+2023 表6＝arXiv 源文本；Srinivasaragavan+2023 表1；Levan+2023 表2；Dainotti+2024 官方数据仓 grbLC mag_files/221009A_mag.txt），IOP VoR 四篇均被 Radware Bot Manager 拦截（§3.3 三方交叉，登记 audit/unverified.tsv）；净增 69 行（光学 54：Liverpool/VVS/ZTF/Al Khatim/PS2-i/MuSCAT3-r/HST×7/Kann 漏录×5；闪光 V 极限 15；射电 15：ATA 已有+补 eMERLIN/SMA/MeerKAT/ALMA/Medicina×2/JVN×4/ATCA×5/EVN+1）。原文不可达/不入库：MASTER-Amur 误差盒瓦片上限 30 行（GCN 32639，瓦片中心距 OT 7'+，非 OT 位测量）；GCN 32649 叙述行（Kann 转述 Clear 3 行，以 GCN 表 12 行 Ic 为准）；GCN 32727 的 z~18.9 与 Kann 表6 同历元 z=18.40±0.11 差 0.5 mag 两值并存；GCN 32761 145/203 GHz 无数值。",
+  "sub_tag": [
+    "lgrb"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "params": {
+      "alpha": {
+        "err": [
+          0.030999999999999694,
+          0.03100000000000014
+        ],
+        "src": "swift_bat",
+        "v": -2.06248
+      },
+      "grb_type": {
+        "src": "sub_tag",
+        "v": "II"
+      },
+      "m_b_peak": {
+        "err": 0.1,
+        "src": "computed:lc",
+        "v": -28.511748278460065
+      },
+      "t90_obs": {
+        "err": 6.78536,
+        "src": "fermi_gbm",
+        "v": 325.831
+      },
+      "t90_rest": {
+        "err": 5.895186794092093,
+        "src": "fermi_gbm",
+        "v": 283.0851433536056
+      }
+    },
+    "params_computed": "2026-11-04",
+    "audit": {
+      "status": "reviewed",
+      "auditor": "Rusty-Harpoon@zcode",
+      "date": "2026-11-13"
+    }
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2023ApJ...946L..22F,\n       author = {{Fulton}, M.~D. and {Smartt}, S.~J. and {Rhodes}, L. and {Huber}, M.~E. and {Villar}, V.~A. and {Moore}, T. and {Srivastav}, S. and {Schultz}, A.~S.~B. and {Chambers}, K.~C. and {Izzo}, L. and {Hjorth}, J. and {Chen}, T.-W. and {Nicholl}, M. and {Foley}, R.~J. and {Rest}, A. and {Smith}, K.~W. and {Young}, D.~R. and {Sim}, S.~A. and {Bright}, J. and {Zenati}, Y. and {de Boer}, T. and {Bulger}, J. and {Fairlamb}, J. and {Gao}, H. and {Lin}, C.-C. and {Lowe}, T. and {Magnier}, E.~A. and {Smith}, I.~A. and {Wainscoat}, R. and {Coulter}, D.~A. and {Jones}, D.~O. and {Kilpatrick}, C.~D. and {McGill}, P. and {Ramirez-Ruiz}, E. and {Lee}, K.-S. and {Narayan}, G. and {Ramakrishnan}, V. and {Ridden-Harper}, R. and {Singh}, A. and {Wang}, Q. and {Kong}, A.~K.~H. and {Ngeow}, C.-C. and {Pan}, Y.-C. and {Yang}, S. and {Davis}, K.~W. and {Piro}, A.~L. and {Rojas-Bravo}, C. and {Sommer}, J. and {Yadavalli}, S.~K.},\n        title = \"{The Optical Light Curve of GRB 221009A: The Afterglow and the Emerging Supernova}\",\n      journal = {\\apjl},\n     keywords = {Gamma-ray bursts, Type Ic supernovae, Light curves, X-ray photometry, Optical astronomy, 629, 1730, 918, 1820, 1776, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2023,\n        month = mar,\n       volume = {946},\n       number = {1},\n          eid = {L22},\n        pages = {L22},\n          doi = {10.3847/2041-8213/acc101},\narchivePrefix = {arXiv},\n       eprint = {2301.11170},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2023ApJ...946L..22F},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Fulton+2023",
+      "source": "bot",
+      "title": "The Optical Light Curve of GRB 221009A: The Afterglow and the Emerging Supernova",
+      "url": "https://ui.adsabs.harvard.edu/abs/2023ApJ...946L..22F"
+    },
+    {
+      "bibtex": "@ARTICLE{2023ApJ...946L..28L,\n       author = {{Levan}, A.~J. and {Lamb}, G.~P. and {Schneider}, B. and {Hjorth}, J. and {Zafar}, T. and {de Ugarte Postigo}, A. and {Sargent}, B. and {Mullally}, S.~E. and {Izzo}, L. and {D'Avanzo}, P. and {Burns}, E. and {Ag{\\\"u}{\\'\\i} Fern{\\'a}ndez}, J.~F. and {Barclay}, T. and {Bernardini}, M.~G. and {Bhirombhakdi}, K. and {Bremer}, M. and {Brivio}, R. and {Campana}, S. and {Chrimes}, A.~A. and {D'Elia}, V. and {Della Valle}, M. and {De Pasquale}, M. and {Ferro}, M. and {Fong}, W. and {Fruchter}, A.~S. and {Fynbo}, J.~P.~U. and {Gaspari}, N. and {Gompertz}, B.~P. and {Hartmann}, D.~H. and {Hedges}, C.~L. and {Heintz}, K.~E. and {Hotokezaka}, K. and {Jakobsson}, P. and {Kann}, D.~A. and {Kennea}, J.~A. and {Laskar}, T. and {Le Floc'h}, E. and {Malesani}, D.~B. and {Melandri}, A. and {Metzger}, B.~D. and {Oates}, S.~R. and {Pian}, E. and {Piranomonte}, S. and {Pugliese}, G. and {Racusin}, J.~L. and {Rastinejad}, J.~C. and {Ravasio}, M.~E. and {Rossi}, A. and {Saccardi}, A. and {Salvaterra}, R. and {Sbarufatti}, B. and {Starling}, R.~L.~C. and {Tanvir}, N.~R. and {Th{\\\"o}ne}, C.~C. and {van der Horst}, A.~J. and {Vergani}, S.~D. and {Watson}, D. and {Wiersema}, K. and {Wijers}, R.~A.~M.~J. and {Xu}, Dong},\n        title = \"{The First JWST Spectrum of a GRB Afterglow: No Bright Supernova in Observations of the Brightest GRB of all Time, GRB 221009A}\",\n      journal = {\\apjl},\n     keywords = {Gamma-ray bursts, 629, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2023,\n        month = mar,\n       volume = {946},\n       number = {1},\n          eid = {L28},\n        pages = {L28},\n          doi = {10.3847/2041-8213/acc2c1},\narchivePrefix = {arXiv},\n       eprint = {2302.07761},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2023ApJ...946L..28L},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Levan+2023",
+      "source": "bot",
+      "title": "The First JWST Spectrum of a GRB Afterglow: No Bright Supernova in Observations of the Brightest GRB of all Time, GRB 221009A",
+      "url": "https://ui.adsabs.harvard.edu/abs/2023ApJ...946L..28L"
+    },
+    {
+      "bibtex": "@ARTICLE{2023ApJ...948L..12K,\n       author = {{Kann}, D.~A. and {Agayeva}, S. and {Aivazyan}, V. and {Alishov}, S. and {Andrade}, C.~M. and {Antier}, S. and {Baransky}, A. and {Bendjoya}, P. and {Benkhaldoun}, Z. and {Beradze}, S. and {Berezin}, D. and {Bo{\\\"e}r}, M. and {Broens}, E. and {Brunier}, S. and {Bulla}, M. and {Burkhonov}, O. and {Burns}, E. and {Chen}, Y. and {Chen}, Y.~P. and {Conti}, M. and {Coughlin}, M.~W. and {Cui}, W.~W. and {Daigne}, F. and {Delaveau}, B. and {Devillepoix}, H.~A.~R. and {Dietrich}, T. and {Dornic}, D. and {Dubois}, F. and {Ducoin}, J.-G. and {Durand}, E. and {Duverne}, P.-A. and {Eggenstein}, H.-B. and {Ehgamberdiev}, S. and {Fouad}, A. and {Freeberg}, M. and {Froebrich}, D. and {Ge}, M.~Y. and {Gervasoni}, S. and {Godunova}, V. and {Gokuldass}, P. and {Gurbanov}, E. and {Han}, D.~W. and {Hasanov}, E. and {Hello}, P. and {Hussenot-Desenonges}, T. and {Inasaridze}, R. and {Iskandar}, A. and {Ismailov}, N. and {Janati}, A. and {du Laz}, T. Jegou and {Jia}, S.~M. and {Karpov}, S. and {Kaeouach}, A. and {Kiendrebeogo}, R.~W. and {Klotz}, A. and {Kneip}, R. and {Kochiashvili}, N. and {Kunert}, N. and {Lekic}, A. and {Leonini}, S. and {Li}, C.~K. and {Li}, W. and {Li}, X.~B. and {Liao}, J.~Y. and {Logie}, L. and {Lu}, F.~J. and {Mao}, J. and {Marchais}, D. and {M{\\'e}nard}, R. and {Morris}, D. and {Natsvlishvili}, R. and {Nedora}, V. and {Noonan}, K. and {Noysena}, K. and {Orange}, N.~B. and {Pang}, P.~T.~H. and {Peng}, H.~W. and {Pellouin}, C. and {Peloton}, J. and {Pradier}, T. and {Pyshna}, O. and {Rajabov}, Y. and {Rau}, S. and {Rinner}, C. and {Rivet}, J.-P. and {Romanov}, F.~D. and {Rosi}, P. and {Rupchandani}, V.~A. and {Serrau}, M. and {Shokry}, A. and {Simon}, A. and {Smith}, K. and {Sokoliuk}, O. and {Soliman}, M. and {Song}, L.~M. and {Takey}, A. and {Tillayev}, Y. and {Ramirez}, L.~M. Tinjaca and {e Melo}, I. Tosta and {Turpin}, D. and {de Ugarte Postigo}, A. and {Vanaverbeke}, S. and {Vasylenko}, V. and {Vernet}, D. and {Vidadi}, Z. and {Wang}, C. and {Wang}, J. and {Wang}, L.~T. and {Wang}, X.~F. and {Xiong}, S.~L. and {Xu}, Y.~P. and {Xue}, W.~C. and {Zeng}, X. and {Zhang}, S.~N. and {Zhao}, H.~S. and {Zhao}, X.~F.},\n        title = \"{GRANDMA and HXMT Observations of GRB 221009A: The Standard Luminosity Afterglow of a Hyperluminous Gamma-Ray Burst-In Gedenken an David Alexander Kann}\",\n      journal = {\\apjl},\n     keywords = {Optical astronomy, Optical telescopes, Interstellar dust extinction, Gamma-ray bursters, Astronomy data modeling, 1776, 1174, 837, 1878, 1859, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2023,\n        month = may,\n       volume = {948},\n       number = {2},\n          eid = {L12},\n        pages = {L12},\n          doi = {10.3847/2041-8213/acc8d0},\narchivePrefix = {arXiv},\n       eprint = {2302.06225},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2023ApJ...948L..12K},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Kann+2023",
+      "source": "bot",
+      "title": "GRANDMA and HXMT Observations of GRB 221009A: The Standard Luminosity Afterglow of a Hyperluminous Gamma-Ray Burst-In Gedenken an David Alexander Kann",
+      "url": "https://ui.adsabs.harvard.edu/abs/2023ApJ...948L..12K"
+    },
+    {
+      "bibtex": "@ARTICLE{2023ApJ...949L..39S,\n       author = {{Srinivasaragavan}, Gokul P. and {O'Connor}, Brendan and {Cenko}, S. Bradley and {Dittmann}, Alexander J. and {Yang}, Sheng and {Sollerman}, Jesper and {Anupama}, G.~C. and {Barway}, Sudhanshu and {Bhalerao}, Varun and {Kumar}, Harsh and {Swain}, Vishwajeet and {Hammerstein}, Erica and {Holt}, Isiah and {Anand}, Shreya and {Andreoni}, Igor and {Coughlin}, Michael W. and {Dichiara}, Simone and {Gal-Yam}, Avishay and {Miller}, M. Coleman and {Soon}, Jaime and {Soria}, Roberto and {Durbak}, Joseph and {Gillanders}, James H. and {Laha}, Sibasish and {Moore}, Anna M. and {Ragosta}, Fabio and {Troja}, Eleonora},\n        title = \"{A Sensitive Search for Supernova Emission Associated with the Extremely Energetic and Nearby GRB 221009A}\",\n      journal = {\\apjl},\n     keywords = {Core-collapse supernovae, Gamma-ray bursts, Relativistic jets, 304, 629, 1390, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2023,\n        month = jun,\n       volume = {949},\n       number = {2},\n          eid = {L39},\n        pages = {L39},\n          doi = {10.3847/2041-8213/accf97},\narchivePrefix = {arXiv},\n       eprint = {2303.12849},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2023ApJ...949L..39S},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Srinivasaragavan+2023",
+      "source": "bot",
+      "title": "A Sensitive Search for Supernova Emission Associated with the Extremely Energetic and Nearby GRB 221009A",
+      "url": "https://ui.adsabs.harvard.edu/abs/2023ApJ...949L..39S"
+    },
+    {
+      "bibtex": "@ARTICLE{2024arXiv240502263D,\n       author = {M. G. Dainotti and B. De Simone and R. F. Mohideen Malik and V. Pasumarti and D. Levine and N. Saha and B. Gendre and D. Kido and A. M. Watson and R. L. Becerra and S. Belkin and S. Desai and A. C. C. do E. S. Pedreira and U. Das and L. Li and S. R. Oates and S. B. Cenko and A. Pozanenko and A. Volnova and Y. -D. Hu and A. J. Castro-Tirado and N. B. Orange and T. J. Moriya and N. Fraija and Y. Niino and E. Rinaldi and N. R. Butler and J. d. J. G. Gonzalez and A. S. Kutyrev and W. H. Lee and X. Prochaska and E. Ramirez-Ruiz and M. Richer and M. H. Siegel and K. Misra and A. Rossi and C. Lopresti and U. Quadri and L. Strabla and N. Ruocco and S. Leonini and M. Conti and P. Rosi and L. M. T. Ramirez and S. Zola and I. Jindal and R. Kumar and L. Chan and M. Fuentes and G. Lambiase and K. K. Kalinowski and W. Jamal},\n       title = {An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution},\n       journal = {arXiv e-prints},\n       year = {2024},\n       eprint = {2405.02263},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract},\n}",
+      "name": "Dainotti+2024",
+      "source": "bot",
+      "title": "An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract"
+    }
+  ],
+  "host_galaxy": {
+    "redshift": 0.151,
+    "redshift_type": "spec",
+    "comment": "宿主＝HST F098M/F125W/F160W 波段 NE 向 ~1\" 延伸源（GCN 32921 提出为宿主；Levan+2023 确证并建模）；宿主发射线 Hα/Paα z=0.151（GCN 32765）；GALFIT 宿主星等（Levan+2023 表4）：F625W=24.88±0.08, F775W=23.80±0.14, F098M=22.00±0.06, F125W=21.37±0.07, F160W=20.92±0.10（AB）",
+    "source": "Levan+2023 (ApJL 946 L28, doi:10.3847/2041-8213/acc2c1); GCN 32765; GCN 32921"
+  }
+}

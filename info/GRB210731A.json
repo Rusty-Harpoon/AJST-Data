@@ -1,0 +1,110 @@
+{
+  "transient_id": "GRB210731A",
+  "alias": [
+    "AT2021umi",
+    "GRB 210731.931",
+    "GRB 210731.93"
+  ],
+  "ra": 300.30454166666664,
+  "dec": -28.061027777777777,
+  "T0": "2021-07-31T22:21:08Z",
+  "T0_ref": "GCN 30568（Swift/BAT trigger 1062336）",
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Swift/BAT+Fermi/GBM",
+  "redshift": 1.2525,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 0.5,
+  "pos_ref": "https://www.wis-tns.org/object/2021umi",
+  "redshift_type": "spec",
+  "redshift_ref": "GCN 30583",
+  "comment": "身份：Swift/BAT 触发 1062336（GCN 30568，22:21:08 UT）与 Fermi/GBM 触发 649462872/210731931（GCN 30573，22:21:07 UT，比 BAT 早 1 s）为同一暴，双触发仪器矛盾按《数据审核提示词》§3.8 以 Swift 为准。T0 由 22:21:07Z（原 GBM 整秒值）改为 22:21:08Z；备查：BAT 目录 22:21:08.531520（image trigger）、swiftgrbba 22:21:08.000、FERMIGBRST 22:21:07.203，与所取值差 ≥60 ms 已在 PR 报告；deWet2023 与 Li2025 均以 BAT 触发为 T0。改 T0 后全表 mjd=T0+time 已程序化重推。定位：ra/dec=TNS AT2021umi（20:01:13.090 −28:03:39.70，公开页未标注误差置信水平→pos_error_confidence 留空；pos_error=0.5″ 为入库值、公开页未显示该字段；MASTER GCN 30578 原文 ±0.9″ 并列备查），与 XRT enhanced（GCN 30576，300.30466 −28.06096，2.2″ 90%）及 MeerLICHT OT（GCN 30570）互证。红移 z=1.2525 为 VLT/X-shooter 吸收红移（GCN 30583），redshift_type=spec。sub_tag=lgrb 按 t90=22.51±2.79 s（GCN 30580，BAT 15-350 keV）判定；GBM 目录 t90=25.86±5.28 s 备查。alias 新增：GRB 210731.931（FERMIGBRST trigger 名）与 GRB 210731.93（GCN 30567 subject 原文用名 Swift GRB210731.93）。GCN 30571 的 29 行 MASTER 上限实属 Swift trigger 1062273＝4U 1700-377 船上误触发（GCN 30565），观测窗口 07-31 16:47-22:02 UT 早于本暴触发，Dainotti MRT 误归本暴，已整组 discard=y。测光检索（2026-11-21）：仓内 gcn/archive 全文命中 16 篇（30561-30584 区段），其中 13 篇涉本暴（30567/30568/30569/30570/30572/30573/30574/30576/30578/30580/30582/30583/30584）、3 篇涉同日邻触发（30561=Fermi 649390368、30565/30571=Swift 1062273）；rssgrbag 0 命中、grbsn_webtool 无 210731 条目；swiftgrbba/swift_bat/fermi_gbm/heasarc_grbcat 目录互证；外部命中 deWet2023（A&A 671 A116）与 Li2025（ApJ 978 116，复用 deWet2023 数据、无新测光），补 11 行射电（MeerKAT 1.4 GHz 3 条 3σ 上限＋VLA 6/10 GHz 8 行探测，deWet2023 表B1）；发现 XRT 1 keV 测光 45 行系 X 射线数据，按范围约定不入库。文献通道：A&A VoR HTML/PDF 403（DataDome 反爬），数值取 CDS J/A+A/671/A116 tableb1（VoR 官方机读表）并与 arXiv 2301.11985 表逐值核对一致（已登记 audit/unverified.tsv）。",
+  "sub_tag": [
+    "lgrb"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "params": {
+      "alpha": {
+        "err": [
+          0.635164,
+          0.552828
+        ],
+        "src": "swift_bat",
+        "v": 0.248924
+      },
+      "ep_rest": {
+        "err": [
+          17.000859078,
+          17.000859078
+        ],
+        "src": "fermi_gbm",
+        "v": 405.4664883
+      },
+      "epeak_obs": {
+        "err": [
+          7.5475512,
+          7.5475512
+        ],
+        "src": "fermi_gbm",
+        "v": 180.00732
+      },
+      "grb_type": {
+        "src": "liang2023",
+        "v": "II"
+      },
+      "t90_obs": {
+        "err": 5.27769,
+        "src": "fermi_gbm",
+        "v": 25.8566
+      },
+      "t90_rest": {
+        "err": 2.343036625971143,
+        "src": "fermi_gbm",
+        "v": 11.47906770255272
+      }
+    },
+    "params_computed": "2026-11-04",
+    "audit": {
+      "status": "reviewed",
+      "auditor": "wa1kmoon@zcode",
+      "date": "2026-11-21"
+    },
+    "t0_note": "原 T0=2021-07-31T22:21:07Z（Fermi/GBM 整秒值）；本审核按 §3.8 双触发矛盾以 Swift 为准改为 2021-07-31T22:21:08Z（GCN 30568），lc 全表 mjd 已程序化重推",
+    "t0_basis": "Swift/BAT trigger 1062336 @ 2021-07-31T22:21:08 UT（GCN 30568）；deWet2023 与 Li2025 均以 BAT 触发为 T0；备查 BAT 目录 22:21:08.531520、FERMIGBRST 22:21:07.203"
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2023A&A...671A.116D,\n       author = {{de Wet}, S. and {Laskar}, T. and {Groot}, P.~J. and {Cavallaro}, F. and {Nicuesa Guelbenzu}, A. and {Chastain}, S. and {Izzo}, L. and {Levan}, A. and {Malesani}, D.~B. and {Monageng}, I.~M. and {van der Horst}, A.~J. and {Zheng}, W. and {Bloemen}, S. and {Filippenko}, A.~V. and {Kann}, D.~A. and {Klose}, S. and {Pieterse}, D.~L.~A. and {Rau}, A. and {Vreeswijk}, P.~M. and {Woudt}, P. and {Zhu}, Z.-P.},\n        title = \"{The triple-peaked afterglow of GRB 210731A from X-ray to radio frequencies}\",\n      journal = {\\aap},\n     keywords = {gamma-ray burst: individual: GRB 210731A, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2023,\n        month = mar,\n       volume = {671},\n          eid = {A116},\n        pages = {A116},\n          doi = {10.1051/0004-6361/202244917},\narchivePrefix = {arXiv},\n       eprint = {2301.11985},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2023A&A...671A.116D},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "deWet+2023",
+      "source": "bot",
+      "title": "The triple-peaked afterglow of GRB 210731A from X-ray to radio frequencies",
+      "url": "https://ui.adsabs.harvard.edu/abs/2023A&A...671A.116D"
+    },
+    {
+      "bibtex": "@ARTICLE{2025ApJ...978..116L,\n       author = {{Li}, Jin-Da and {Gao}, He and {Ai}, Shunke and {Lei}, Wei-Hua},\n        title = \"{Multiple Rebrightenings in the Optical Afterglow of GRB 210731A: Evidence for an Asymmetric Jet}\",\n      journal = {\\apj},\n     keywords = {Gamma-ray bursts, 629, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2025,\n        month = jan,\n       volume = {978},\n       number = {1},\n          eid = {116},\n        pages = {116},\n          doi = {10.3847/1538-4357/ad90ac},\narchivePrefix = {arXiv},\n       eprint = {2412.01229},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2025ApJ...978..116L},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Li+2025",
+      "source": "bot",
+      "title": "Multiple Rebrightenings in the Optical Afterglow of GRB 210731A: Evidence for an Asymmetric Jet",
+      "url": "https://ui.adsabs.harvard.edu/abs/2025ApJ...978..116L"
+    },
+    {
+      "bibtex": "@ARTICLE{2024arXiv240502263D,\n       author = {M. G. Dainotti and B. De Simone and R. F. Mohideen Malik and V. Pasumarti and D. Levine and N. Saha and B. Gendre and D. Kido and A. M. Watson and R. L. Becerra and S. Belkin and S. Desai and A. C. C. do E. S. Pedreira and U. Das and L. Li and S. R. Oates and S. B. Cenko and A. Pozanenko and A. Volnova and Y. -D. Hu and A. J. Castro-Tirado and N. B. Orange and T. J. Moriya and N. Fraija and Y. Niino and E. Rinaldi and N. R. Butler and J. d. J. G. Gonzalez and A. S. Kutyrev and W. H. Lee and X. Prochaska and E. Ramirez-Ruiz and M. Richer and M. H. Siegel and K. Misra and A. Rossi and C. Lopresti and U. Quadri and L. Strabla and N. Ruocco and S. Leonini and M. Conti and P. Rosi and L. M. T. Ramirez and S. Zola and I. Jindal and R. Kumar and L. Chan and M. Fuentes and G. Lambiase and K. K. Kalinowski and W. Jamal},\n       title = {An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution},\n       journal = {arXiv e-prints},\n       year = {2024},\n       eprint = {2405.02263},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract},\n}",
+      "name": "Dainotti+2024",
+      "source": "bot",
+      "title": "An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2022arXiv221112187L,\n       author = {Liang Li},\n       title = {Revisiting the Spectral-Energy Correlations of GRBs with \\it Fermi Data I: Model-wise Properties},\n       journal = {arXiv e-prints},\n       year = {2023},\n       doi = {10.3847/1538-4365/acc867},\n       eprint = {2211.12187},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2022arXiv221112187L/abstract},\n}",
+      "name": "Li+2023",
+      "source": "bot",
+      "title": "Revisiting the Spectral-Energy Correlations of GRBs with {\\it Fermi} Data I: Model-wise Properties",
+      "url": "https://ui.adsabs.harvard.edu/abs/2022arXiv221112187L/abstract"
+    }
+  ],
+  "host_galaxy": null
+}

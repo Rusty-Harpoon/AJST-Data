@@ -1,0 +1,33 @@
+{
+  "transient_id": "GRB260706A",
+  "alias": [],
+  "ra": 33.81417,
+  "dec": -49.15075,
+  "T0": "2026-07-06T16:12:21Z",
+  "T0_ref": null,
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "SVOM/ECLAIRs",
+  "redshift": null,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": null,
+  "pos_ref": null,
+  "redshift_type": null,
+  "redshift_ref": null,
+  "comment": null,
+  "sub_tag": [
+    "lgrb"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "bot_created": true,
+    "src": "gcn_llm_extract",
+    "t0_basis": "meta_trigger",
+    "t0_note": "t0 为 meta trigger-time（真实触发时刻）"
+  },
+  "articles": [],
+  "host_galaxy": null
+}

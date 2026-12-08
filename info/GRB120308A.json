@@ -1,0 +1,105 @@
+{
+  "transient_id": "GRB120308A",
+  "alias": [],
+  "ra": 219.123,
+  "dec": 79.674,
+  "T0": "2012-03-08T06:13:38Z",
+  "T0_ref": null,
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Swift/BAT",
+  "redshift": 4.5,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 1.9,
+  "pos_ref": "GCN 13023",
+  "redshift_type": null,
+  "redshift_ref": "catalog:mpe_greiner",
+  "comment": "由 UKSSDC Burst Analyser XRT 光变导入新建 (Evans+2007,2009)",
+  "sub_tag": [],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": null,
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2013Natur.504..119M,\n       author = {{Mundell}, C.~G. and {Kopa{\\v{c}}}, D. and {Arnold}, D.~M. and {Steele}, I.~A. and {Gomboc}, A. and {Kobayashi}, S. and {Harrison}, R.~M. and {Smith}, R.~J. and {Guidorzi}, C. and {Virgili}, F.~J. and {Melandri}, A. and {Japelj}, J.},\n        title = \"{Highly polarized light from stable ordered magnetic fields in GRB 120308A}\",\n      journal = {\\nat},\n         year = 2013,\n        month = dec,\n       volume = {504},\n       number = {7478},\n        pages = {119-121},\n          doi = {10.1038/nature12814},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2013Natur.504..119M},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Mundell+2013",
+      "source": "bot",
+      "title": "Highly polarized light from stable ordered magnetic fields in GRB 120308A",
+      "url": "https://ui.adsabs.harvard.edu/abs/2013Natur.504..119M"
+    },
+    {
+      "bibtex": "@ARTICLE{2015ApJ...798....3Z,\n       author = {{Zhang}, Shuai and {Jin}, Zhi-Ping and {Wei}, Da-Ming},\n        title = \"{The Magnetization Degree of the Outflow Powering the Highly Polarized Reverse-shock Emission of GRB 120308A}\",\n      journal = {\\apj},\n     keywords = {gamma rays: general, radiation mechanisms: non-thermal, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2015,\n        month = jan,\n       volume = {798},\n       number = {1},\n          eid = {3},\n        pages = {3},\n          doi = {10.1088/0004-637X/798/1/3},\narchivePrefix = {arXiv},\n       eprint = {1407.6430},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2015ApJ...798....3Z},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Zhang+2015",
+      "source": "bot",
+      "title": "The Magnetization Degree of the Outflow Powering the Highly Polarized Reverse-shock Emission of GRB 120308A",
+      "url": "https://ui.adsabs.harvard.edu/abs/2015ApJ...798....3Z"
+    },
+    {
+      "bibtex": "@ARTICLE{2016ApJ...816...73L,\n       author = {{Lan}, Mi-Xiang and {Wu}, Xue-Feng and {Dai}, Zi-Gao},\n        title = \"{Polarization Evolution of Early Optical Afterglows of Gamma-Ray Bursts}\",\n      journal = {\\apj},\n     keywords = {gamma-ray burst: general, magnetic fields, polarization, radiation mechanisms: non-thermal, shock waves, Astrophysics - High Energy Astrophysical Phenomena, High Energy Physics - Phenomenology},\n         year = 2016,\n        month = jan,\n       volume = {816},\n       number = {2},\n          eid = {73},\n        pages = {73},\n          doi = {10.3847/0004-637X/816/2/73},\narchivePrefix = {arXiv},\n       eprint = {1511.01582},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2016ApJ...816...73L},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Lan+2016",
+      "source": "bot",
+      "title": "Polarization Evolution of Early Optical Afterglows of Gamma-Ray Bursts",
+      "url": "https://ui.adsabs.harvard.edu/abs/2016ApJ...816...73L"
+    },
+    {
+      "bibtex": "@ARTICLE{2017ApJ...843..143S,\n       author = {{Steele}, I.~A. and {Kopa{\\v{c}}}, D. and {Arnold}, D.~M. and {Smith}, R.~J. and {Kobayashi}, S. and {Jermak}, H.~E. and {Mundell}, C.~G. and {Gomboc}, A. and {Guidorzi}, C. and {Melandri}, A. and {Japelj}, J.},\n        title = \"{Polarimetry and Photometry of Gamma-Ray Bursts with RINGO2}\",\n      journal = {\\apj},\n     keywords = {gamma-ray burst: general, magnetic fields, polarization, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2017,\n        month = jul,\n       volume = {843},\n       number = {2},\n          eid = {143},\n        pages = {143},\n          doi = {10.3847/1538-4357/aa79a2},\narchivePrefix = {arXiv},\n       eprint = {1706.03974},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2017ApJ...843..143S},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Steele+2017",
+      "source": "bot",
+      "title": "Polarimetry and Photometry of Gamma-Ray Bursts with RINGO2",
+      "url": "https://ui.adsabs.harvard.edu/abs/2017ApJ...843..143S"
+    }
+  ],
+  "host_galaxy": {
+    "comment": "Perley+2016: Table 3 reports only a host photometric redshift upper limit z<3.7; the AJST redshift value is deliberately null. Table 3 coordinates are explicitly afterglow positions and were not imported as host coordinates. Table 4 photometry is uncorrected for foreground extinction.",
+    "photometry": [
+      {
+        "band": "B",
+        "gext_corr": false,
+        "mag": 26.67,
+        "mag_err": null,
+        "mag_sys": "Vega",
+        "source": "Perley+2016 Table 4 (Keck/LRIS)",
+        "upperlimit": true
+      },
+      {
+        "band": "g",
+        "gext_corr": false,
+        "mag": 26.33,
+        "mag_err": 0.17,
+        "mag_sys": "AB",
+        "source": "Perley+2016 Table 4 (Keck/LRIS)",
+        "upperlimit": false
+      },
+      {
+        "band": "R",
+        "gext_corr": false,
+        "mag": 25.77,
+        "mag_err": 0.22,
+        "mag_sys": "Vega",
+        "source": "Perley+2016 Table 4 (Keck/LRIS)",
+        "upperlimit": false
+      },
+      {
+        "band": "I",
+        "gext_corr": false,
+        "mag": 24.46,
+        "mag_err": 0.23,
+        "mag_sys": "Vega",
+        "source": "Perley+2016 Table 4 (Keck/LRIS)",
+        "upperlimit": false
+      },
+      {
+        "band": "Spitzer-IRAC.I1",
+        "gext_corr": false,
+        "mag": 24.98,
+        "mag_err": 0.27,
+        "mag_sys": "AB",
+        "source": "Perley+2016 Table 4 (Spitzer/IRAC)",
+        "upperlimit": false
+      }
+    ],
+    "source": "Perley+2016"
+  }
+}

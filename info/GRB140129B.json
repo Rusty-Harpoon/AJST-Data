@@ -1,0 +1,115 @@
+{
+  "transient_id": "GRB140129B",
+  "alias": [],
+  "ra": 326.764,
+  "dec": 26.215,
+  "T0": "2014-01-29T12:51:09Z",
+  "T0_ref": null,
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Swift/BAT",
+  "redshift": 0.43,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 1.7,
+  "pos_ref": "GCN 15770",
+  "redshift_type": null,
+  "redshift_ref": "catalog:mpe_greiner",
+  "comment": "由 UKSSDC Burst Analyser XRT 光变导入新建 (Evans+2007,2009)",
+  "sub_tag": [],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": null,
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2020ARep...64..126E,\n       author = {{Ershova}, O.~A. and {Lipunov}, V.~M. and {Gorbovskoy}, E.~S. and {Tyurina}, N.~V. and {Kornilov}, V.~G. and {Zimnukhov}, D.~S. and {Gabovich}, A. and {Gress}, O.~A. and {Budnev}, N.~M. and {Yurkov}, V.~V. and {Vladimirov}, V.~V. and {Kuznetsov}, A.~S. and {Balanutsa}, P.~V. and {Rebolo}, R. and {Serra-Ricart}, M. and {Buckley}, D. and {Podesta}, R. and {Levato}, H. and {Lopez}, C. and {Podesta}, F. and {Francile}, C. and {Mallamaci}, C. and {Yazev}, S.~A. and {Vlasenko}, D.~M. and {Tlatov}, A. and {Senik}, V. and {Grinshpun}, V. and {Chasovnikov}, A. and {Topolev}, V. and {Pozdnyakov}, A. and {Zhirkov}, K. and {Kuvshinov}, D. and {Balakin}, F.},\n        title = \"{Early Optical Observations of Gamma-Ray Bursts Compared with Their Gamma- and X-Ray Characteristics Using a MASTER Global Network of Robotic Telescopes from Lomonosov Moscow State University}\",\n      journal = {Astronomy Reports},\n         year = 2020,\n        month = feb,\n       volume = {64},\n       number = {2},\n        pages = {126-158},\n          doi = {10.1134/S1063772920020018},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2020ARep...64..126E},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Ershova+2020",
+      "source": "bot",
+      "title": "Early Optical Observations of Gamma-Ray Bursts Compared with Their Gamma- and X-Ray Characteristics Using a MASTER Global Network of Robotic Telescopes from Lomonosov Moscow State University",
+      "url": "https://ui.adsabs.harvard.edu/abs/2020ARep...64..126E"
+    }
+  ],
+  "host_galaxy": {
+    "comment": "Fong+2022: Fong+2022 Table 2 Gold host association; Silver, Bronze, and Inconclusive associations were not imported. Host J2000 coordinates are from Table 2; Table A1 supplies the photometry. All magnitudes are AB and explicitly uncorrected for Galactic extinction in the burst direction. The table does not unambiguously identify the redshift method; redshift_type is null unless explicitly marked D. Host upper limits have no single uniformly stated confidence level; no 3-sigma label was invented.\nMerged-field decision: host coordinates taken from Fong+2022 according to the direct-measurement priority rule.\nMerged-field decision: redshift, error, and type taken as one tuple from Fong+2022 according to the recency/method priority rule.",
+    "dec": 26.206463888888887,
+    "photometry": [
+      {
+        "band": "g",
+        "gext_corr": false,
+        "mag": 24.18,
+        "mag_err": 0.1,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 265 (This work)",
+        "upperlimit": false
+      },
+      {
+        "band": "r",
+        "gext_corr": false,
+        "mag": 23.55,
+        "mag_err": 0.07,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 266 (This work)",
+        "upperlimit": false
+      },
+      {
+        "band": "i",
+        "gext_corr": false,
+        "mag": 22.68,
+        "mag_err": 0.07,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 267 (This work)",
+        "upperlimit": false
+      },
+      {
+        "band": "z",
+        "gext_corr": false,
+        "mag": 22.95,
+        "mag_err": 0.14,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 268 (This work)",
+        "upperlimit": false
+      },
+      {
+        "band": "Y",
+        "gext_corr": false,
+        "mag": 22.68,
+        "mag_err": 0.21,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 269 (This work)",
+        "upperlimit": false
+      },
+      {
+        "band": "J",
+        "gext_corr": false,
+        "mag": 22.78,
+        "mag_err": 0.19,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 270 (This work)",
+        "upperlimit": false
+      },
+      {
+        "band": "H",
+        "gext_corr": false,
+        "mag": 22.21,
+        "mag_err": 0.33,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 271 (This work)",
+        "upperlimit": false
+      },
+      {
+        "band": "K",
+        "gext_corr": false,
+        "mag": 21.99,
+        "mag_err": 0.34,
+        "mag_sys": "AB",
+        "source": "Fong+2022 Table A1 recno 272 (This work)",
+        "upperlimit": false
+      }
+    ],
+    "ra": 326.7568708333333,
+    "redshift": 0.43,
+    "redshift_err": 0.003,
+    "source": "Fong+2022"
+  }
+}

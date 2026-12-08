@@ -1,0 +1,98 @@
+{
+  "transient_id": "GRB050502B",
+  "alias": [
+    "BAT 116116",
+    "Swift 116116"
+  ],
+  "ra": 142.54221,
+  "dec": 16.99667,
+  "T0": "2005-05-02T09:25:40Z",
+  "T0_ref": "GCN 3330; GCN 3339",
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Swift/BAT",
+  "redshift": 5.2,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 1.4,
+  "pos_ref": "GCN 3333; UKSSDC Swift-XRT enhanced position (HEASARC swiftgrbba)",
+  "redshift_type": "phot",
+  "redshift_ref": "Afonso+2011 (2011A&A...526A.154A)",
+  "comment": "Swift/BAT 触发 116116（GCN 3330/3339：09:25:40 UT）。T0 亚秒备查：swift_bat 快照 UTC 列 09:25:40.464300Z（与 SWIFTGRB 快照 trigger_time 一致），与 GCN 整秒值差 0.46 s（<1 s）；因 lc 含 551 行 Swift/XRT 10keV 行（契约冻结不改动、时间轴秒级），T0 维持 GCN 整秒值。定位：ra/dec 改为 Swift-XRT 增强位置（HEASARC swiftgrbba 快照 xrt_ra/xrt_dec=142.54221/16.99667，r=1.4″；Falcone+2006 与 Afonso+2011 同引 XRT-enhanced 1.4″；GCN 3333 初步 XRT 位置 09:30:10.1 +16:59:44.3，5″ 90% 备查）；置信水平按 Swift/XRT 惯例取 90%，来源未直接标注。红移：z=5.2±0.3 为 Afonso+2011 HyperZ 测光红移（无宿主消光模型；原文更保守结论为 z>4），redshift_type=phot；BATGRBCAT z_ref 同引 Afonso+2011 与 Schulze+2015。sub_tag=lgrb：t90=17.724±1.901 s（Swift/BAT GRB Catalog，15-350 keV），按目录 t90 判 lgrb。alias 出处：BAT 116116（BATGRBCAT name_alt）、Swift 116116（HEASARC SWIFTGRB name_alt）。警示：GRB 050502a（INTEGRAL 触发，GCN 3322/3323）与本源命名相近，GCN 3342/3345/3355/3356 均为 050502a 的观测——lc 中相应错归属行已置 discard=y。测光检索（2026-10-31）：仓内 gcn/archive 命中本源通告 13 篇（3330/3331/3333/3334/3337/3338/3339/3346/3350/3357/3358/3421/4113，其中 3337/3421 的漏收测光限已补入 lc）；external/rssgrbag 与 external/grbsn_webtool 无本源记录；ADS/SciX API 检索 \"GRB 050502B\" 命中 14 条，光学测光仅 Afonso+2011（2011A&A...526A.154A；VoR 不可达：A&A 出版社页 403、CDS/VizieR 超时，按 arXiv:1011.0113 v1 三方交叉逐行核对，见 audit/unverified.tsv）；结论：本源光学测光已由 GCN 通告与 Afonso+2011 覆盖，无其他独立文献测光表，本轮新增 6 行。本轮 lc 处置（Rusty-Harpoon@zcode，2026-10-31）：修改 55 行（GCN 3421/3331/3337/3338/3357/4113/3334 时间锚与说明；Afonso+2011 表1 的 24 行 reference 由 Dainotti2024 转引改指原文）；并删 Dainotti2024;3357 转引重复 6 行（time 取 GCN 3357 Age 列、与 UT 锚矛盾）；置 discard 10 行（GCN 3330 被更正的 V=17.7 探测 2 行、GCN 3338 无时间锚行 2 行、错归属 050502a 的 6 行）；551 行 Swift/XRT 10keV 行未改动。",
+  "sub_tag": [
+    "lgrb"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": "90",
+  "extra_data": {
+    "audit": {
+      "auditor": "Rusty-Harpoon@zcode",
+      "date": "2026-10-31",
+      "status": "reviewed"
+    },
+    "params": {
+      "alpha": {
+        "err": [
+          0.13298999999999994,
+          0.13478999999999997
+        ],
+        "src": "swift_bat",
+        "v": -1.58317
+      },
+      "grb_type": {
+        "src": "sub_tag",
+        "v": "II"
+      },
+      "t90_obs": {
+        "err": 1.900999,
+        "src": "swift_bat",
+        "v": 17.724
+      },
+      "t90_rest": {
+        "err": 0.3066127419354839,
+        "src": "swift_bat",
+        "v": 2.858709677419355
+      }
+    },
+    "params_computed": "2026-11-04"
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2005MNRAS.364L..42F,\n       author = {{Fan}, Y.~Z. and {Wei}, D.~M.},\n        title = \"{Late internal-shock model for bright X-ray flares in gamma-ray burst afterglows and GRB 011121}\",\n      journal = {\\mnras},\n     keywords = {radiation mechanisms: non-thermal, ISM: jets and outflows, gamma-rays: bursts, X-rays: general, Astrophysics},\n         year = 2005,\n        month = nov,\n       volume = {364},\n       number = {1},\n        pages = {L42-L46},\n          doi = {10.1111/j.1745-3933.2005.00102.x},\narchivePrefix = {arXiv},\n       eprint = {astro-ph/0506155},\n primaryClass = {astro-ph},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2005MNRAS.364L..42F},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Fan+2005",
+      "source": "bot",
+      "title": "Late internal-shock model for bright X-ray flares in gamma-ray burst afterglows and GRB 011121",
+      "url": "https://ui.adsabs.harvard.edu/abs/2005MNRAS.364L..42F"
+    },
+    {
+      "bibtex": "@ARTICLE{2006ApJ...641.1010F,\n       author = {{Falcone}, A.~D. and {Burrows}, D.~N. and {Lazzati}, D. and {Campana}, S. and {Kobayashi}, S. and {Zhang}, B. and {M{\\'e}sz{\\'a}ros}, P. and {Page}, K.~L. and {Kennea}, J.~A. and {Romano}, P. and {Pagani}, C. and {Angelini}, L. and {Beardmore}, A.~P. and {Capalbi}, M. and {Chincarini}, G. and {Cusumano}, G. and {Giommi}, P. and {Goad}, M.~R. and {Godet}, O. and {Grupe}, D. and {Hill}, J.~E. and {La Parola}, V. and {Mangano}, V. and {Moretti}, A. and {Nousek}, J.~A. and {O'Brien}, P.~T. and {Osborne}, J.~P. and {Perri}, M. and {Tagliaferri}, G. and {Wells}, A.~A. and {Gehrels}, N.},\n        title = \"{The Giant X-Ray Flare of GRB 050502B: Evidence for Late-Time Internal Engine Activity}\",\n      journal = {\\apj},\n     keywords = {Gamma Rays: Bursts, X-Rays: Bursts, Astrophysics},\n         year = 2006,\n        month = apr,\n       volume = {641},\n       number = {2},\n        pages = {1010-1017},\n          doi = {10.1086/500655},\narchivePrefix = {arXiv},\n       eprint = {astro-ph/0512615},\n primaryClass = {astro-ph},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2006ApJ...641.1010F},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Falcone+2006",
+      "source": "bot",
+      "title": "The Giant X-Ray Flare of GRB 050502B: Evidence for Late-Time Internal Engine Activity",
+      "url": "https://ui.adsabs.harvard.edu/abs/2006ApJ...641.1010F"
+    },
+    {
+      "bibtex": "@ARTICLE{2007AdSpR..40.1208W,\n       author = {{Wu}, X.~F. and {Dai}, Z.~G. and {Wang}, X.~Y. and {Huang}, Y.~F. and {Feng}, L.~L. and {Lu}, T.},\n        title = \"{X-ray flares from late internal and late external shocks}\",\n      journal = {Advances in Space Research},\n         year = 2007,\n        month = jan,\n       volume = {40},\n       number = {8},\n        pages = {1208-1213},\n          doi = {10.1016/j.asr.2007.04.027},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2007AdSpR..40.1208W},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Wu+2007",
+      "source": "bot",
+      "title": "X-ray flares from late internal and late external shocks",
+      "url": "https://ui.adsabs.harvard.edu/abs/2007AdSpR..40.1208W"
+    },
+    {
+      "bibtex": "@ARTICLE{2011A&A...526A.154A,\n       author = {{Afonso}, P. and {Greiner}, J. and {Pian}, E. and {Covino}, S. and {Malesani}, D. and {K{\\\"u}pc{\\\"u} Yolda{\\textcommabelow s}}, A. and {Kr{\\\"u}hler}, T. and {Clemens}, C. and {McBreen}, S. and {Rau}, A. and {Giannios}, D. and {Hjorth}, J.},\n        title = \"{GRB 050502B optical afterglow: a jet-break at high redshift}\",\n      journal = {\\aap},\n     keywords = {gamma-ray burst: general, gamma-ray burst: individual: GRB 050502B, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2011,\n        month = feb,\n       volume = {526},\n          eid = {A154},\n        pages = {A154},\n          doi = {10.1051/0004-6361/200913965},\narchivePrefix = {arXiv},\n       eprint = {1011.0113},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2011A&A...526A.154A},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Afonso+2011",
+      "source": "bot",
+      "title": "GRB 050502B optical afterglow: a jet-break at high redshift",
+      "url": "https://ui.adsabs.harvard.edu/abs/2011A&A...526A.154A"
+    },
+    {
+      "bibtex": "@ARTICLE{2024arXiv240502263D,\n       author = {M. G. Dainotti and B. De Simone and R. F. Mohideen Malik and V. Pasumarti and D. Levine and N. Saha and B. Gendre and D. Kido and A. M. Watson and R. L. Becerra and S. Belkin and S. Desai and A. C. C. do E. S. Pedreira and U. Das and L. Li and S. R. Oates and S. B. Cenko and A. Pozanenko and A. Volnova and Y. -D. Hu and A. J. Castro-Tirado and N. B. Orange and T. J. Moriya and N. Fraija and Y. Niino and E. Rinaldi and N. R. Butler and J. d. J. G. Gonzalez and A. S. Kutyrev and W. H. Lee and X. Prochaska and E. Ramirez-Ruiz and M. Richer and M. H. Siegel and K. Misra and A. Rossi and C. Lopresti and U. Quadri and L. Strabla and N. Ruocco and S. Leonini and M. Conti and P. Rosi and L. M. T. Ramirez and S. Zola and I. Jindal and R. Kumar and L. Chan and M. Fuentes and G. Lambiase and K. K. Kalinowski and W. Jamal},\n       title = {An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution},\n       journal = {arXiv e-prints},\n       year = {2024},\n       eprint = {2405.02263},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract},\n}",
+      "name": "Dainotti+2024",
+      "source": "bot",
+      "title": "An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract"
+    }
+  ],
+  "host_galaxy": null
+}

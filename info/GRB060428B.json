@@ -1,0 +1,26 @@
+{
+  "transient_id": "GRB060428B",
+  "alias": [],
+  "ra": 235.35687255859375,
+  "dec": 62.025081634521484,
+  "T0": "2006-04-28T08:54:38Z",
+  "T0_ref": null,
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Swift/BAT",
+  "redshift": 0.348,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 0.6000000238418579,
+  "pos_ref": "GCN5027 (UVOTGRB)",
+  "redshift_type": null,
+  "redshift_ref": "catalog:swift_bat",
+  "comment": "由 UVOTGRB noc-db 光变数据导入新建 (Roming et al. 2017, ApJS, 228, 13)",
+  "sub_tag": [],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": null,
+  "articles": [],
+  "host_galaxy": null
+}

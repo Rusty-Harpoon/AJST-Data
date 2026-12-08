@@ -1,0 +1,209 @@
+{
+  "transient_id": "GRB071021A",
+  "alias": [],
+  "ra": 340.6375,
+  "dec": 23.666667,
+  "T0": "2007-10-21T09:41:33Z",
+  "T0_ref": null,
+  "T0_offset": null,
+  "T0_offset_ref": null,
+  "Trigger_Instrument": "Swift/BAT",
+  "redshift": 2.452,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 0.7,
+  "pos_ref": "GCN 6959",
+  "redshift_type": null,
+  "redshift_ref": null,
+  "comment": null,
+  "sub_tag": [
+    "lgrb"
+  ],
+  "pos_error_unit": "arcsec",
+  "pos_error_confidence": null,
+  "extra_data": {
+    "params": {
+      "alpha": {
+        "err": [
+          0.19455,
+          0.20023999999999997
+        ],
+        "src": "swift_bat",
+        "v": -1.66394
+      },
+      "eiso": {
+        "err": [
+          25290000000000000000000000000000000000000000000000000,
+          19200000000000000000000000000000000000000000000000000
+        ],
+        "src": "konus_wind",
+        "v": 68280000000000000000000000000000000000000000000000000
+      },
+      "ep_rest": {
+        "err": [
+          2620.0679999999998,
+          503.992
+        ],
+        "src": "konus_wind",
+        "v": 1080.4759999999999
+      },
+      "epeak_obs": {
+        "err": [
+          759.0,
+          146.0
+        ],
+        "src": "konus_wind",
+        "v": 313.0
+      },
+      "grb_type": {
+        "src": "sub_tag",
+        "v": "II"
+      },
+      "lp_iso": {
+        "err": [
+          8869999999999999000000000000000000000000000000000000,
+          7190000000000000000000000000000000000000000000000000
+        ],
+        "src": "konus_wind",
+        "v": 21559999999999997000000000000000000000000000000000000
+      },
+      "t90_obs": {
+        "err": 74.01017,
+        "src": "swift_bat",
+        "v": 228.72
+      },
+      "t90_rest": {
+        "err": 21.439794322132098,
+        "src": "swift_bat",
+        "v": 66.25724217844727
+      }
+    },
+    "params_computed": "2026-11-04"
+  },
+  "articles": [
+    {
+      "bibtex": "@ARTICLE{2024arXiv240502263D,\n       author = {M. G. Dainotti and B. De Simone and R. F. Mohideen Malik and V. Pasumarti and D. Levine and N. Saha and B. Gendre and D. Kido and A. M. Watson and R. L. Becerra and S. Belkin and S. Desai and A. C. C. do E. S. Pedreira and U. Das and L. Li and S. R. Oates and S. B. Cenko and A. Pozanenko and A. Volnova and Y. -D. Hu and A. J. Castro-Tirado and N. B. Orange and T. J. Moriya and N. Fraija and Y. Niino and E. Rinaldi and N. R. Butler and J. d. J. G. Gonzalez and A. S. Kutyrev and W. H. Lee and X. Prochaska and E. Ramirez-Ruiz and M. Richer and M. H. Siegel and K. Misra and A. Rossi and C. Lopresti and U. Quadri and L. Strabla and N. Ruocco and S. Leonini and M. Conti and P. Rosi and L. M. T. Ramirez and S. Zola and I. Jindal and R. Kumar and L. Chan and M. Fuentes and G. Lambiase and K. K. Kalinowski and W. Jamal},\n       title = {An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution},\n       journal = {arXiv e-prints},\n       year = {2024},\n       eprint = {2405.02263},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract},\n}",
+      "name": "Dainotti+2024",
+      "source": "bot",
+      "title": "An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract"
+    },
+    {
+      "bibtex": "@ARTICLE{2021ApJ...908...83T,\n       author = {A. Tsvetkova and D. Frederiks and D. Svinkin and R. Aptekar and T. L. Cline and S. Golenetskii and K. Hurley and A. Lysenko and A. Ridnaia and M. Ulanov},\n       title = {The Konus-Wind catalog of gamma-ray bursts with known redshifts. II. Waiting mode bursts simultaneously detected by Swift/BAT},\n       journal = {ApJ 908 83 (2021)},\n       year = {2021},\n       doi = {10.3847/1538-4357/abd569},\n       eprint = {2012.14849},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2021ApJ...908...83T/abstract},\n}",
+      "name": "Tsvetkova+2021",
+      "source": "bot",
+      "title": "The Konus-Wind catalog of gamma-ray bursts with known redshifts. II. Waiting mode bursts simultaneously detected by Swift/BAT",
+      "url": "https://ui.adsabs.harvard.edu/abs/2021ApJ...908...83T/abstract"
+    }
+  ],
+  "host_galaxy": {
+    "comment": "Perley+2013: Perley+2013 Tables 1–2 identified host; Redshift method as published: nonphotometric_in_VizieR; Table 1 says GRB or host. Host coordinates use the RAH/DEH columns, not the afterglow RAJ2000/DEJ2000 columns. Table 3 magnitudes are uncorrected for foreground Galactic extinction; measurement errors are 1 sigma. Figure 3 describes the upper limits as 2 sigma.\nKrühler+2015: Host emission-line spectroscopy from the X-shooter sample; no per-source redshift uncertainty is stated in the CDS table. Coordinates are J2000 eq_FK5 positions from Simbad via the CDS/VizieR table, not new astrometry measured by this paper. The paper states that fluxes, spectra, and photometry are corrected for Galactic foreground reddening; incidental AB magnitudes therefore have gext_corr=true.\nKrühler+2015: Source access: CDS/VizieR J/A+A/581/A125 plus arXiv HTML for paper-only values and appendices; the A&A full-text route returned 403.\nMerged-field decision: host coordinates taken from Perley+2013 according to the direct-measurement priority rule.\nMerged-field decision: redshift, error, and type taken as one tuple from Krühler+2015 according to the recency/method priority rule.",
+    "dec": 23.718338888888887,
+    "photometry": [
+      {
+        "band": "B",
+        "gext_corr": false,
+        "mag": 26.52,
+        "mag_err": 0.2,
+        "mag_sys": "Vega",
+        "source": "Perley+2013 Table 3 recno 134 (Keck-I/LRIS; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "g",
+        "gext_corr": false,
+        "mag": 25.84,
+        "mag_err": 0.12,
+        "mag_sys": "AB",
+        "source": "Perley+2013 Table 3 recno 135 (Keck-I/LRIS; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "V",
+        "gext_corr": false,
+        "mag": 25.33,
+        "mag_err": 0.17,
+        "mag_sys": "Vega",
+        "source": "Perley+2013 Table 3 recno 136 (Keck-I/LRIS; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "I",
+        "gext_corr": false,
+        "mag": 23.97,
+        "mag_err": 0.2,
+        "mag_sys": "Vega",
+        "source": "Perley+2013 Table 3 recno 137 (Keck-I/LRIS; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "z",
+        "gext_corr": false,
+        "mag": 24.8,
+        "mag_err": 0.3,
+        "mag_sys": "AB",
+        "source": "Perley+2013 Table 3 recno 138 (Keck-I/LRIS; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "F105W",
+        "gext_corr": false,
+        "mag": 24.29,
+        "mag_err": 0.1,
+        "mag_sys": "AB",
+        "source": "Perley+2013 Table 3 recno 139 (HST/WFC3; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "J",
+        "gext_corr": false,
+        "mag": 22.74,
+        "mag_err": null,
+        "mag_sys": "Vega",
+        "source": "Perley+2013 Table 3 recno 140 (Gemini-N/NIRI; ref=not stated)",
+        "upperlimit": true
+      },
+      {
+        "band": "F160W",
+        "gext_corr": false,
+        "mag": 23.23,
+        "mag_err": 0.04,
+        "mag_sys": "AB",
+        "source": "Perley+2013 Table 3 recno 141 (HST/WFC3; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "K",
+        "gext_corr": false,
+        "mag": 20.25,
+        "mag_err": 0.23,
+        "mag_sys": "Vega",
+        "source": "Perley+2013 Table 3 recno 142 (Keck-I/NIRC; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "Spitzer-IRAC.I1",
+        "gext_corr": false,
+        "mag": 18.58,
+        "mag_err": 0.04,
+        "mag_sys": "Vega",
+        "source": "Perley+2013 Table 3 recno 143 (Spitzer/IRAC; ref=not stated)",
+        "upperlimit": false
+      },
+      {
+        "band": "Spitzer-IRAC.I2",
+        "gext_corr": false,
+        "mag": 17.91,
+        "mag_err": 0.04,
+        "mag_sys": "Vega",
+        "source": "Perley+2013 Table 3 recno 144 (Spitzer/IRAC; ref=not stated)",
+        "upperlimit": false
+      }
+    ],
+    "ra": 340.6429583333333,
+    "redshift": 2.4515,
+    "redshift_type": "spec",
+    "source": "Perley+2013; Krühler+2015"
+  }
+}
