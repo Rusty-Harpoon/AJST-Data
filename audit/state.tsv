@@ -2,9 +2,9 @@
 # 由 .github/workflows/audit-snapshot.yml 每小时生成；本地重建：
 #   python3 tools/audit_queue.py --emit-snapshot
 # 契约与读取规则见 audit/README.md
-# snapshot_at=2026-12-08T07:44:34Z
+# snapshot_at=2026-12-08T20:29:20Z
 # healthy=true
-# repo=Cooper-J2000/AJST-Data
+# repo=Rusty-Harpoon/AJST-Data
 # open_sources=0
 # reviewed=1282/2817
 # reserved=5
