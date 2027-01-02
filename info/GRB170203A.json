@@ -1,29 +1,85 @@
 {
   "transient_id": "GRB170203A",
-  "alias": [],
-  "ra": 332.861,
-  "dec": 25.186,
-  "T0": "2017-02-03T00:03:41Z",
-  "T0_ref": null,
+  "alias": [
+    "GRB 170203A",
+    "GRB170203A",
+    "BAT 736432"
+  ],
+  "ra": 332.8593,
+  "dec": 25.18546,
+  "T0": "2017-02-03T00:03:41.060220Z",
+  "T0_ref": "external/swift_bat 快照（normalized.jsonl 行 547、summary_general_info/summary_general.txt 行 570）trigger_time=2017-02-03T00:03:41.060220Z（Swift/BAT trigger 736432，MET 507773039.616 s）；在线官方 batgrbproduct 页（gcn.gsfc.nasa.gov/notices_s/736432/BA/ 与 swift.gsfc.nasa.gov/results/batgrbcat/GRB170203A/web/GRB170203A.html，2027-01-02 核验）UTC=2017-02-03T00:03:41.060220 [includes UTCF correction] 逐位一致；GCN 20583 触发通告整秒 00:03:41 UT 同秒一致",
   "T0_offset": null,
   "T0_offset_ref": null,
-  "Trigger_Instrument": "Swift",
+  "Trigger_Instrument": "Swift/BAT",
   "redshift": null,
-  "tag": [],
-  "pos_error": 132.0,
-  "pos_ref": "GCN 20597",
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 131.27,
+  "pos_ref": "external/swift_bat（Swift/BAT GRB 目录精化位 RA=332.8593, Dec=+25.18546，Image_position_err=2.187794 arcmin=131.27 arcsec，estimated 90% radius based on SNR=9.94；在线核验 swift.gsfc.nasa.gov/results/batgrbcat/GRB170203A/web/GRB170203A.html，2017-04-12 终版重处理，2027-01-02 取）",
   "redshift_type": null,
   "redshift_ref": null,
-  "comment": null,
-  "sub_tag": [],
+  "comment": "[T0 与时标] 原库整秒 T0=2017-02-03T00:03:41Z（GCN 20583）→按 2026-12-06 裁定改取触发仪器官方目录亚秒值 2017-02-03T00:03:41.060220Z（δ=+0.060220 s，external/swift_bat MET 507773039.616 s，在线 batgrbproduct 页逐位一致）；external/swift_bat summary_burst_durations.txt 行 563 给出 T100_start=-0.040 s、T100_stop=48.976 s（T100=49.016 s；T90_start=0.748 s、T90_stop=46.652 s），|T100_start|=0.040 s<=1 s（GCN 20597 亦称 starts at T+0 sec）→T0_offset=null。lc 由 4 行增至 8 行：既有 4 行 GCN 20667 15GHz 射电上限（保 mjd 不动、time 平移 -0.060220 s，精确残差均为 -0.000220 s，最大残差 0.000220 s）按 §3.4/§4 置 discard=y 留溯源；补录 Rhodes+2026（AMI-GRB-2 作者官方目录 CSV L1118–L1121）4 行 15.5GHz 统一 CASA 重归算终值上限为有效行（discard=n）。[定位] 全通道核验无光学/NIR/VLBI 对应体；Swift 受太阳观测角限制至 2017-04-10（GCN 20583），HEASARC swiftmastr（obsid 00736432000：xrt_exposure=0 s、uvot_exposure=0 s）及 swiftxrlog/swiftuvlog/chanmaster/xmmmaster 5′ 锥检、UKSSDC（xrt_positions/xrt_live_cat/xrt_curves/xrt_spectra/burst_analyser）均证实 0 次 XRT/UVOT 指向→按 §3.1/§4 采用 Swift/BAT 第三版目录终版重处理精化位（external/swift_bat 快照与 2017-04-12 在线 batgrbproduct 页一致，SNR=9.940：RA=332.8593°, Dec=+25.18546°〔22h11m26.2s, +25°11'07.7″〕，Image_position_err=2.187794′=131.27″，estimated 90% radius based on SNR，formal 1-sigma=1.029685′=61.78″）。留存旧值与备查位：①原库/GCN 20597/BA/external/swiftgrbba/Swift GRB Table/SIMBAD 地面精化位 RA=332.861°, Dec=+25.186°（22h11m26.6s, +25°11'08.4″；BA 精确值 332.86087°, +25.18568°），2.2′=132.0″（BA 2.2224′=133.34″，90%，SNR=9.720），距新位 5.87″；②GCN 20583 星上位 RA=332.860°, Dec=+25.173°（精确值 332.86049°, +25.17341°），3′=180″（90%），距新位 44.91″、距 GCN 20597 46.91″；③external/mpe_greiner 行 1246 记 22h11m26s +25°10'（332.85833°, +25.16667°，3′），距新位 67.73″、距 GCN 20597 70.14″。[触发仪器与分类] Trigger_Instrument 由 Swift 规范为 Swift/BAT（GCN 20583/20597，rate trigger，partial coding 0.6719）。瞬时辐射参数：T90=45.904±5.962 s（15–350 keV，external/swift_bat；GCN 20597/external/swiftgrbba 记 45.2±6.4 s）、T50=12.436±12.926 s（external/swift_bat）、1s 峰值光子流量=0.8±0.2 ph/cm²/s（15–150 keV，T+3.704..4.704 s，GCN 20597；BAT3 PL=0.780±0.192 ph/cm²/s）、15–150 keV 流量积分=6.2±1.1×10^-7 erg/cm²（GCN 20597；BAT3 PL=6.18+1.07/-1.06×10^-7 erg/cm²，15–350 keV=1.09±0.29×10^-6 erg/cm²）、时间平均谱简单幂律光子指数 Γ=1.53±0.29（90%，GCN 20597；BAT3 Γ=1.510+0.286/-0.291，χ²/dof=51.83/57）→tag=grb、sub_tag=lgrb（并由 Abbott+2019 表 3 Long、Jespersen+2020 表 1 t-SNE 分类 L、Camisasca+2023 表 1 Type=L 独立共证）。[其他文献物理量] Camisasca+2023（J/A+A/671/A112 表 1）：最小光变时标 FWHMmin=6.686+2.312/-1.718 s、Npeaks=1；Tarnopolski+2021（2021ApJ...911...20T 表 1 MRT）：PSD PLC 指数 β=1.32±0.07、SBPL 高频指数 β2=3.56±0.77；Sun+2026（J/A+A/708/A148 表 3）：机器学习预测峰值能量 Ep,pred=253 keV、偏置改正 Ep,cor=300 keV；Abbott+2019（2019ApJ...886...75A 表 3）：LIGO/Virgo O2 H1L1 引力波 90% 排除距离 D90=38 Mpc（ADI-A）、112 Mpc（CSG-150 Hz）。[红移与宿主] redshift=null、host_galaxy=null（全套 GCN、Swift GRB Table、MPE Greiner、SIMBAD、Tarnopolski+2021、Camisasca+2023、Sun+2026 均无红移或宿主证认）。[别名与身份四证] alias 裸名 3 项：GRB 170203A（GCN 20583 原文用名「GRB 170203A」，GCN 20597/GCN 20667/SIMBAD/external/swift_bat/external/swiftgrbba/external/mpe_greiner 同用）、GRB170203A（external/swift_bat summary_general.txt 行 570 原文用名「GRB170203A」，BAT3 网页及 Jespersen+2020/Tarnopolski+2021 MRT 同用）、BAT 736432（external/swift_bat normalized.jsonl 行 547 name_alt 原文用名「BAT 736432」，对应 GCN 20583 trigger=736432）。排除同日 Fermi/GBM 暴 GRB170203486/bn170203486（四证否决：①角距 88.20°〔245.09°,-0.51° vs 332.8593°,+25.18546°〕；②时差 +41,804.795 s〔2017-02-03T11:40:25.855Z vs 00:03:41.060220Z〕；③仪器/时长迥异〔GBM 短暴 T90=0.336±0.506 s vs BAT 长暴 45.904 s〕；④引用链独立〔Abbott+2019 表 3 分列两独立暴，0 篇 GCN 关联〕）。[测光检索与核对] 2027-01-02 全通道检索（原 lc 仅 4 行，按 §3.3 深检）：①仓内 gcn/archive 46,198 篇（-4..46319，止 2026-11-18）：正则 170203 命中 11 篇（本源 3 篇 GCN 20583/20597/20667，余 8 篇为 AT2022cmc/GRB 231208A/S251112cm 数值误命中），trigger 736432 命中 2 篇（GCN 20583/20597），GCN 20583/20597/20667 引用链命中 0 篇外部通告，仅 GCN 20667 含 4 点 15GHz AMI 上限；②GCN 官网（gcn.nasa.gov/circulars）：query=170203A 命中 3 篇、query=736432 命中 2 篇，46319 后 0 新增；③仓内 external/ 全部 19 子目录实测：swift_bat（1,668 行止 2025-06-05，L547 命中、XRT_detection=No）、swiftgrbba（2,036 行止 2026-02-08，L1249 命中）、mpe_greiner（2,948 行止 2026-05-27，L1246 命中但 X-ray/optical/radio AG 及 z 全空）、swift_xrt_live（1,730 行/1,727 数据行止 2026-01-27，0 命中）、fermi_gbm（4,345 行止 2026-07-18，仅无关同日暴 GRB170203486 角距 88.20°）、fermi_lat（231 行止 2022-05-27，0 命中）、konus_wind（317 行止 2018-11-10，0 命中）、agile_mcal（503 行止 2020-11-04，0 命中）、rssgrbag（normalized 304 行〔1997-01-11..2011-04-28〕+lightcurve 140 行/74 源〔暴发日 1997-05-08..2010-09-06、峰值日 1997-06-14..2010-09-12〕，0 命中）、grbsn_webtool（SourceData 62 子目录，0 命中）、swift_grb（872 行止 2012-12-29）、uvot_grb（626 行止 2010-12-25）及 batse/heasarc_grbcat/saxgrbmgrb/guidorzi2025/liang2023/minaev2020/wang2022 均 0 命中；④Swift GSFC/UKSSDC/HEASARC 在线核验：swift_grb_table、UKSSDC xrt_positions/xrt_live_cat/xrt_curves/xrt_spectra/burst_analyser、HEASARC swiftmastr/swiftxrlog/swiftuvlog/chanmaster/xmmmaster/fermigbrst/fermilgrb 均证实 0 条 XRT/UVOT/光学/钱德拉/XMM 观测；⑤SciX/ADS 官方 API（api.scixplorer.org）：元数据检索 3 篇、全文检索 full:('GRB 170203A' OR 'GRB170203A' OR '170203A') 3 篇（均为同 3 篇 GCN、0 篇研究论文），full:'736432' AND full:('GRB' OR 'Swift' OR 'BAT') 0 篇，full 引用 GCN 20583/20597/20667 0 篇，citations() 0 篇；⑥arXiv API（all:170203A）0 篇；⑦SIMBAD 哈佛镜像（simbad.cfa.harvard.edu，CDS 斯特拉斯堡主站当日 HTTP 404，已记 audit/unverified.tsv）：GRB 170203A 含 7 条 bibcode（3 篇 GCN + 4 篇独立研究论文 Abbott+2019/Jespersen+2020/Tarnopolski+2021/Camisasca+2023），5′ 锥检无对应体/宿主；⑧VizieR 南非镜像（vizier.idia.ac.za，CDS 主站 404 已记 audit/unverified.tsv）：查 21 项非空 GRB 目录，命中 5 篇瞬时辐射/引力波样本表（Abbott+2019、Jespersen+2020、Tarnopolski+2021、Camisasca+2023、Sun+2026），余辉/射电目录（Anderson+2018、Levine+2022、Chakraborty+2023、Kann+2024、Greiner+2024、Dainotti+2023 等）均 0 命中；⑨仓内文献线索卡 audit/leads/papers/rhodes2026.md（L7、L73 列本源在线目录 CSV 4 行 15.5 GHz 上限）与 Rhodes+2026（AMI-GRB-2 目录，arXiv:2608.13697 v3，24 页 PDF+LaTeX 源，覆盖 2016-01..2025-01 共 210 暴 1,035 条 15.5 GHz 观测）：附录 B 仅印前 13 行，ApJ VoR/VizieR 完整机读表尚未上线；已从一作 Lauren Rhodes 官方 GitHub 仓库 LaurenRhodes/LaurenRhodes.github.io 实取完整机读表 Catalog_folder/data/all_lightcurve_data_website_with_anderson_12082026.csv（全表 1,860 行，Year>=2016 恰 1,035 行 = 386 探测 + 649 上限，与论文正文一致），L1118–L1121 载有 GRB 170203A 全部 4 行 15.5 GHz 3σ 上限（0.165/0.087/0.078/0.168 mJy @ td=0.371359583/1.567299417/3.566691250/7.552997333 d），已全部入库并登记 audit/unverified.tsv（status=substituted）；⑩TNS（wis-tns.org）GET 锥检受 reCAPTCHA v3 拦截（无 API key），已记 audit/unverified.tsv（status=search-limited）。结论：lc 由原 4 行增至 8 行（纯 CRLF 9 行、按时间严格排序）：新增 4 行 Rhodes+2026 15.5GHz 上限（discard=n），既有 4 行 GCN 20667 15GHz 上限（按原文改回 uJy 单位消除 0.08399999999999999 浮点残渣、补 time_err=432.0 s、mjd 统一 7 位小数、按新 T0 平移 time -0.060220 s、注记原文 2016→2017 年份笔误）按 §3.4/§4 置 discard=y 保留溯源（同库内 PR #1901/#1945/#2473 先例，并列待决①供维护者确认）。",
+  "sub_tag": [
+    "lgrb"
+  ],
   "pos_error_unit": "arcsec",
-  "pos_error_confidence": null,
+  "pos_error_confidence": "90",
   "extra_data": {
     "bot_created": true,
     "src": "gcn_llm_extract",
     "t0_basis": "meta_trigger",
-    "t0_note": "t0 为 meta trigger-time（真实触发时刻）"
+    "t0_note": "t0 为 meta trigger-time（真实触发时刻）",
+    "audit": {
+      "status": "reviewed",
+      "auditor": "Rusty-Harpoon@Zcode(A)",
+      "date": "2027-01-02"
+    }
   },
-  "articles": [],
+  "articles": [
+    {
+      "name": "Abbott+2019",
+      "url": "https://doi.org/10.3847/1538-4357/ab4b48",
+      "title": "Search for Gravitational-wave Signals Associated with Gamma-Ray Bursts during the Second Observing Run of Advanced LIGO and Advanced Virgo",
+      "bibtex": "@ARTICLE{2019ApJ...886...75A,\n       author = {{Abbott}, B.~P. and {Abbott}, R. and {Abbott}, T.~D. and {Abraham}, S. and {Acernese}, F. and {Ackley}, K. and {Adams}, C. and {Adhikari}, R.~X. and {Adya}, V.~B. and {Affeldt}, C. and {Agathos}, M. and {Agatsuma}, K. and {Aggarwal}, N. and {Aguiar}, O.~D. and {Aiello}, L. and {Ain}, A. and {Ajith}, P. and {Allen}, G. and {Allocca}, A. and {Aloy}, M.~A. and {Altin}, P.~A. and {Amato}, A. and {Anand}, S. and {Ananyeva}, A. and {Anderson}, S.~B. and {Anderson}, W.~G. and {Angelova}, S.~V. and {Antier}, S. and {Appert}, S. and {Arai}, K. and {Araya}, M.~C. and {Areeda}, J.~S. and {Ar{\\`e}ne}, M. and {Arnaud}, N. and {Aronson}, S.~M. and {Ascenzi}, S. and {Ashton}, G. and {Aston}, S.~M. and {Astone}, P. and {Aubin}, F. and {Aufmuth}, P. and {AultONeal}, K. and {Austin}, C. and {Avendano}, V. and {Avila-Alvarez}, A. and {Babak}, S. and {Bacon}, P. and {Badaracco}, F. and {Bader}, M.~K.~M. and {Bae}, S. and {Baird}, J. and {Baker}, P.~T. and {Baldaccini}, F. and {Ballardin}, G. and {Ballmer}, S.~W. and {Bals}, A. and {Banagiri}, S. and {Barayoga}, J.~C. and {Barbieri}, C. and {Barclay}, S.~E. and {Barish}, B.~C. and {Barker}, D. and {Barkett}, K. and {Barnum}, S. and {Barone}, F. and {Barr}, B. and {Barsotti}, L. and {Barsuglia}, M. and {Barta}, D. and {Bartlett}, J. and {Bartos}, I. and {Bassiri}, R. and {Basti}, A. and {Bawaj}, M. and {Bayley}, J.~C. and {Bazzan}, M. and {B{\\'e}csy}, B. and {Bejger}, M. and {Belahcene}, I. and {Bell}, A.~S. and {Beniwal}, D. and {Benjamin}, M.~G. and {Berger}, B.~K. and {Bergmann}, G. and {Bernuzzi}, S. and {Berry}, C.~P.~L. and {Bersanetti}, D. and {Bertolini}, A. and {Betzwieser}, J. and {Bhandare}, R. and {Bidler}, J. and {Biggs}, E. and {Bilenko}, I.~A. and {Bilgili}, S.~A. and {Billingsley}, G. and {Birney}, R. and {Birnholtz}, O. and {Biscans}, S. and {Bischi}, M. and {Biscoveanu}, S. and {Bisht}, A. and {Bitossi}, M. and {Bizouard}, M.~A. and {Blackburn}, J.~K. and {Blackman}, J. and {Blair}, C.~D. and {Blair}, D.~G. and {Blair}, R.~M. and {Bloemen}, S. and {Bobba}, F. and {Bode}, N. and {Boer}, M. and {Boetzel}, Y. and {Bogaert}, G. and {Bondu}, F. and {Bonnand}, R. and {Booker}, P. and {Boom}, B.~A. and {Bork}, R. and {Boschi}, V. and {Bose}, S. and {Bossilkov}, V. and {Bosveld}, J. and {Bouffanais}, Y. and {Bozzi}, A. and {Bradaschia}, C. and {Brady}, P.~R. and {Bramley}, A. and {Branchesi}, M. and {Brau}, J.~E. and {Breschi}, M. and {Briant}, T. and {Briggs}, J.~H. and {Brighenti}, F. and {Brillet}, A. and {Brinkmann}, M. and {Brockill}, P. and {Brooks}, A.~F. and {Brooks}, J. and {Brown}, D.~D. and {Brunett}, S. and {Buikema}, A. and {Bulik}, T. and {Bulten}, H.~J. and {Buonanno}, A. and {Buskulic}, D. and {Buy}, C. and {Byer}, R.~L. and {Cabero}, M. and {Cadonati}, L. and {Cagnoli}, G. and {Cahillane}, C. and {Calder{\\'o}n Bustillo}, J. and {Callister}, T.~A. and {Calloni}, E. and {Camp}, J.~B. and {Campbell}, W.~A. and {Canepa}, M. and {Cannon}, K.~C. and {Cao}, H. and {Cao}, J. and {Carapella}, G. and {Carbognani}, F. and {Caride}, S. and {Carney}, M.~F. and {Carullo}, G. and {Casanueva Diaz}, J. and {Casentini}, C. and {Caudill}, S. and {Cavagli{\\`a}}, M. and {Cavalier}, F. and {Cavalieri}, R. and {Cella}, G. and {Cerd{\\'a}-Dur{\\'a}n}, P. and {Cesarini}, E. and {Chaibi}, O. and {Chakravarti}, K. and {Chamberlin}, S.~J. and {Chan}, M. and {Chao}, S. and {Charlton}, P. and {Chase}, E.~A. and {Chassande-Mottin}, E. and {Chatterjee}, D. and {Chaturvedi}, M. and {Cheeseboro}, B.~D. and {Chen}, H.~Y. and {Chen}, X. and {Chen}, Y. and {Cheng}, H.-P. and {Cheong}, C.~K. and {Chia}, H.~Y. and {Chiadini}, F. and {Chincarini}, A. and {Chiummo}, A. and {Cho}, G. and {Cho}, H.~S. and {Cho}, M. and {Christensen}, N. and {Chu}, Q.},\n        title = \"{Search for Gravitational-wave Signals Associated with Gamma-Ray Bursts during the Second Observing Run of Advanced LIGO and Advanced Virgo}\",\n      journal = {\\apj},\n     keywords = {Burst astrophysics, Gamma-ray bursts, Gravitational wave astronomy, Gravitational wave sources, Gravitational waves, High energy astrophysics, LIGO, Astrophysics - High Energy Astrophysical Phenomena, General Relativity and Quantum Cosmology},\n         year = 2019,\n        month = nov,\n       volume = {886},\n       number = {1},\n          eid = {75},\n        pages = {75},\n          doi = {10.3847/1538-4357/ab4b48},\narchivePrefix = {arXiv},\n       eprint = {1907.01443},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://scixplorer.org/abs/2019ApJ...886...75A},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "source": "Rusty-Harpoon@Zcode(A)"
+    },
+    {
+      "name": "Jespersen+2020",
+      "url": "https://doi.org/10.3847/2041-8213/ab964d",
+      "title": "An Unambiguous Separation of Gamma-Ray Bursts into Two Classes from Prompt Emission Alone",
+      "bibtex": "@ARTICLE{2020ApJ...896L..20J,\n       author = {{Jespersen}, Christian K. and {Severin}, Johann B. and {Steinhardt}, Charles L. and {Vinther}, Jonas and {Fynbo}, Johan P.~U. and {Selsing}, Jonatan and {Watson}, Darach},\n        title = \"{An Unambiguous Separation of Gamma-Ray Bursts into Two Classes from Prompt Emission Alone}\",\n      journal = {\\apjl},\n     keywords = {Gamma-ray bursts, Astronomy data analysis, Astronomy data visualization, Light curve classification, Supernovae, High energy astrophysics, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2020,\n        month = jun,\n       volume = {896},\n       number = {2},\n          eid = {L20},\n        pages = {L20},\n          doi = {10.3847/2041-8213/ab964d},\narchivePrefix = {arXiv},\n       eprint = {2005.13554},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://scixplorer.org/abs/2020ApJ...896L..20J},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "source": "Rusty-Harpoon@Zcode(A)"
+    },
+    {
+      "name": "Tarnopolski+2021",
+      "url": "https://doi.org/10.3847/1538-4357/abe5b1",
+      "title": "A Comprehensive Power Spectral Density Analysis of Astronomical Time Series. II. The Swift/BAT Long Gamma-Ray Bursts",
+      "bibtex": "@ARTICLE{2021ApJ...911...20T,\n       author = {{Tarnopolski}, Mariusz and {Marchenko}, Volodymyr},\n        title = \"{A Comprehensive Power Spectral Density Analysis of Astronomical Time Series. II. The Swift/BAT Long Gamma-Ray Bursts}\",\n      journal = {\\apj},\n     keywords = {Gamma-ray bursts, Astrostatistics, Astronomy data analysis, Light curves, Astrophysics - High Energy Astrophysical Phenomena, Astrophysics - Cosmology and Nongalactic Astrophysics, Physics - Space Physics},\n         year = 2021,\n        month = apr,\n       volume = {911},\n       number = {1},\n          eid = {20},\n        pages = {20},\n          doi = {10.3847/1538-4357/abe5b1},\narchivePrefix = {arXiv},\n       eprint = {2102.05330},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://scixplorer.org/abs/2021ApJ...911...20T},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "source": "Rusty-Harpoon@Zcode(A)"
+    },
+    {
+      "name": "Camisasca+2023",
+      "url": "https://doi.org/10.1051/0004-6361/202245657",
+      "title": "GRB minimum variability timescale with Insight-HXMT and Swift. Implications for progenitor models, dissipation physics, and GRB classifications",
+      "bibtex": "@ARTICLE{2023A&A...671A.112C,\n       author = {{Camisasca}, A.~E. and {Guidorzi}, C. and {Amati}, L. and {Frontera}, F. and {Song}, X.~Y. and {Xiao}, S. and {Xiong}, S.~L. and {Zhang}, S.~N. and {Margutti}, R. and {Kobayashi}, S. and {Mundell}, C.~G. and {Ge}, M.~Y. and {Gomboc}, A. and {Jia}, S.~M. and {Jordana-Mitjans}, N. and {Li}, C.~K. and {Li}, X.~B. and {Maccary}, R. and {Shrestha}, M. and {Xue}, W.~C. and {Zhang}, S.},\n        title = \"{GRB minimum variability timescale with Insight-HXMT and Swift. Implications for progenitor models, dissipation physics, and GRB classifications}\",\n      journal = {\\aap},\n     keywords = {radiation mechanisms: non-thermal, relativistic processes, gamma-ray burst: general, stars: jets, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2023,\n        month = mar,\n       volume = {671},\n          eid = {A112},\n        pages = {A112},\n          doi = {10.1051/0004-6361/202245657},\narchivePrefix = {arXiv},\n       eprint = {2301.01176},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://scixplorer.org/abs/2023A&A...671A.112C},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "source": "Rusty-Harpoon@Zcode(A)"
+    },
+    {
+      "name": "Sun+2026",
+      "url": "https://doi.org/10.1051/0004-6361/202658857",
+      "title": "Estimating the peak energy of Swift gamma-ray bursts using supervised machine learning",
+      "bibtex": "@ARTICLE{2026A&A...708A.148S,\n       author = {{Sun}, Wan-Peng and {Zhu}, Si-Yuan and {Ma}, Da-Ling and {Zhang}, Fu-Wen},\n        title = \"{Estimating the peak energy of Swift gamma-ray bursts using supervised machine learning}\",\n      journal = {\\aap},\n     keywords = {gamma-ray burst: general, High Energy Astrophysical Phenomena},\n         year = 2026,\n        month = apr,\n       volume = {708},\n          eid = {A148},\n        pages = {A148},\n          doi = {10.1051/0004-6361/202658857},\narchivePrefix = {arXiv},\n       eprint = {2603.01880},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://scixplorer.org/abs/2026A&A...708A.148S},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "source": "Rusty-Harpoon@Zcode(A)"
+    },
+    {
+      "name": "Rhodes+2026",
+      "url": "https://arxiv.org/abs/2608.13697",
+      "title": "The second Arcminute Microkelvin Imager - Large Array Gamma-ray burst radio afterglow catalog",
+      "bibtex": "@ARTICLE{2026arXiv260813697R,\n       author = {{Rhodes}, L. and {Ibrahim}, D. and {Sqalli}, N. and {Anderson}, G.~E. and {Fender}, R. and {van der Horst}, A.~J. and {Bright}, J.~S. and {Hughes}, A.~K. and {Williams-Baldwin}, D.~R.~A. and {Green}, D.~A. and {Haggard}, D. and {Horesh}, A. and {Perrott}, Y. and {Scott}, P. and {Staley}, T. and {Titterington}, D.},\n        title = \"{The second Arcminute Microkelvin Imager - Large Array Gamma-ray burst radio afterglow catalog}\",\n      journal = {arXiv e-prints},\n     keywords = {High Energy Astrophysical Phenomena},\n         year = 2026,\n        month = aug,\n          eid = {arXiv:2608.13697},\n        pages = {arXiv:2608.13697},\n          doi = {10.48550/arXiv.2608.13697},\narchivePrefix = {arXiv},\n       eprint = {2608.13697},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://scixplorer.org/abs/2026arXiv260813697R},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "source": "Rusty-Harpoon@Zcode(A)"
+    }
+  ],
   "host_galaxy": null
 }
