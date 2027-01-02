@@ -1,31 +1,88 @@
 {
   "transient_id": "GRB040903",
-  "alias": [],
-  "ra": 270.842,
-  "dec": -25.256,
-  "T0": "2004-09-03T00:00:00Z",
-  "T0_ref": null,
+  "alias": [
+    "GRB 040903",
+    "GRB040903",
+    "XRF 040903",
+    "GRB 040903X",
+    "IBAS 1972"
+  ],
+  "ra": 270.841667,
+  "dec": -25.256389,
+  "T0": "2004-09-03T18:17:55Z",
+  "T0_ref": "GCN 2691（INTEGRAL/IBAS Localization Team，Götz & Mereghetti，①级触发仪器通告）：「The burst time is 18:17:55 UTC.」→ 2004-09-03T18:17:55Z（MJD 53251.7624421，整秒精度；触发仪器无亚秒目录快照——external/ 全部 19 个子目录中仅 heasarc_grbcat 与 mpe_greiner 含本源，前者为 00:17:55.000Z 整秒且错偏 −18 h，后者 trigger_time=null，按 §3.2 照录①级通告整秒）；旁证：GCN 2692（ROTSE-IIIc 首曝 18:18:34.6 UTC，自述约晚于 GCN 2691 爆发时刻 40 s）与 GCN 2697（REM 22:58 UT 起测，自述晚于 INTEGRAL 警报 4.67 hrs，实算 (22:58:00−18:17:55)=4.6681 h≈4.67 h）均与 18:17:55 UT 吻合。文献分歧备查（§3.8 差值 ≥60 ms 报备）：Vianello+2009（A&A 495, 1005 表 1）与 Mereghetti 2012/2013 表 1 记 18:17:58 UT（+3.0 s，重分析近似起始时刻）；仓内 external/heasarc_grbcat（grbcat_id=5788）记 2004-09-03T00:17:55.000Z（较通告早 64800 s = −18.0 h，系上游目录 AM/PM 错位，不采信）。原 bot 值 2004-09-03T00:00:00Z（t0_basis=name_date，MJD 53251.0000000）为名字日期占位，δ=+65875.0 s。",
   "T0_offset": null,
   "T0_offset_ref": null,
-  "Trigger_Instrument": "INTEGRAL",
+  "Trigger_Instrument": "INTEGRAL/IBIS",
   "redshift": null,
-  "tag": [],
-  "pos_error": null,
-  "pos_ref": null,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 150.0,
+  "pos_ref": "GCN 2690（INTEGRAL/IBAS 离线精化定位，Götz, Mereghetti & Mowlavi，①级触发仪器通告）：R.A.=18h 03m 22s, Dec.=-25deg 15' 23''（J2000）= ra 270.841667, dec -25.256389（十进制度精确换算，6 位小数；Galactic l=+5.17°, b=-1.54°），uncertainty 2.5 arcmin（=150.0 arcsec，原文明确 90% c.l.）。本暴未发现任何 X 射线/光学/NIR/射电余辉对应体（GCN 2692/2695/2697；Mereghetti+2005、Foley+2008、Vianello+2009、Mereghetti 2012/2013 均标无余辉），按 §3.1 留触发仪器③级定位并按证据与 pos_error 择优采 GCN 2690；Foley+2008 表 1（18:03:22, -25:15:23）与 external/heasarc_grbcat（270.84166667, -25.25638889）同位（角距 0.000″）。旧 bot 值 ra=270.842, dec=-25.256（pos_error=null，系 GCN 2690 三位小数舍入，距精化换算值 1.771″）已留 comment 备查；另 Vianello+2009 OSA 7.0 表 1 位（270.824, -25.258，误差 3.20′=192.0″ 90%，距 GCN 2690 57.813″）与 external/mpe_greiner（18h03m22s -25°15′，2′.5，赤纬截断差 23.000″）均留 comment 备查。",
   "redshift_type": null,
   "redshift_ref": null,
-  "comment": null,
+  "comment": "2027-01-02 审核（Rusty-Harpoon@Zcode(A)，PR #2842）。【身份与触发】INTEGRAL/IBAS Alert #1972（IBIS/ISGRI 15–60 / 20–100 keV 探测，GCN 2690/2691/2695/2699）；Trigger_Instrument 由 INTEGRAL 规范为 INTEGRAL/IBIS（库内已审 INTEGRAL 源主流形态 40/86，且 GCN 2699 与 Vianello+2009/Foley+2008/Martin-Carrillo+2010 确证为 IBIS/ISGRI 探测）。GCN 2695/2699、Mereghetti+2005 专节与 Vianello+2009 §3.18 排除了 I 型 X 射线暴及误差圆内 ROSAT 源 1RXS J180326.2-251556 的持续辐射关联，确认为河外 X 射线闪（XRF）。注：ADS 索引存有 2004GCN..2696....1K（Kouveliotou, C., GRB 040903 - INTEGRAL data analysis），但官方站 gcn.nasa.gov/circulars/2696 返回 HTTP 404 且仓内无 2696.json（已登记 audit/unverified.tsv status=missing）。【T0 改锚】原 bot 值 2004-09-03T00:00:00Z（t0_basis=name_date，MJD 53251.0000000）为午夜占位 → 改为 GCN 2691 ①级官方触发时刻 2004-09-03T18:17:55Z（MJD 53251.7624421，δ=+65875.0 s；无亚秒目录快照，按整秒照录）。互证：GCN 2692 首曝 18:18:34.6 UT（自述 ~40 s after GCN 2691，差 39.6 s）与 GCN 2697 22:58 UT（自述 4.67 hrs after first INTEGRAL alert，实算 4.6681 h≈4.67 h）均吻合；分歧与上游目录错漏报备：① Vianello+2009 表 1 与 Mereghetti 2012/2013 表 1 记起始时刻 18:17:58 UT（+3.0 s，非①级通告触发锚，备查）；② external/heasarc_grbcat（grbcat_id=5788）trigger_time=2004-09-03T00:17:55.000Z（MJD 53251.0124421）较通告早 64800.0 s（−18.0 h，AM/PM 错位，同错波及 ag 表行 2518/2519）；③ heasarc_grbcatag 行 2627–2630（CTIO 0.9m g'/r' 与 USNO 1.0m R/I，引 GCN 2761/2762）经回原文核实系 XRF 020903 宿主星系观测被上游误挂至 GRB 040903，已排除。【定位修订（§3.1）】无任何波段余辉对应体；原 bot 坐标 270.842/-25.256（pos_error=null、pos_error_confidence=null、pos_ref=null）系 GCN 2690（18h03m22s, -25°15′23″）三位小数舍入（角距 1.771″：ΔRA*cosDec=+1.085″, ΔDec=+1.400″），本次恢复精确换算值 ra=270.841667, dec=-25.256389，补 pos_error=150.0 arcsec（2.5′）、pos_error_confidence=90（原文明示 90% c.l.）、pos_ref=GCN 2690。多源定位并列实算：Foley+2008 表 1（18:03:22, -25:15:23）与 heasarc_grbcat（270.84166667, -25.25638889）角距 0.000″；Vianello+2009（arXiv:0812.3349v2 表 1，OSA 7.0 重分析）给 RA=270.824°, Dec=-25.258°、误差 3.20′=192.0″（90% c.l.），距 GCN 2690 为 57.813″（0.964′），误差大于 GCN 2690 且 VoR 不可达故仅备查；external/mpe_greiner 记 18h03m22s -25°15′（270.841667, -25.25，2′.5），赤纬截断差 23.000″。GCN 2691 所列误差圆内 3 颗银河系源距 GCN 2690 实算角距：1RXS J180326.2-251556（65.84″）、HD 164679（70.26″）、IRC -30347（118.13″），均非成协对应体或宿主。【红移与宿主】无红移测定、无确认宿主星系（Vianello+2009 表 1 z=-；GCN 2690–2699 与各目录均无），redshift/redshift_type/redshift_ref/host_galaxy 维持 null。【分类与物理量（§3.9）】tag 补 grb（由 [] → ['grb']）；sub_tag 保留 XRF 并补 lgrb（['lgrb', 'XRF']）：① 长暴依据——全部文献 T90 均 >2 s 且多篇明确归入长暴样本（Vianello+2009 表 1/2 T90=7 s/7.0 s、Mereghetti 2012/2013 表 1 T90=7 s 且归入 85 个长暴样本、GCN 2690 duration 10 s、Foley+2008 表 1 T90=15 s、Mereghetti+2005 表 1 T90=26 s、Castro-Tirado+2007 VoR 表 1 明确列为 40 个 INTEGRAL long-duration GRBs 之一、Martin-Carrillo+2010 VoR 归入长暴样本）；② XRF 依据——GCN 2699、Mereghetti+2005、Foley+2008、Vianello+2009 §3.18、Martin-Carrillo+2010 VoR 表 1（S(20-50)/S(50-200)>1.02）与 Mereghetti 2010 VoR 一致定性为 XRF（>50–60 keV 无显著探测、软幂律谱、无热谱软化）。非 SCHEMA 物理量备查：T50=3.0 s（Vianello+2009 表 1）；peak_flux(15–150 keV, 1 s, dead-time corr)=0.42 ph cm^-2 s^-1、peak_flux(15–150 keV)=2.3e-8 erg cm^-2 s^-1、fluence(20–200 keV)=9.6e-8 erg cm^-2（Vianello+2009 表 1/2）；peak_flux(20–200 keV, 1 s)=0.3 ph cm^-2 s^-1（Mereghetti 2012/2013 表 1）、~0.4 ph cm^-2 s^-1 / 2e-8 erg cm^-2 s^-1（GCN 2691 / Mereghetti+2005 表 1）、0.23 ph cm^-2 s^-1 / 2.0e-8 erg cm^-2 s^-1 与 fluence(20–200 keV)=1.4e-7 erg cm^-2（Foley+2008 表 1）；photon_index=2.90 (+0.46/-0.39)（χ²_red=0.5, dof=23，Vianello+2009 表 2）、2.9±0.4（20–100 keV, 1σ, χ²_red=0.6, dof=16，GCN 2699）、-2.94±0.44（20–200 keV, χ²/dof=16.6/20，Foley+2008 表 1）；kT=6.9±1.5 keV（20–100 keV, 1σ, χ²_red=1.1, dof=16，GCN 2699 / Mereghetti+2005）、kT=6.7±1.1 keV（Vianello+2009 §3.18）；spectral_lag(15–25 vs 25–50 keV, 0–20 s)=0.10 (+0.25/-0.15) s（Foley+2008 表 2/3）；persistent_upperlimit=10 mCrab（3σ，INTEGRAL，GCN 2695）。【别名证据（§3.10，裸名入库）】GRB 040903 ← GCN 2690/2691/2692/2695/2699 原文用名及 Vianello+2009、external/heasarc_grbcat name；GRB040903 ← GCN 2697 标题/正文与 GCN 2699 标题原文用名；XRF 040903 ← Mereghetti+2005 表 1/专节与 Foley+2008 表 1/表 3 原文用名；GRB 040903X ← external/mpe_greiner（normalized.jsonl name 字段，2026-07-21 快照）及 Castro-Tirado+2007 VoR 表 1 原文用名 040903X；IBAS 1972 ← GCN 2690（IBAS Alert # 1972）、GCN 2692（INTEGRAL #1972 / INTEGRAL wakeup alert #1972）、GCN 2697（IBAS #alert 1972）原文用名。【宽场/误差圆限量撤回与零测光检索留证（2027-01-02，2026-12-20 维护者裁定 1f6f7da7+94e83ea0 口径，rule 7b）】原 lc/GRB040903.csv 3 行（CRLF，0 行 keV X 射线）全部为误差圆扫描/典型深度上限、无任何对应体单源位置测量，且均锚在旧午夜占位 T0，按 2026-12-20 裁定整文件撤回（3 → 0 行，删除 lc/GRB040903.csv，按零测光条目处理，不入 unverified.tsv 限量行）：① 原 L2 ROTSE-IIIc（GCN 2692）G>15.1（bot time=65914.0 s、mjd=53251.76289351852，对应 18:18:34 UT 截断 .6 s 且锚在 00:00 UT；按新 T0 首曝起点 18:18:34.6 UT=T0+39.6 s、前两幅 5 s 名义中点 44.6±5.0 s / MJD 53251.7629583，读出死时间未述）——1.85°×1.85° 宽视场对 2.5′ 银心拥挤误差圆扫描之估计典型深度（「roughly 15.1 in the first two images... extremely crowded relative to the ROTSE-IIIc PSF」）；② 原 L3 ROTSE-IIIc（GCN 2692）G>16.5（bot 误复制 L2 同戳 time=65914.0 s / mjd=53251.76289351852）——原文为后续 80 幅图像跨 >1 h 的典型深度区间（「varying between 15.7 and 16.5 for all subsequent images」），无单历元锚；③ 原 L4 REMIR/REM（GCN 2697）H>15.2（3σ，2MASS 定标未标系统，原文给 A_H=2.56 未做消光改正，bot time=82680.0 s、mjd=53251.95694444444 锚在 00:00 UT 起点；按新 T0 起点 22:58 UT=T0+16805.0 s=4.6681 h≈4.67 h，5×1 s 抖动名义中点 16807.5±2.5 s / MJD 53251.9569734，抖动开销未述）——10′×10′ 视场扫描 2.5′ INTEGRAL 误差圆对比 2MASS 之区域上限（「no evident new sources... within the error circle of INTEGRAL」），无成协对应体（同款先例 GRB210208A/GRB050906/GRB140402A）。全通道测光检索留证（2027-01-02）：（1）仓内 gcn/archive（46,198 篇，-4..46319，止 2026-11-18）：正则 040903（re.I，subject+body+eventId）命中 7 篇＝本源 6 篇（GCN 2690/2691/2692/2695/2697/2699）＋假阳性 1 篇（33591 GRB 230409A 触发号 230409033）；正则 (?:IBAS|INTEGRAL)\\s*(?:wakeup\\s*)?(?:alert\\s*#\\s*|#\\s*(?:alert\\s*)?)?1972\\b 命中 3 篇（2690/2692/2697）；引文正则 GCN\\s*(?:Circ\\.?\\s*|#\\s*)?2690\\b 命中 5 篇（本源 2691/2695/2697/2699 ＋ 假阳性 42699）；2691 引文正则命中 1 篇（2692）——闭合集 6 篇，仅 2692/2697 含误差圆上限；（2）仓内 external/（19 子目录、17 个含 normalized.jsonl）：仅 heasarc_grbcat（主表 grbcat_id=5788、flux 行 12020、ag 行 2518/2519 对应 GCN 2692/2697；ag 行 2627–2630 为误挂之 XRF 020903）与 mpe_greiner（GRB 040903X，无光变）命中；rssgrbag（normalized.jsonl 304 行 1997-01-11..2011-04-28，lightcurve.jsonl 140 行/74 源〔暴发日 1997-05-08..2010-09-06，峰值观测日 1997-06-15..2010-09-13〕）、grbsn_webtool（SourceData 63 项＝62 子目录+README、GoodXRTData 33 文件/33 源、共 791 文件）、swift_xrt_live（1,730 行＝1,727 数据行含 1,725 GRB 行/1,721 唯一名+2 非 GRB，130 列）及余下 14 目录均 0 命中；（3）GCN 官网（gcn.nasa.gov）：query=\"040903\" 命中 5 篇（2690/2691/2692/2695/2699）、query=\"GRB040903\" 命中 2 篇（2697/2699），并集同为上述 6 篇（6 篇 JSON 均实取 HTTP 200 且与仓内逐字一致）；circulars/2696 返回 HTTP 404；（4）SciX/ADS API（api.adsabs.harvard.edu 与 api.scixplorer.org 均 HTTP 200）：元数据变体查询命中 8 篇（7 GCN 含 2696 ＋ 假阳性 2019GCN.25663....1V）；天文全文域查询命中 29 篇（精确源名 13 篇、XRF 交叉 9 篇）、7 篇 GCN citations() 命中 4 篇，去重并集得 11 篇 bibcode/PDF（对应 9 篇独立天文研究文献/会议文集：Moran+2005、Mereghetti+2005、Filliatre+2005、Castro-Tirado+2007、Foley+2008、Vianello+2009、Martin-Carrillo+2010，以及 Mereghetti 2010 PoS / 2011 arXiv 与 Mereghetti 2012 PoS / 2013 arXiv 两对同文），全部 11 篇 bibcode/PDF 实取通读（4 篇 VoR PDF＋7 篇 arXiv PDF/源码；A&A/NCimC VoR 阻断已记 audit/unverified.tsv），另查 Bošnjak+2012/2014、Rau+2005、Chelovekov+2006/2019、Rykoff+2009、Yost+2007 均 0 命中——全部文献均无余辉测光表；（5）arXiv API（export.arxiv.org）：all:040903 命中 7 篇（均非本暴），GRB040903/\"GRB 040903\"/\"XRF 040903\"/040903X 命中 0 篇；（6）VizieR（vizier.idia.ac.za HTTP 200；vizier.cds.unistra.fr HTTP 404）：查 9 个 GRB 目录（含 Rau+2005 388 数据行〔非注释行 391〕、Kann+2010 三表合计 1,125 数据行〔非注释行 1,132〕等）均 0 命中；（7）ISDC（isdc.unige.ch 4 路 25 s 超时）、MPE Greiner 单源页（grb040903.html 连接重置，以仓内 external/mpe_greiner 快照为准）、TNS（wis-tns.org 无凭据 HTTP 403）均已登记 audit/unverified.tsv。结论：无可用测光/无源位置探测表，按 2026-12-20 裁定撤回原 3 行误差圆/典型深度上限（3 → 0 行，删除 lc/GRB040903.csv），本 PR 新增 0 行。",
   "sub_tag": [
+    "lgrb",
     "XRF"
   ],
   "pos_error_unit": "arcsec",
-  "pos_error_confidence": null,
+  "pos_error_confidence": "90",
   "extra_data": {
     "bot_created": true,
     "src": "gcn_llm_extract",
     "t0_basis": "name_date",
-    "t0_note": "t0 为触发日 00:00 UT（名字日期）"
+    "t0_note": "t0 为触发日 00:00 UT（名字日期）",
+    "audit": {
+      "status": "reviewed",
+      "auditor": "Rusty-Harpoon@Zcode(A)",
+      "date": "2027-01-02"
+    }
   },
-  "articles": [],
+  "articles": [
+    {
+      "name": "Vianello+2009",
+      "url": "https://doi.org/10.1051/0004-6361:200811251",
+      "title": "The updated spectral catalogue of INTEGRAL gamma-ray bursts",
+      "bibtex": "@ARTICLE{2009A&A...495.1005V,\n       author = {{Vianello}, G. and {G{\\\"o}tz}, D. and {Mereghetti}, S.},\n        title = \"{The updated spectral catalogue of INTEGRAL gamma-ray bursts}\",\n      journal = {\\aap},\n     keywords = {gamma rays: bursts, methods: data analysis, catalogs, Astrophysics},\n         year = 2009,\n        month = mar,\n       volume = {495},\n       number = {3},\n        pages = {1005-1032},\n          doi = {10.1051/0004-6361:200811251},\narchivePrefix = {arXiv},\n       eprint = {0812.3349},\n primaryClass = {astro-ph},\n       adsurl = {https://scixplorer.org/abs/2009A&A...495.1005V},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "source": "Rusty-Harpoon@Zcode(A)"
+    },
+    {
+      "name": "Foley+2008",
+      "url": "https://doi.org/10.1051/0004-6361:20078399",
+      "title": "Global characteristics of GRBs observed with INTEGRAL and the inferred large population of low-luminosity GRBs",
+      "bibtex": "@ARTICLE{2008A&A...484..143F,\n       author = {{Foley}, S. and {McGlynn}, S. and {Hanlon}, L. and {McBreen}, S. and {McBreen}, B.},\n        title = \"{Global characteristics of GRBs observed with INTEGRAL and the inferred large population of low-luminosity GRBs}\",\n      journal = {\\aap},\n     keywords = {gamma rays: bursts, gamma rays: observations, Astrophysics},\n         year = 2008,\n        month = jun,\n       volume = {484},\n       number = {1},\n        pages = {143-157},\n          doi = {10.1051/0004-6361:20078399},\narchivePrefix = {arXiv},\n       eprint = {0803.1821},\n primaryClass = {astro-ph},\n       adsurl = {https://scixplorer.org/abs/2008A&A...484..143F},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "source": "Rusty-Harpoon@Zcode(A)"
+    },
+    {
+      "name": "Mereghetti+2005",
+      "url": "https://doi.org/10.1393/ncc/i2005-10035-3",
+      "title": "Two years of GRB localizations with the INTEGRAL Burst Alert System",
+      "bibtex": "@ARTICLE{2005NCimC..28..259M,\n       author = {{Mereghetti}, S. and {G{\\\"o}tz}, D.},\n        title = \"{Two years of GRB localizations with the INTEGRAL Burst Alert System}\",\n      journal = {Nuovo Cimento C Geophysics Space Physics C},\n     keywords = {Astrophysics},\n         year = 2005,\n        month = may,\n       volume = {28},\n       number = {3},\n        pages = {259},\n          doi = {10.1393/ncc/i2005-10035-3},\narchivePrefix = {arXiv},\n       eprint = {astro-ph/0506198},\n primaryClass = {astro-ph},\n       adsurl = {https://scixplorer.org/abs/2005NCimC..28..259M},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "source": "Rusty-Harpoon@Zcode(A)"
+    },
+    {
+      "name": "Martin-Carrillo+2010",
+      "url": "https://doi.org/10.22323/1.115.0102",
+      "title": "Classification of gamma-ray bursts observed by INTEGRAL",
+      "bibtex": "@INPROCEEDINGS{2010int..workE.102M,\n       author = {{Martin-Carrillo}, A. and {Topinka}, M. and {Hanlon}, L. and {Meehan}, S. and {Foley}, S. and {McBreen}, B.},\n        title = \"{Classification of gamma-ray bursts observed by INTEGRAL}\",\n    booktitle = {Eighth Integral Workshop. The Restless Gamma-ray Universe (INTEGRAL 2010)},\n         year = 2010,\n        month = jan,\n          eid = {102},\n        pages = {102},\n          doi = {10.22323/1.115.0102},\n       adsurl = {https://scixplorer.org/abs/2010int..workE.102M},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "source": "Rusty-Harpoon@Zcode(A)"
+    },
+    {
+      "name": "Castro-Tirado+2007",
+      "url": "https://ui.adsabs.harvard.edu/abs/2007ESASP.622..553C/abstract",
+      "title": "Multiwavelength Observations of γ-Ray Bursts Detected by INTEGRAL",
+      "bibtex": "@INPROCEEDINGS{2007ESASP.622..553C,\n       author = {{Castro-Tirado}, A.~J. and {Gorosabel}, J. and {de Ugarte Postigo}, A. and {Jel{\\'\\i}nek}, M. and {Reglero}, V. and {Kub{\\'a}nek}, P. and {Sabau-Graziati}, L. and {Guziy}, S.},\n        title = \"{Multiwavelength Observations of {$\\gamma$}-Ray Bursts Detected by INTEGRAL}\",\n    booktitle = {The Obscured Universe. Proceedings of the VI INTEGRAL Workshop},\n         year = 2007,\n       series = {ESA Special Publication},\n       volume = {622},\n        month = jan,\n        pages = {553},\n       adsurl = {https://scixplorer.org/abs/2007ESASP.622..553C},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "source": "Rusty-Harpoon@Zcode(A)"
+    },
+    {
+      "name": "Mereghetti2012",
+      "url": "https://doi.org/10.22323/1.176.0126",
+      "title": "Ten years of IBAS",
+      "bibtex": "@INPROCEEDINGS{2012int..workE.126M,\n       author = {{Mereghetti}, S.},\n        title = \"{Ten years of IBAS}\",\n    booktitle = {Proceedings of ``An INTEGRAL view of the high-energy sky (the first 10 years)'' - 9th INTEGRAL Workshop and celebration of the 10th anniversary of the launch (INTEGRAL 2012). 15-19 October 2012. Bibliotheque Nationale de France},\n         year = 2012,\n        month = jan,\n          eid = {126},\n        pages = {126},\n          doi = {10.22323/1.176.0126},\n       adsurl = {https://scixplorer.org/abs/2012int..workE.126M},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "source": "Rusty-Harpoon@Zcode(A)"
+    }
+  ],
   "host_galaxy": null
 }
