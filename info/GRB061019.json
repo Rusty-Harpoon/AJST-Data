@@ -1,26 +1,38 @@
 {
   "transient_id": "GRB061019",
-  "alias": [],
-  "ra": 91.6285400390625,
-  "dec": 29.570362091064453,
-  "T0": "2006-10-19T04:19:06Z",
-  "T0_ref": null,
-  "T0_offset": null,
-  "T0_offset_ref": null,
+  "alias": [
+    "GRB 061019",
+    "BAT 234516",
+    "Swift 234516"
+  ],
+  "ra": 91.628875,
+  "dec": 29.5701389,
+  "T0": "2006-10-19T04:19:06.964420Z",
+  "T0_ref": "Swift/BAT 官方目录 trigger_time=2006-10-19T04:19:06.964420Z（trigger 234516，MET 182924348.480；仓内 external/swift_bat summary_general.txt 行 1508 与 external/swift_grb 行 223 同值双证；Swift 官方 batgrbproduct 页、batgrbcat 官网、UKSSDC Burst Analyser bat/report.txt 同值，GCN/SWIFT NOTICE 234516.swift 给 04:19:06.96 UT 互证；GCN 5728 整秒 04:19:06 UT 为截断值、GCN Report 8.1 与 external/swiftgrbba 四舍五入为 04:19:07.0 UT）",
+  "T0_offset": -169.224,
+  "T0_offset_ref": "Swift/BAT 官方目录 T100_start=-169.224 s（external/swift_bat 快照 summary_general_info/summary_burst_durations.txt 行 1500，trigger 234516；batgrbcat 官网 Total Fluence Measured from -169.224 to 15.192 s 同值）；①级通告 GCN 5732（Swift-BAT 精化分析）同向佐证：'The first (pre-trigger peak), started ~T-170 sec and lasted for ~20 sec'（前驱峰能谱窗 T-175 至 T-150 s，目视约值与目录 T100_start 差 0.776 s；GCN Report 8.1 §2 同载；Calderone+2008 PoS(INTEGRAL08)018 亦将其列入 BAT 前驱暴样本）；触发于第二峰，辐射早于自动触发 >1 s，按 §3.2 取负值，纯元数据不改写光变时间轴",
   "Trigger_Instrument": "Swift/BAT",
   "redshift": null,
   "tag": [
     "grb"
   ],
-  "pos_error": 1.0,
-  "pos_ref": "GCN5730 (UVOTGRB)",
+  "pos_error": 0.5,
+  "pos_ref": "GCN 5786（Shajn 2.6m CrAO R 波段光学余辉 source 'b' 天测位 06 06 30.93 +29 34 12.5，每坐标 0.5″）",
   "redshift_type": null,
   "redshift_ref": null,
-  "comment": "由 UVOTGRB noc-db 光变数据导入新建 (Roming et al. 2017, ApJS, 228, 13)",
-  "sub_tag": [],
+  "comment": "【导入记录留底】原由 UVOTGRB noc-db 光变数据导入新建 (Roming et al. 2017, ApJS, 228, 13)。【身份】GRB061019 = Swift/BAT 触发 #234516（25–100 keV、4.096 s 计数率触发；GCN 5728 原文「At 04:19:06 UT, the Swift Burst Alert Telescope (BAT) triggered and located GRB 061019 (trigger=234516)」）；external/swift_bat、swift_grb、swiftgrbba、swift_xrt_live、uvot_grb、mpe_greiner 六路快照及 SIMBAD 均指向同一事件，仓内无同日孪生条目，audit/denied.tsv 0 命中。【T0】旧值 2006-10-19T04:19:06Z（整秒）→ 新值 2006-10-19T04:19:06.964420Z（Swift/BAT 官方目录 trigger_time，MET 182924348.480；仓内 external/swift_bat summary_general.txt 行 1508 与 external/swift_grb 行 223 同值双证，Swift 官方 batgrbproduct 页、batgrbcat 官网、UKSSDC Burst Analyser bat/report.txt 同值，GCN/SWIFT NOTICE 234516.swift 给 04:19:06.96 UT 互证；GCN 5728 整秒 04:19:06 UT 为截断值、GCN Report 8.1 与 external/swiftgrbba 四舍五入为 04:19:07.0 UT）；按 §3.2 及 2026-12-06 d8da5ea6 规则直接升级亚秒（δ=+0.964420 s），不写入 T0_offset。【T0_offset】Swift/BAT 触发于双峰光变的第二峰，前驱辐射显著早于自动触发（>1 s）：取 Swift/BAT 官方目录 T100_start=-169.224 s（external/swift_bat summary_general_info/summary_burst_durations.txt 行 1500；batgrbcat 官网 Total Fluence Measured from -169.224 to 15.192 s 同值）；①级通告 GCN 5732（Swift-BAT 精化分析）同向佐证：'The first (pre-trigger peak), started ~T-170 sec and lasted for ~20 sec'（前驱峰能谱窗 T-175 至 T-150 s，目视约值与目录 T100_start 差 0.776 s；GCN Report 8.1 §2 同载；Calderone+2008 PoS(INTEGRAL08)018 亦将其列入 BAT 前驱暴样本）；纯元数据，不改写光变时间轴。【X 射线行时间轴】lc 内既有 44 行 10keV（UKSSDC Swift Burst Analyser，与官方 xrt_flux_pc_DENSITY_incbad.qdp 44/44 逐行全等，max |dt|=0、max rel_F=0）自 BAT 精确触发 MET 182924348.480 起算（bat/report.txt 与 ban_uv.log.gz 实证 t0=182924348.48 / UTC=2006-10-19T04:19:06.964420），故按 §3.8 路线①保 time 与其余 22 列（含 source 恒空）逐字节不动、保持原行号索引集合不变，仅重算 7 位小数 mjd:=T0_new+time。【定位】旧值 ra=91.6285400390625、dec=29.570362091064453、pos_error=1.0″、pos_error_confidence=null、pos_ref='GCN5730 (UVOTGRB)'（系 Roming+2017 grb-cat.fits float32 截断形转引 GCN 5730 REM K 波段候选体 06:06:30.85 +29:34:13.3 = 91.6285417/+29.5703611；GCN 5730 原文未给定位误差，1.0″ 为目录默认填充值，留作备查）。现按 §3.1 优先级①（亚角秒级光学/NIR 对应体天体测量位）改采 GCN 5786（Rumyantsev & Pozanenko，Shajn 2.6m CrAO）：R 波段光学余辉 source 'b'（10-20 边缘探测、10-21 消失，与 GCN 5730 REM K 波段余辉 2σ 内相合），RA=06 06 30.93、Dec=+29 34 12.5（J2000，=91.628875/+29.5701389），原文「with uncertainties in both coordinate 0.5\"」→ pos_error=0.5″（每坐标 0.5″，径向合成 0.707″）、pos_error_unit=arcsec、pos_error_confidence=null（原文未标注置信水平，按 §3.9 留空）。并列定位与实算角距备查（均相对新采用位 GCN 5786）：UKSSDC XRT 实时增强位（xrt_positions/00234516，2025-07-27 更新、HEASOFT 6.35.2、9 次 UVOT 重叠 8225 s；同仓内 external/swift_xrt_live 行 1563）91.62897/+29.57011（06h06m30.95s +29°34'12.4\"，1.6″ 90%），距 0.315″；Goad+2007（arXiv:0708.0986 表 1）XRT 增强位 06 06 30.92 +29 34 12.8（91.628833/+29.570222，2.3″ 90%），距 0.327″；Evans+2009（VizieR J/MNRAS/397/1177）XRT 增强位 91.62921/+29.57008（1.5″ 90%），距 1.070″；GCN 5730（REM 60cm K 波段余辉，GCN 5734 SMARTS 确认衰减 ~1 mag）06:06:30.85 +29:34:13.3（91.628542/+29.570361，SIMBAD main_id 同值），距 1.315″；Butler+2007（AJ 133, 1027 VoR 表 1）XRT 位 06 06 30.80 +29 34 11.0（6.9″ 90%），距 2.264″；GCN 5729 XRT 初始位 06 06 31.05 +29 34 10.17（8.2″ 90%），距 2.807″；GCN 5733 XRT 精化位 06 06 30.73 +29 34 10.5（6.7″ 90%，GCN Report 8.1 同值），距 3.288″；GCN 5740 邻近常源 object 'a' 06 06 30.17 +29 34 10.50（±1″，R=22.22±0.05，两历元不变），距 10.115″（距 UKSSDC XRT 增强位 10.387″，在误差圆外、非余辉亦非确证宿主）；GCN 5732 BAT 地面精化位 91.631/+29.545（1.8′ 90%），距 90.744″；Swift/BAT 第三版目录（external/swift_bat）det-mask 精化位 91.66938/+29.54418（3.332′），距 157.550″；GCN 5728 BAT 星上位 91.617/+29.573（3′ 90%），距 38.582″。【分类】tag=grb；sub_tag=lgrb：external/swift_bat 官方目录（15–350 keV）T90=180.384±6.361202 s（T100=184.416 s、T50=168.496±161.130 s）、GCN 5732/GCNR 8.1 T90=191±3 s、external/swift_grb T90=174.74 s、external/swiftgrbba 与 uvot_grb T90=183.8 s，Nysewander+2009 与 Zheng+2009 均判长暴（Boer+2015 因地球遮挡延迟 slew 将其排除出超长暴样本），分类无冲突。【红移与宿主】redshift=null、host_galaxy=null。特别核验并否证上游目录笔误：Roming+2009（ApJ 690, 163）第一版 UVOT 目录（官方表 swift.gsfc.nasa.gov/results/uvot_grbcat/txt/UvotGrbCatalogTable.txt 行 176 及 VizieR J/ApJ/690/163/table5）在 GRB061019 行列出 z=1.2620（ZZ_METH=1、ZZ_GCN=5716）及射电 2.59E+02 mJy（RADIO_GCN=5787），经回查 gcn/archive 原文，GCN 5716（VLT [O II] z=1.262）与 GCN 5787（ATCA 4.8/8.6 GHz）均属前一行 GRB 061007（该表 GRB061007 行反而留空 99.0000；相邻 GRB061006 行 z=3.3000/GCN 5698 亦系 GRB 061004 错行），属 Roming+2009 表 5 整行错位笔误；Roming+2017（grb-cat.fits）已更正为 Z=-1.0（无红移），且全部 15 篇 GCN、GCN Report 8.1、Swift GRB Table、UKSSDC XRT live、Nysewander+2009、Zheng+2009、Siljeg+2023 均确认无实测红移（另实测 SIMBAD basic.rvz_redshift=1.262，其 coo_bibcode=2009ApJ...690..163R，系上游继承 Roming+2009 表 5 错行笔误，一并否证）。GCN 5740 邻近常源 'a'（距余辉 10.115″、误差圆外）非确证宿主，不建 host_galaxy。【物理量备查】银河前景消光 E(B-V)=0.9243（Schlafly & Finkbeiner 2011，Roming+2017 grb-cat.fits E_MW）/ 1.144（Schlegel+1998，GCN 5737/GCNR 8.1，A_B=4.939；A_V=3.4 出自 Vianello+2007 §3）、银经银纬 (l,b)=(181.74°,+4.26°)；BAT（15–150 keV，90%，GCN 5732）总 fluence=(2.4±0.3)×10^-6 erg cm^-2（第二峰 1.7±0.2×10^-6、Γ=1.85±0.26；前驱峰 7.3±1.9×10^-7、Γ=2.17±0.40）、1 s 峰值光子流量 2.2±0.6 ph cm^-2 s^-1（T+3.57 s 起），BAT3 目录（15–150 keV，PL）fluence=2.356(+0.543/-0.525)×10^-6 erg cm^-2、Γ=1.977(+0.335/-0.369)；XRT（0.3–10 keV，PC）：GCN 5733 前 3 轨 Γ=2.1±0.3、N_H=(9±2)×10^21 cm^-2（银河 4.8×10^21）、平均观测（去吸收）流量 4.2×10^-12（9.2×10^-12）erg cm^-2 s^-1，UKSSDC XRT live（swift_xrt_live 行 1563）Γ=2.10(+0.25/-0.24)、N_H,int=1.4(+0.4/-0.3)×10^22 cm^-2（银河 5.22×10^21）、单幂律/折断衰减 α1=0.88(+0.049/-0.084)、t_break=1.74(+0.26/-1.02)×10^5 s、α2=2.4(+0.66/-0.86)；尘埃散射 X 射线晕（0.2–4 keV，GCN 5737 首报、Vianello+2007 arXiv:0707.2343v2 §3）：晕计数 ~180±20，尘埃云 [KOY98] 66 距离 D=941(+43/-47) pc、FWHM ΔD=427(+115/-99) pc、本征宽度 ΔD_intr≳150 pc、晕谱 Γ=1.8±0.9、晕流量积分 ~3×10^-9 erg cm^-2、推得瞬时 1–2 keV 流量积分 ~2×10^-7 erg cm^-2；Šiljeg+2023（arXiv:2309.14147v1 表 1/2）与 3D 尘埃消光图比对得 L19 峰 1030 pc、L22 峰 1005(±57) pc。【alias 证据】「GRB 061019」← GCN 5728/5729/5730/5731/5732/5733/5734/5735/5737/5738/5742/5756/5786 原文用名（subject/body；兼 SIMBAD main_id 及 external/swift_bat、swift_grb、swift_xrt_live、swiftgrbba、uvot_grb、mpe_greiner 官方目录名）；「BAT 234516」← external/swift_bat 快照 name_alt（Swift/BAT 第三版目录触发号）；「Swift 234516」← external/swift_grb 快照 name_alt（HEASARC swiftgrb 表触发号）。【测光检索与处置留证（2027-01-02）】① 仓内 gcn/archive（46,198 篇，-4..46319，止 2026-11-18）：检索式 061019 命中 15 篇（GCN 5728/5729/5730/5731/5732/5733/5734/5735/5737/5738/5739/5740/5742/5756/5786；234516 命中 7 篇均在其内；邻号 5720–5800 逐篇复核无漏），与官方汇编 gcn.gsfc.nasa.gov/other/061019.gcn3（15 篇）及 gcn.nasa.gov（query=061019 12 篇 ∪ query=GRB061019 6 篇 = 15 篇，46319 后 0 新增）完全一致；其中 10 篇含光学/NIR/UVOT 测光（5730/5731/5734/5735/5738/5739/5740/5742/5756/5786）。② 仓内 external/ 全部 19 个子目录精确实测（截止日实测）：swift_bat（1,668 行，止 2025-06-05）、swift_grb（872 行，止 2012-12-29）、swiftgrbba（2,036 行，止 2026-02-08）、swift_xrt_live（1,730 行/1,727 数据行，止 2026-01-27）、uvot_grb（626 行，止 2010-12-25）、mpe_greiner（2,948 行，止 2026-05-27）命中目录参数；测量型快照 rssgrbag（normalized.jsonl 304 行 1997-01-11..2011-04-28；lightcurve.jsonl 140 行/74 源，暴发日 1997-05-08..2010-09-06）0 命中、grbsn_webtool/SourceData（62 子目录，含 GoodXRTData）0 命中；其余 11 个目录（agile_mcal 503/batse 2,702/fermi_gbm 4,345 止 2026-07-18/fermi_lat 231/guidorzi2025 216/heasarc_grbcat 5,831/konus_wind 317/liang2023 153/minaev2020 320/saxgrbmgrb 1,082/wang2022 221）均 0 命中。③ 外部检索（2027-01-02）：SciX/ADS API（api.scixplorer.org/v1 与 api.adsabs.harvard.edu/v1，HTTP 200）元数据 \"GRB 061019\" OR \"GRB061019\" 命中 19 条（15 GCN + 2006GCNR....8....1G + 3 篇论文），全文 full:\"GRB061019\" OR \"GRB 061019\" OR \"grb061019\" 27 条（去 GCN 12 条）、collection:astronomy AND full:\"061019\" AND -bibstem:GCN 67 条、GCN+GCNR 引文闭包 2 条、Vianello+2007/Siljeg+2023 施引 26 条、23 个主流 GRB 光学/射电/宿主目录逐 bibcode 核查及 arXiv API（all:\"061019\" AND all:GRB 2 条、all:\"061019\" 3 条），合并去重后实取并打开 25+ 篇研究论文与 GCN Report 8.1（3 页，无新增测光）；MAST HLSP uvotgrb（Roming+2017，下载 grb-cat/noc-db/image-event-3db/image-event-5db 全部 4 个 FITS，grb-cat/noc-db 各 1 源记录、image-event-3db 与 5db 各 100 行）；UKSSDC（xrt_positions/xrt_curves/xrt_spectra/burst_analyser 00234516，BA uvot 日志确认 404 无 UVOT 曲线）；Swift GSFC（batgrbproduct、batgrbcat、grb_table、uvot_grbcat1 UvotGrbCatalogTable.txt）；VizieR 南非官方镜像 vizier.idia.ac.za（CDS 主站当日 404，已记 audit/unverified.tsv）定向检索 7 个真实存在星表：J/ApJ/690/163、J/ApJ/701/824、J/AJ/133/1027、J/MNRAS/397/1177、J/ApJ/746/156、J/ApJ/720/1513、J/A+A/557/A12（后 3 表含 J/A+A/557/A12 全 8 张子表均 0 命中；J/ApJ/690/163 表 5 z=1.2620 已证伪为 GRB 061007 错行；另 Li+2012〔2012ApJ...758...27L〕无 VizieR 表、SciX 全文 0 命中，Cobb 2008 真实文献 2008ApJ...677.1157C 无 VizieR 表）；SIMBAD 哈佛官方镜像（simbad.cfa.harvard.edu）对象与 15″ 锥形检索命中 GRB 061019 单一对象；TNS 坐标检索（60″）HTTP 200 返回 0 条。④ 文献结论与补录：Jelinek+2010 表 3 确认 BOOTES-1B 因坏天气无数据（>14.8 系转引 GCN 5731）；Roming+2017 image-event-3db.fits 100 行中剔除 1 行 settling（row 58943，SETTLE_FLAG=T/QUALITY_FLAG=T，V 9.27 s，MAG_LIM=17.89）及 2 行已入库 noc-db 单曝光重复行（row 58947/58970 U），其余 97 行干净（QUALITY_FLAG=F）2σ 上限全数补入（其中 5 行 NSIGMA≥2 含 58975 UVW1 3db 4.13σ/5db 2.06σ 与 59015 UVW1 7.07 d 处 2.55σ/5db 3.33σ，因 GCN 5735/GCNR 8.1 官方判定 UVOT 无探测、受邻近亮星污染且 A_UVW1≈7.4 mag 若作真实探测将给出不自洽的 UVW1_0≈13.1，故统一按权威 2σ MAG_LIM 入库并在行注完整保留强制测光原值）。【lc 改动汇总】65→164 行（+99 净增）：44 行 X 射线 10keV 保持原位索引不变、仅重算 7 位小数 mjd（source 恒空）；原 21 行非 X 射线全量核对并原位修订（15 行保留 discard=n，6 行置 discard=y：L04 GCN 5735 被 3db row 58944 取代、L20/L64/L66 noc-db UVW1 为归一化伪星等 SCALE_FACT=4.02769≠1、L55 GCN 5740 实为 10.115″ 外常源 'a'、L56 GCN 5740 初版限量被 GCN 5786 精化分析 L54 取代），清空已改行旧派生消光列；末尾追加 99 行（GCN 5730 REM K~14.5 补漏 1 行 + GCN 5786 CrAO 第二历元 integral G>24.5 补漏 1 行 + Roming+2017 image-event-3db 干净 2σ 上限 97 行），全表保持纯 CRLF 零混合，所有换算 mjd 统一 7 位小数。",
+  "sub_tag": [
+    "lgrb"
+  ],
   "pos_error_unit": "arcsec",
   "pos_error_confidence": null,
-  "extra_data": null,
+  "extra_data": {
+    "audit": {
+      "status": "reviewed",
+      "auditor": "Rusty-Harpoon@Zcode(A)",
+      "date": "2027-01-02"
+    }
+  },
   "articles": [
     {
       "bibtex": "@ARTICLE{2007A&A...473..423V,\n       author = {{Vianello}, G. and {Tiengo}, A. and {Mereghetti}, S.},\n        title = \"{Dust-scattered X-ray halos around two Swift gamma-ray bursts: GRB 061019 and GRB 070129}\",\n      journal = {\\aap},\n     keywords = {gamma rays: bursts, methods: data analysis, Astrophysics},\n         year = 2007,\n        month = oct,\n       volume = {473},\n       number = {2},\n        pages = {423-427},\n          doi = {10.1051/0004-6361:20077968},\narchivePrefix = {arXiv},\n       eprint = {0707.2343},\n primaryClass = {astro-ph},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2007A&A...473..423V},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
@@ -35,6 +47,69 @@
       "source": "bot",
       "title": "Comparison of distance measurements to dust clouds using GRB X-ray haloes and 3D dust extinction",
       "url": "https://ui.adsabs.harvard.edu/abs/2023MNRAS.526.2605S"
+    },
+    {
+      "bibtex": "@ARTICLE{2017ApJS..228...13R,\n       author = {{Roming}, Peter W.~A. and {Koch}, T. Scott and {Oates}, Samantha R. and {Porterfield}, Blair L. and {Bayless}, Amanda J. and {Breeveld}, Alice A. and {Gronwall}, Caryl and {Kuin}, N.~P.~M. and {Page}, Mat J. and {de Pasquale}, Massimiliano and {Siegel}, Michael H. and {Swenson}, Craig A. and {Tobler}, Jennifer M.},\n        title = \"{A Large Catalog of Homogeneous Ultra-Violet/Optical GRB Afterglows: Temporal and Spectral Evolution}\",\n      journal = {\\apjs},\n     keywords = {catalogs, gamma-ray burst: general, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2017,\n        month = feb,\n       volume = {228},\n       number = {2},\n          eid = {13},\n        pages = {13},\n          doi = {10.3847/1538-4365/228/2/13},\narchivePrefix = {arXiv},\n       eprint = {1701.03713},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://scixplorer.org/abs/2017ApJS..228...13R},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Roming+2017",
+      "source": "Rusty-Harpoon@Zcode(A)",
+      "title": "A Large Catalog of Homogeneous Ultra-Violet/Optical GRB Afterglows: Temporal and Spectral Evolution",
+      "url": "https://ui.adsabs.harvard.edu/abs/2017ApJS..228...13R"
+    },
+    {
+      "bibtex": "@ARTICLE{2009ApJ...690..163R,\n       author = {{Roming}, P.~W.~A. and {Koch}, T.~S. and {Oates}, S.~R. and {Porterfield}, B.~L. and {Vanden Berk}, D.~E. and {Boyd}, P.~T. and {Holland}, S.~T. and {Hoversten}, E.~A. and {Immler}, S. and {Marshall}, F.~E. and {Page}, M.~J. and {Racusin}, J.~L. and {Schneider}, D.~P. and {Breeveld}, A.~A. and {Brown}, P.~J. and {Chester}, M.~M. and {Cucchiara}, A. and {DePasquale}, M. and {Gronwall}, C. and {Hunsberger}, S.~D. and {Kuin}, N.~P.~M. and {Landsman}, W.~B. and {Schady}, P. and {Still}, M.},\n        title = \"{The First Swift Ultraviolet/Optical Telescope GRB Afterglow Catalog}\",\n      journal = {\\apj},\n     keywords = {catalogs, gamma rays: bursts, Astrophysics},\n         year = 2009,\n        month = jan,\n       volume = {690},\n       number = {1},\n        pages = {163-188},\n          doi = {10.1088/0004-637X/690/1/163},\narchivePrefix = {arXiv},\n       eprint = {0809.4193},\n primaryClass = {astro-ph},\n       adsurl = {https://scixplorer.org/abs/2009ApJ...690..163R},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Roming+2009",
+      "source": "Rusty-Harpoon@Zcode(A)",
+      "title": "The First Swift Ultraviolet/Optical Telescope GRB Afterglow Catalog",
+      "url": "https://ui.adsabs.harvard.edu/abs/2009ApJ...690..163R"
+    },
+    {
+      "bibtex": "@ARTICLE{2007A&A...476.1401G,\n       author = {{Goad}, M.~R. and {Tyler}, L.~G. and {Beardmore}, A.~P. and {Evans}, P.~A. and {Rosen}, S.~R. and {Osborne}, J.~P. and {Starling}, R.~L.~C. and {Marshall}, F.~E. and {Yershov}, V. and {Burrows}, D.~N. and {Gehrels}, N. and {Roming}, P.~W.~A. and {Moretti}, A. and {Capalbi}, M. and {Hill}, J.~E. and {Kennea}, J. and {Koch}, S. and {vanden Berk}, D.},\n        title = \"{Accurate early positions for Swift GRBs: enhancing X-ray positions with UVOT astrometry}\",\n      journal = {\\aap},\n     keywords = {gamma ray: bursts, astrometry, Astrophysics},\n         year = 2007,\n        month = dec,\n       volume = {476},\n       number = {3},\n        pages = {1401-1409},\n          doi = {10.1051/0004-6361:20078436},\narchivePrefix = {arXiv},\n       eprint = {0708.0986},\n primaryClass = {astro-ph},\n       adsurl = {https://scixplorer.org/abs/2007A&A...476.1401G},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Goad+2007",
+      "source": "Rusty-Harpoon@Zcode(A)",
+      "title": "Accurate early positions for Swift GRBs: enhancing X-ray positions with UVOT astrometry",
+      "url": "https://ui.adsabs.harvard.edu/abs/2007A&A...476.1401G"
+    },
+    {
+      "bibtex": "@ARTICLE{2009RAA.....9.1103Z,\n       author = {{Zheng}, Wei-Kang and {Deng}, Jin-Song and {Wang}, Jing},\n        title = \"{Statistical studies of optically dark gamma-ray bursts in the Swift era}\",\n      journal = {Research in Astronomy and Astrophysics},\n     keywords = {Astrophysics - High Energy Astrophysical Phenomena, Astrophysics - Cosmology and Extragalactic Astrophysics},\n         year = 2009,\n        month = oct,\n       volume = {9},\n       number = {10},\n        pages = {1103-1118},\n          doi = {10.1088/1674-4527/9/10/003},\narchivePrefix = {arXiv},\n       eprint = {0906.2244},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://scixplorer.org/abs/2009RAA.....9.1103Z},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Zheng+2009",
+      "source": "Rusty-Harpoon@Zcode(A)",
+      "title": "Statistical studies of optically dark gamma-ray bursts in the Swift era",
+      "url": "https://ui.adsabs.harvard.edu/abs/2009RAA.....9.1103Z"
+    },
+    {
+      "bibtex": "@ARTICLE{2009ApJ...701..824N,\n       author = {{Nysewander}, M. and {Fruchter}, A.~S. and {Pe'er}, A.},\n        title = \"{A Comparison of the Afterglows of Short- and Long-duration Gamma-ray Bursts}\",\n      journal = {\\apj},\n     keywords = {gamma rays: bursts, radiation mechanisms: non-thermal, Astrophysics},\n         year = 2009,\n        month = aug,\n       volume = {701},\n       number = {1},\n        pages = {824-836},\n          doi = {10.1088/0004-637X/701/1/824},\narchivePrefix = {arXiv},\n       eprint = {0806.3607},\n primaryClass = {astro-ph},\n       adsurl = {https://scixplorer.org/abs/2009ApJ...701..824N},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Nysewander+2009",
+      "source": "Rusty-Harpoon@Zcode(A)",
+      "title": "A Comparison of the Afterglows of Short- and Long-duration Gamma-ray Bursts",
+      "url": "https://ui.adsabs.harvard.edu/abs/2009ApJ...701..824N"
+    },
+    {
+      "bibtex": "@INPROCEEDINGS{2008int..workE..18C,\n       author = {{Calderone}, G. and {Romano}, P. and {Mangano}, V. and {Cusumano}, G.},\n        title = \"{Search for precursor activity in Swift/BAT gamma-ray bursts.}\",\n    booktitle = {The 7th INTEGRAL Workshop},\n         year = 2008,\n        month = jan,\n          eid = {18},\n        pages = {18},\n          doi = {10.22323/1.067.0018},\n       adsurl = {https://scixplorer.org/abs/2008int..workE..18C},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Calderone+2008",
+      "source": "Rusty-Harpoon@Zcode(A)",
+      "title": "Search for precursor activity in Swift/BAT gamma-ray bursts.",
+      "url": "https://ui.adsabs.harvard.edu/abs/2008int..workE..18C"
+    },
+    {
+      "bibtex": "@ARTICLE{2010AdAst2010E..85J,\n       author = {{Jel{\\'\\i}nek}, Martin and {Castro-Tirado}, Alberto J. and {de Ugarte Postigo}, Antonio and {Kub{\\'a}nek}, Petr and {Guziy}, Sergey and {Gorosabel}, Javier and {Cunniffe}, Ronan and {V{\\'\\i}tek}, Stanislav and {Hudec}, Ren{\\'e} and {Reglero}, Victor and {Sabau-Graziati}, Lola},\n        title = \"{Four Years of Real-Time GRB Followup by BOOTES-1B (2005-2008)}\",\n      journal = {Advances in Astronomy},\n     keywords = {Astrophysics - High Energy Astrophysical Phenomena, Astrophysics - Instrumentation and Methods for Astrophysics},\n         year = 2010,\n        month = jan,\n       volume = {2010},\n          eid = {432172},\n        pages = {432172},\n          doi = {10.1155/2010/432172},\narchivePrefix = {arXiv},\n       eprint = {1001.2147},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://scixplorer.org/abs/2010AdAst2010E..85J},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Jelinek+2010",
+      "source": "Rusty-Harpoon@Zcode(A)",
+      "title": "Four Years of Real-Time GRB Followup by BOOTES-1B (2005-2008)",
+      "url": "https://ui.adsabs.harvard.edu/abs/2010AdAst2010E..85J"
+    },
+    {
+      "bibtex": "@ARTICLE{2015ApJ...800...16B,\n       author = {{Bo{\\\"e}r}, M. and {Gendre}, B. and {Stratta}, G.},\n        title = \"{Are Ultra-long Gamma-Ray Bursts Different?}\",\n      journal = {\\apj},\n     keywords = {gamma-ray burst: general, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2015,\n        month = feb,\n       volume = {800},\n       number = {1},\n          eid = {16},\n        pages = {16},\n          doi = {10.1088/0004-637X/800/1/16},\narchivePrefix = {arXiv},\n       eprint = {1310.4944},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://scixplorer.org/abs/2015ApJ...800...16B},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Boer+2015",
+      "source": "Rusty-Harpoon@Zcode(A)",
+      "title": "Are Ultra-long Gamma-Ray Bursts Different?",
+      "url": "https://ui.adsabs.harvard.edu/abs/2015ApJ...800...16B"
+    },
+    {
+      "bibtex": "@ARTICLE{2007AJ....133.1027B,\n       author = {{Butler}, N.~R.},\n        title = \"{Refined Astrometry and Positions for 179 Swift X-Ray Afterglows}\",\n      journal = {\\aj},\n     keywords = {gamma rays: bursts, supernovae: general, telescopes, X-rays: general, Astrophysics},\n         year = 2007,\n        month = mar,\n       volume = {133},\n       number = {3},\n        pages = {1027-1033},\n          doi = {10.1086/510836},\narchivePrefix = {arXiv},\n       eprint = {astro-ph/0611031},\n primaryClass = {astro-ph},\n       adsurl = {https://scixplorer.org/abs/2007AJ....133.1027B},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "name": "Butler+2007",
+      "source": "Rusty-Harpoon@Zcode(A)",
+      "title": "Refined Astrometry and Positions for 179 Swift X-Ray Afterglows",
+      "url": "https://ui.adsabs.harvard.edu/abs/2007AJ....133.1027B"
     }
   ],
   "host_galaxy": null
