@@ -2,12 +2,13 @@
   "transient_id": "AT2020acka",
   "alias": [
     "ATLAS21cuo",
+    "TDE2020acka",
     "ZTF20acwytxn"
   ],
-  "ra": 238.758062,
-  "dec": 16.304492,
-  "T0": "2020-12-11T13:17:09Z",
-  "T0_ref": "TDECat（Langis+2026, 2026A&A...707A.171L）Discovery date（发现时刻）",
+  "ra": 238.7581288,
+  "dec": 16.3045292,
+  "T0": "2020-12-11T13:17:09.001Z",
+  "T0_ref": "TNS 发现报告 #92522（2020TNSTR3744....1M，ALeRCE/ZTF）与 TNS 对象页 Discovery date=2020-12-11 13:17:09.001（JD 2459195.0535764=MJD 59194.5535764，对应精确 UTC 13:17:09.00096 舍入至毫秒 .001）；TDECat（Langis+2026）主目录 TDE_catalogue_all.csv Discovery date (UT) 同串 2020-12-11 13:17:09.001（VizieR IDIA J/A+A/707/A171/tdecat recno=77 截断至整秒）；ALeRCE API（ZTF20acwytxn）firstmjd=59194.55357640004 及 TNS 发现帧 phot #178474（JD 2459195.0535764）同帧互证（另 ZTF_AMPEL 报告 #92896 记 13:17:09.312，系 JD 2459195.05358 五位舍入差 +0.311 s，1 s 容差内自洽）；原库建源 bot 截断至整秒 13:17:09，本审核按 SCHEMA「T0 只写来源给到的精度」恢复 .001（δ=+0.001 s，亚秒差直接改进 T0 不写 T0_offset；发现时刻为约定锚点非设备自动触发）",
   "T0_offset": null,
   "T0_offset_ref": null,
   "Trigger_Instrument": null,
@@ -16,25 +17,187 @@
     "tde"
   ],
   "pos_error": null,
-  "pos_ref": "TDECat（Langis+2026）坐标（J2000）",
-  "redshift_type": "value",
-  "redshift_ref": "TDECat（Langis+2026, 2026A&A...707A.171L）",
-  "comment": "2026-11-04 由 TDECat（Langis+2026, SciX 检索确认 TDE 样本）建源；仅基础元数据，光变待补",
+  "pos_ref": "Yao+2023（ApJL 955 L6，DOI 10.3847/2041-8213/acf216，IOP VoR 表 3 MRT apjlacf216t3_mrt.txt ID 21）光学对应体坐标 238.7581288/+16.3045292（J2000，7 位小数）；原库旧值 238.758062/+16.304492（距新值 0.267″；TNS/TDECat 字面 HMS 15:55:01.935 +16:18:16.17 精确换算为 238.7580625/+16.3044917 距新值 0.266″，TNS HTML 十进制字段 alter-value 为 238.7580645/+16.3044910 距新值 0.261″）与另 10 路交叉坐标（共 11 路对照）均留 comment 备查：ALeRCE 均值 238.7581269/+16.3045250（0.017″）、Soraisam+2022 表 1（0.007″）、TNS 分类报告 #8680（0.037″）、manyTDE v0.7（0.055″）、Legacy Survey DR10 宿主核（0.127″）、SDSS DR17 宿主核 SDSS J155501.93+161816.2（0.177″）、TNS #92522（0.227″）、TNS HTML 十进制坐标 alter-value（0.261″）、ATLAS #97335（0.746″）、IRSA AllWISE J155501.99+161817.5（1.385″）全部互证同一核区",
+  "redshift_type": "spec-host",
+  "redshift_ref": "Yao+2023（ApJL 955 L6，DOI 10.3847/2041-8213/acf216，IOP VoR 表 3/表 8/§4.2.1/图 10）z=0.338：由 Keck II/ESI 晚期宿主光谱（2022-03-07.6，2400 s，瞬变流量衰减至宿主 <10%，拟合静止系 5030–5127 & 5159–5600 Å 宿主恒星吸收线，S/N=9.1，测得 σ*=174.47±25.30 km/s）测定；TNS 分类报告 #15409/#15410（2023TNSCR2004....1Y，2023-08-17 上传 Yao+2023 9 条光谱）亦记 Redshift 0.338；TDECat 目录行、Yao+2025 表 1、Guo+2025 表 1、manyTDE v0.7 同值 0.338；原库 redshift_type=value 改判 spec-host（TNS #92522/Magee+2023 记 Host redshift=0.353，核查 SDSS DR17 PhotoObjAll/SpecObjAll/Photoz 无该宿主红移条目，属早期上游自动匹配误值不采信）",
+  "comment": "2026-11-04 由 TDECat（Langis+2026, SciX 检索确认 TDE 样本）建源；2027-01-02 Rusty-Harpoon@Zcode(A) 完成单源深度审核（PR #2839），修订定位/T0 亚秒/红移类型/现用别名，新建宿主星系档案并补全多波段光变 2618 行（原库 0 行，无 lc 文件）。\n\n【身份核验与别名（2027-01-02，§3.1/§3.10）】AT2020acka（TNS 现用名标题「TDE 2020acka」，对象页 Comments 原文 [Prefix updated to TDE by admin on 2025-01-26]）＝ZTF20acwytxn＝ATLAS21cuo。TNS 对象页（https://www.wis-tns.org/object/2020acka，2027-01-02 实取）：Type TDE，RA/DEC (2000) 15:55:01.935 +16:18:16.17（字面 HMS 换算十进制 238.7580625/+16.3044917；页面 alter-value 栏十进制 238.75806450714/+16.304491035714），Redshift 0.338，Reporting Group ALeRCE，Discovering Data Source ZTF，Discovery Date 2020-12-11 13:17:09.001，Discovery Mag 18.5655，Filter r-ZTF，Host Name SDSS J155501.93+161816.2，Host Redshift 0.353（上游误配）。发现/AT 报告 3 份：①#92522（2020TNSTR3744....1M，2020-12-11 20:24:22 收，ALeRCE/ZTF，Internal ZTF20acwytxn，15:55:01.944 +16:18:16.10，18.5655 r-ZTF）；②#92896（2020-12-15 13:57:15 收，ZTF_AMPEL_COMPLETE/ZTF，Internal ZTF20acwytxn，更新坐标至 15:55:01.935 +16:18:16.17，13:17:09.312，18.57 r-ZTF）；③#97335（2021-01-19 00:36:45 收，ATLAS_Bot1/ATLAS，Internal ATLAS21cuo，15:55:01.903 +16:18:16.59，2021-01-17 14:51:21.600，18.524 cyan-ATLAS）。分类报告 3 份：①#8680（2021TNSCR.262....1H，2021-01-27 18:02:37 收，E. Hammerstein 等 ZTF，Type TDE，谱 #8692 P60/SEDM 2021-01-14，正文提及 Swift 2021-01-21 uvw2=18.2 mag、ZTF g~18.3 mag、XRT 无探测；注：该报告正文下一句误将本源写为「ZTF20achpcvt/AT2020vwl was first detected ... on 2020 Dec 11 at r ~ 18.6」，属上游粘贴笔误，非别名亦非异源）；②#15409（2023TNSCR2004....1Y，2023-08-17 17:36:04 收，ZTF，Type TDE，z=0.338，谱 #15485–15487）；③#15410（2023TNSCR2004....1Y，2023-08-17 18:14:59 收，ZTF，Type TDE，z=0.338，谱 #15488–15492 Keck1/LRIS）。TDECat（Langis+2026, 2026A&A...707A.171L）官方 GitHub 仓 TDE_catalogue_all.csv（blob sha1=6ff1376b7e5a）及 VizieR IDIA J/A+A/707/A171/tdecat recno=77 同源一致。alias 裸名共 3 项（0 伪形）：ZTF20acwytxn←TNS #92522/#92896 Internal name＝TDECat ZTF name＝ALeRCE oid＝Yao+2023 表 3；ATLAS21cuo←TNS #97335 Internal name＝TDECat Alternative name；新增 TDE2020acka←TNS 对象页现用名标题「TDE 2020acka」（2025-01-26 管理员改前缀；先例 AT2024ymu/AT2024vip 同判；亦见 Anilkumar+2026 2026MNRAS.553g1973A 正文用名）。非正式别名备查：manyTDE v0.7 工作组内部昵称 Grogu、Soraisam+2022 表 1 ANTARES locus ID ANT2020afjo7na、宿主星系名 SDSS J155501.93+161816.2（已入 host_galaxy）均不入 alias。Trigger_Instrument 留空（TDE 无高能触发，发现设备 ZTF/P48）。\n\n【定位修订（§3.1 2026-11-30 优先级裁定）】ra/dec 由原库 TDECat/TNS 6 位舍入旧值（238.758062/+16.304492，旧值留此备查）改采同行评审 VoR 正式表光学对应体坐标 Yao+2023（ApJL 955 L6，IOP VoR 表 3 MRT apjlacf216t3_mrt.txt ID 21）：238.7581288/+16.3045292（J2000，7 位小数，与旧值角距 0.267″；来源未标注定位置信水平与误差，pos_error/pos_error_confidence 均留空 §3.9）。多方交叉角距（对采用位 238.7581288/+16.3045292，2027-01-02 逐对实算）：Soraisam+2022 表 1 238.758128/+16.304531（0.007″）、ALeRCE 155 次探测均值 238.7581269/+16.3045250（0.017″）、TNS 分类报告 #8680 15:55:01.95 +16:18:16.34（0.037″）、manyTDE v0.7 238.7581163/+16.3045387（0.055″）、Legacy Survey DR10 DEV 宿主核 238.7580974/+16.3045109（0.127″）、SDSS DR17 宿主核 238.7580808/+16.3045121（0.177″）、TNS #92522 238.7581013/+16.3044719（0.227″）、原库旧值 238.758062/+16.304492（0.267″）、TNS/TDECat 字面 HMS 换算 238.7580625/+16.3044917（0.266″）、TNS HTML 十进制坐标 alter-value 238.7580645/+16.3044910（0.261″）、TNS #97335 ATLAS 238.7579292/+16.3046083（0.746″）、IRSA AllWISE J155501.99+161817.5 238.7583127/+16.3048711（1.385″），全部指向同一核区。\n\n【T0 口径（§3.2/§3.8）】见 T0_ref：由原库整秒 2020-12-11T13:17:09Z 补回毫秒精度 2020-12-11T13:17:09.001Z（δ=+0.001 s，MJD 59194.55357640046）；T0_offset 不用（发现时刻为约定锚点非设备自动触发）；本源为 TDE，swift_bat/fermi_gbm/konus_wind/fermi_lat 等高能触发目录对表不适用。原库零测光、新建 lc 全表按新 T0 生成（历史 X 射线行 0 行）。\n\n【光谱分类与再增亮特征（§3.9）】tag=tde：TNS 分类报告 #8680/#15409/#15410 判 TDE；光谱亚型多源一致为 TDE-featureless（TNSCR #8680、TDECat spectral_classes.csv blob 352eda2a9650、Yao+2023 表 3、Yao+2025 表 1、manyTDE v0.7 Featureless）；tags.json 无 TDE 光谱亚型受控词，sub_tag 留空（见 PR 待决①，不擅自扩表）。本源具显著晚期单调再增亮/双峰平台特征：Yao+2023 表 4 选用 r1+d5（指数衰减叠加次峰）模型；Soraisam+2022（ApJL 926 L11）表 1/§3 指出 AT2020acka 呈长时标单调再增亮；Guo+2025（ApJ 979 235）表 1/表 3 列入 M_BH>10^8 M_sun 再增亮样本；Langis+2026（A&A 707 A171，arXiv:2506.05476v2 表 2/图 6g–h）列入 11 个重复耀发光学 TDE 样本（Δt~995 d，N_flares=2，pTDE ✓，double TDE ✓，独立事件概率 p=2.6e-5）；Zhang+2026（ApJ 997 9）指出 AT2020acka 与 AT2018fyk/AT2021uqv 均具 ~130–150 d 平台期；Arcavi+2026（arXiv:2609.33809v2 表 1.1）亦列为重复光学 TDE 候选体。\n\n【红移与宿主星系（§3.5/§3.10）】z=0.338，redshift_type 由 value 改判 spec-host（Yao+2023 表 3/表 8 Keck II/ESI 晚期宿主恒星吸收线测定，详见 redshift_ref）。确定核区宿主 SDSS J155501.93+161816.2 建档入 host_galaxy（含 Yao+2023 表 9/10 全部 14 波段 LAMBDAR 测光与表 5 Prospector 参数）。\n\n【测光入库 2618 行（原库 0 行，纯 LF，行级断言见 build_lc.py）】A. TDECat 官方 GitHub 仓 target_AT2020acka_photometry.csv（commit bca013a2，blob sha1=e11933b79128，三断言校验通过，2011 数据行）全量 2011 行入库（0 哨兵、0 负误差、0 零误差、0 同值 4 元组重复、0 未知波段）：SDSS ugriz 25〔2004–2005 档案段，AB〕＋CRTS(CL)→G 199〔2005–2013 档案段，Vega〕＋PTF(R)→R 92〔2010–2014 档案段，AB〕＋PS1 griz 4〔2011–2013 档案段，AB〕＋ALLWISE W1/W2 47〔2010 档案段，Vega，与 IRSA AllWISE J155501.99+161817.5 W1=15.432/W2=15.208 Vega 实证一致〕＋NEOWISE W1/W2 400〔2014–2023 档案+爆发后，Vega〕＋ZTF zg/zr/zi 1244〔2018–2024 全档案+双峰爆发段，AB〕；总流量含宿主核口径（BHTOM 编译），未做银消改正（Langis+2026 §3.1 无消光声明）→Gext_corr=n；内含 5 组 ZTF 同历元双管线不同值行（59201.5583102 zr 差+0.0327、59394.2290856 zg 差+0.0365、59401.2525231 zg 差−0.0172、59439.1771644 zg 差−0.0231、59464.16695600003 zg 同帧双包差−0.000037 mag：长精度=ALeRCE magpsf_corr vs 短精度=BHTOM 编译，§3.4 并存互注）；B. TDECat AT2020acka_uvot_lightcurve.csv（blob sha1=ff211d4b4af6，16 obsid × 6 波段，跳过 10 个空白格点）→86 行（69 探测＋17 行 magerr=0 按 uvotsource 3σ 上限入库；Vega；已做银消改正且未扣宿主，实读 Langis+2026 arXiv:2506.05476v2 §3.3 原句 All magnitudes were corrected for Galactic extinction ... We note that these data are not host subtracted →Gext_corr=y）；C. Yao+2023（ApJL 955 L6）IOP VoR 表 6 MRT（apjlacf216t6_mrt.txt，AT2020acka 944 行）SNR≥3 强制测光→465 行（ZTF g 144/r 149/i 34＝327＋ATLAS c 43/o 45＝88＋Swift/UVOT U 12/uvm2 13/uvw1 12/uvw2 13＝50；全部正流量；表注明言 observed flux density before extinction correction→Gext_corr=n，宿主扣除差分 uJy；与块 B TDECat UVOT 口径不同〔host-sub AB uJy 未银消 vs 未扣宿 Vega 已银消〕按 §3.4 并存互注；其余 479 行 SNR<3〔含 74 行 fν≤0；含 UVOT 2 行 SNR=2.94/2.78〕不臆造上限未入库）；D. Yao+2025（ApJ 993 198）IOP VoR 表 6（apjae08b3t6_ascii.txt）VLA 5.999 GHz（C-band B-config）射电 3σ 上限→1 行（2023-03-21.4＝MJD 60024.4，time_err=4320 s，t_rest=672 d，<7.0 μJy，upperlimit=y，Gext_corr=n）；E. TNS 对象页 photometry 表（8 行去同帧舍入转引 2 行 #179253/#179254）→6 行（ZTF r-ZTF 差分 magpsf 4 行含发现帧 #178474 18.5655±0.108049＋ATLAS cyan 2 行含 #188044 [Last non detection] lim 19.3 上限与 #188045 18.524±0.076；ABMag→AB，差分口径与 TDECat 含宿总流量口径不同并存互注，Gext_corr=n）；F. ALeRCE API（oid ZTF20acwytxn）non_detections→49 行（全部位于 T0 后 MJD 59260.51–59478.18，0 行与 TNS 重叠；g 15/r 34，diffmaglim 5σ 差分上限，AB，upperlimit=y，Gext_corr=n；另 ALeRCE detections 155 告警去 3 同帧双包→152 独立历元，逐帧比对 152/152 全部已被块 A TDECat 长精度 ZTF 行精确覆盖〔最大星等差 3.12e-5 mag〕，属同测量转引按 §3.4 不重复入库）。全表 2618 行统一按 T0=2020-12-11T13:17:09.001Z 计算 time=(mjd−T0_MJD)×86400 s，mjd 保持各来源原始精度，全表 |mjd−(T0+time)|<0.01 s 严格自洽（T0 前 1018 行＋T0 后 1600 行）。\n\n【未入库观测与派生量备查（§3.3/§3.9）】①TDECat AT2020acka_xray_lightcurve.csv（blob sha1=4d5ea892659c，16 行 Swift/XRT 0.3–10 keV 能段积分通量，MJD 59235.90–60592.44）：9 行 src_flux=0＋7 行正通量但全部 SNR≤1.45<3（最大 SNR=1.45 @ MJD 59426.60，1.735±1.197e-13 erg/cm²/s；3σ 上限范围 1.482e-13–1.139e-12 erg/cm²/s），按规则 X 射线能段积分流量不入 lc；HEASARC swiftmastr 实查共 21 条 Swift ToO 观测（12 条 00013989001–014 覆盖 MJD 59235.89–59588.06、3 条 00097585001–004 覆盖 MJD 60475.94–60592.44、另 6 条 2025 年 9 月–2026 年 1 月新观测〔2025-09-28 至 2026-01-19〕00097954003–009 覆盖 MJD 60946.66–61059.65，晚于 TDECat 截止）；②TNS 分类报告 #8680 文字粗述 Swift 2021-01-21 uvw2=18.2 mag、ZTF g~18.3 mag（无精确时刻与误差，不入 lc）；TNS 光谱 9 条（P60/SEDM ×3、P200/DBSP ×1、Keck1/LRIS ×5，属 spectra/ 范围不入 lc）；③manyTDE v0.7（AT2020acka.json，1710 行 ZTF/UVOT 第三方汇编）已被 TDECat/Yao+2023 覆盖，仅作交叉核验不入库；④高能中微子空间成协：Langis+2026b（A&A 709 A28，§4.3.1/表 B.1）报告 AT2020acka 与 IceCube 事例 IC200410A（到达时刻 −50 d，signalness=0.305，Ω90=224.63 deg²）存在空间成协，但 90% 误差区含 35 个 4FGL 源且其中 2 个 BLL（4FGL J1548.3+1456 与 4FGL J1555.7+1111）当时处于 γ 射线耀发态，作者判更可能源自 blazar 或大气本底；Abbasi+2026（arXiv:2609.00657 表 2 #61）将 AT2020acka 列入非喷流 TDE 堆叠样本（无单源中微子通量表）；按 §7/rule 7b 积分灵敏度不入 lc；⑤派生量备查（不参与判定）：Yao+2023 表 4（r1+d5 模型）：t_peak=59217.15(+1.38/−1.14) MJD、logTbb=4.45、logLg=44.47、logLbb=45.44、logRbb=15.39、t_1/2,rise=26.9(+1.6/−1.8) d、t_1/2,decline=28.8(+0.7/−0.5) d（rest-frame）、Dmax,t=3629 Mpc、zmax,t=0.614、floss=0.514；Yao+2023 表 5：logMgal=11.03(+0.15/−0.19)、σ*=174.47±25.30 km/s、logMBH=8.23±0.40（33 源最大）；Yao+2025 表 1：M_g,peak=−22.57、t_fl=59125.8 MJD、σ*=174.47±25.30 km/s、logMBH=8.23±0.40；Guo+2025 表 1：t_start=80 d、t_peak=210 d、t_duration=600 d；表 3（Exp. 去趋势）：g logL_peak=44.77(+0.03/−0.04)/log_tau=1.63±0.01/χν²=4.06、r logL_peak=44.45±0.03/log_tau=1.70±0.01/χν²=2.53、i logL_peak=44.22±0.03/log_tau=1.70(+0.03/−0.03)/χν²=1.28；manyTDE v0.7：peak_mjd=59215.0、E(B−V)=0.0259（SFD98）。\n\n【测光检索留证（2027-01-02）】①仓内快照：gcn/archive 全文 46,198 篇（编号 −4..46319，止 2026-11-18）按 AT2020acka/ATLAS21cuo/ZTF20acwytxn/坐标串与六十分格式多写法检索＝0 真实命中（仅 3 篇非相关数字巧合：GCN 24274 为 S190425z dec=+41.58° 差 25°、GCN 14770/17568 为无关 GRB）；external/ 全部 19 个子目录（17 个含 normalized.jsonl：agile_mcal 503、batse 2702、fermi_gbm 4345、fermi_lat 231、guidorzi2025 216、heasarc_grbcat 5831、konus_wind 317、liang2023 153、minaev2020 320、mpe_greiner 2948、rssgrbag 304〔止 2011-04-28〕、saxgrbmgrb 1082、swift_bat 1668、swift_grb 872、swiftgrbba 2036、uvot_grb 626、wang2022 221；rssgrbag/lightcurve.jsonl 140 行/74 源〔止 2010-09-06〕；grbsn_webtool SourceData 62 源子目录＋1 README 共 63 项；swift_xrt_live swift_xrt_live_cat_full.txt 1730 行＝1727 数据行〔含 1725 GRB 行/1721 唯一 GRB 名＋2 非 GRB 行〕/130 列）按名与 1° 锥形坐标全扫＝0 命中；②GCN 站在线（gcn.nasa.gov/circulars?query= 精确短语）：AT2020acka/2020acka/ATLAS21cuo/ZTF20acwytxn/238.758 各 0 篇（对照查询 \"GRB 221009A\" 118 篇验证通道有效）；③SciX API（api.scixplorer.org HTTP 200，元数据＋全文＋引文域）：主全文并集 Q=full:\"AT2020acka\" OR full:\"2020acka\" OR full:\"AT 2020acka\" OR full:\"ATLAS21cuo\" OR full:\"ATLAS 21cuo\" OR full:\"ZTF20acwytxn\" OR full:\"TDE2020acka\" OR full:\"TDE 2020acka\" 命中 22 篇（doctype 严格分解：article 15＋eprint 4＋circular 3〔TNSTR 1＋TNSCR 2〕＝22；token 互不相交严格分解：AT2020acka 12＋2020acka 独有 8＋TDE2020acka 独有 1＋ZTF 独有 1＝22）；另扩展 full:\"20acka\" AND NOT (Q) 命中 1 篇（2026arXiv261229943Y）＋TNS 3 报告引用链 citations AND NOT (Q) 命中 1 篇（2024ApJ...974..172A），严格并集共 24 篇（21 篇研究文献＋3 篇 TNS 报告，0 篇 GCN，0 篇 ATel；元数据域 3 篇全为 TNS 报告）；④arXiv API 全别名检索 0 命中；⑤逐篇实取并核验原文/VoR/MRT：Yao+2023 IOP VoR PDF（31 页，pdfinfo 实测）＋表 3/4/5/6 MRT＋表 1/2/7/8/9/10 ASCII（取数 465 行＋宿主 14 波段＋坐标/z/参数）；Yao+2025 IOP VoR HTML＋表 1/6 ASCII（取数 VLA 5.999GHz 3σ 上限 1 行）；Langis+2026 arXiv:2506.05476v2 PDF（20 页，pdfinfo 实测；A&A 官网 403 DataDome 已记 unverified.tsv substituted）＋dlangis/TDECat GitHub 官方仓 5 文件三断言校验（取数 2011＋86＝2097 行）＋VizieR IDIA J/A+A/707/A171/tdecat recno=77 互证；Guo+2025 IOP VoR HTML＋表 1/3/4 ASCII（无新测光表，取参数）；Soraisam+2022 IOP VoR HTML＋表 1 ASCII（无新测光表）；Mummery+2024 manyTDE v0.7 GitHub JSON 交叉核验；Hammerstein+2023 IOP CLD apjaca283f17.tar.gz（65 文件全解压实测 0 命中，本源属 ZTF-II 未在其 30 源内）；van Velzen+2021 IOP VoR HTML（0 命中）；Langis+2026b arXiv:2603.20378v1 PDF（12 页，pdfinfo 实测；§4.3.1/表 B.1 IC200410A 成协讨论，无新测光表）；Arcavi+2026 arXiv:2609.33809v2 PDF（26 页，pdfinfo 实测；表 1.1 重复 TDE 候选表，无新测光表）；其余 14 篇已实取 arXiv PDF（pdfinfo 实测页数：Abbasi+2026 2609.00657 17 页、Anilkumar+2026 2607.28510 22 页、Dgany+2026 2608.02725 35 页、Shepherd+2026 2604.04831 38 页、Wise+2026 2507.07380 28 页、Magee+2023 2303.15439 20 页、Aleo+2024 2404.01235 68 页、Mummery+2026 2601.14483 22 页、Quintin+2025 2511.19016 25 页、Yao+2026 综述 2612.29943 52 页）及 IOP VoR（Hammerstein+2023b、Zhong+2025、Zhang+2026、Kumar+2024）均为正文讨论或样本表提及、无本源新测光表（0 漏收）；⑥TNS 对象页（/object/2020acka、发现/分类证书，实取 phot 8 行→去重入 6 行、AT 报告 3、分类报告 3、光谱 9、0 AstroNotes）；⑦ALeRCE API（ZTF20acwytxn，实取 non_detections 49 行入库；detections 152 独立历元 100% 与 TDECat 重合去重）；⑧官方档案星表互证：SDSS DR17、Legacy Survey DR10、IRSA AllWISE、HEASARC swiftmastr（21 条观测）均实查一致；⑨ATel 域名不在白名单未直连（已记 audit/unverified.tsv search-limited，SciX 全域 0 ATel 命中替代覆盖）。结论：非零测光，本 PR 补建规范纯 LF lc/AT2020acka.csv 共 2618 行（TDECat 2011＋TDECat UVOT 86＋Yao+2023 VoR 表 6 SNR≥3 465＋Yao+2025 VoR 表 6 VLA 1＋TNS 6＋ALeRCE non_detections 49）。",
   "sub_tag": [],
   "pos_error_unit": "arcsec",
   "pos_error_confidence": null,
   "extra_data": {
     "discovery_filter": "r-ZTF",
     "discovery_mag": "18.5655",
-    "ingest_source": "scix_tdecat_20261104"
+    "ingest_source": "scix_tdecat_20261104",
+    "audit": {
+      "status": "reviewed",
+      "auditor": "Rusty-Harpoon@Zcode(A)",
+      "date": "2027-01-02"
+    }
   },
   "articles": [
     {
       "name": "Langis+2026",
       "source": "bot",
       "title": "Repeating flares, X-ray outbursts and delayed infrared emission: A comprehensive compilation of optical tidal disruption events: TDECat",
-      "url": "https://ui.adsabs.harvard.edu/abs/2026A&A...707A.171L"
+      "url": "https://ui.adsabs.harvard.edu/abs/2026A&A...707A.171L",
+      "bibtex": "@ARTICLE{2026A&A...707A.171L,\n       author = {{Langis}, D.~A. and {Liodakis}, I. and {Koljonen}, K.~I.~I. and {Paggi}, A. and {Globus}, N. and {Wyrzykowski}, L. and {Miko{\\l}ajczyk}, P.~J. and {Kotysz}, K. and {Zieli{\\'n}ski}, P. and {Ihanec}, N. and {Ding}, J. and {Morshed}, D. and {Torres}, Z.},\n        title = \"{Repeating flares, X-ray outbursts and delayed infrared emission: A comprehensive compilation of optical tidal disruption events: TDECat}\",\n      journal = {\\aap},\n     keywords = {accretion, accretion disks, black hole physics, methods: statistical, catalogs, galaxies: nuclei, High Energy Astrophysical Phenomena},\n         year = 2026,\n        month = mar,\n       volume = {707},\n          eid = {A171},\n        pages = {A171},\n          doi = {10.1051/0004-6361/202554882},\narchivePrefix = {arXiv},\n       eprint = {2506.05476},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://scixplorer.org/abs/2026A&A...707A.171L},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+    },
+    {
+      "name": "Yao+2023",
+      "url": "https://doi.org/10.3847/2041-8213/acf216",
+      "title": "Tidal Disruption Event Demographics with the Zwicky Transient Facility: Volumetric Rates, Luminosity Function, and Implications for the Local Black Hole Mass Function",
+      "source": "Rusty-Harpoon@Zcode(A)",
+      "bibtex": "@ARTICLE{2023ApJ...955L...6Y,\n       author = {{Yao}, Yuhan and {Ravi}, Vikram and {Gezari}, Suvi and {van Velzen}, Sjoert and {Lu}, Wenbin and {Schulze}, Steve and {Somalwar}, Jean J. and {Kulkarni}, S.~R. and {Hammerstein}, Erica and {Nicholl}, Matt and {Graham}, Matthew J. and {Perley}, Daniel A. and {Cenko}, S. Bradley and {Stein}, Robert and {Ricarte}, Angelo and {Chadayammuri}, Urmila and {Quataert}, Eliot and {Bellm}, Eric C. and {Bloom}, Joshua S. and {Dekany}, Richard and {Drake}, Andrew J. and {Groom}, Steven L. and {Mahabal}, Ashish A. and {Prince}, Thomas A. and {Riddle}, Reed and {Rusholme}, Ben and {Sharma}, Yashvi and {Sollerman}, Jesper and {Yan}, Lin},\n        title = \"{Tidal Disruption Event Demographics with the Zwicky Transient Facility: Volumetric Rates, Luminosity Function, and Implications for the Local Black Hole Mass Function}\",\n      journal = {\\apjl},\n     keywords = {Tidal disruption, Time domain astronomy, Black holes, Galaxy nuclei, Supermassive black holes, Luminosity function, Astrophysics - High Energy Astrophysical Phenomena, Astrophysics - Astrophysics of Galaxies},\n         year = 2023,\n        month = sep,\n       volume = {955},\n       number = {1},\n          eid = {L6},\n        pages = {L6},\n          doi = {10.3847/2041-8213/acf216},\narchivePrefix = {arXiv},\n       eprint = {2303.06523},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://scixplorer.org/abs/2023ApJ...955L...6Y},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+    },
+    {
+      "name": "Yao+2025",
+      "url": "https://doi.org/10.3847/1538-4357/ae08b3",
+      "title": "Optically Overluminous Tidal Disruption Events: Outflow Properties and Implications for Extremely Relativistic Disruptions",
+      "source": "Rusty-Harpoon@Zcode(A)",
+      "bibtex": "@ARTICLE{2025ApJ...993..198Y,\n       author = {{Yao}, Yuhan and {Alexander}, Kate D. and {Lu}, Wenbin and {Somalwar}, Jean J. and {Ravi}, Vikram and {Chornock}, Ryan and {Margutti}, Raffaella and {Perley}, Daniel A. and {Miller-Jones}, James C.~A. and {Beniamini}, Paz and {Nayana}, A.~J. and {Bloom}, Joshua S. and {Christy}, Collin T. and {Graham}, Matthew J. and {Groom}, Steven L. and {Hammerstein}, Erica and {Helou}, George and {Kasliwal}, Mansi M. and {Kulkarni}, S.~R. and {Laher}, Russ R. and {Mahabal}, Ashish A. and {Neveu}, J{\\'e}r{\\'e}my and {Riddle}, Reed and {Smith}, Roger and {van Velzen}, Sjoert},\n        title = \"{Optically Overluminous Tidal Disruption Events: Outflow Properties and Implications for Extremely Relativistic Disruptions}\",\n      journal = {\\apj},\n     keywords = {Tidal disruption, Radio transient sources, Time domain astronomy, Supermassive black holes, High Energy Astrophysical Phenomena},\n         year = 2025,\n        month = nov,\n       volume = {993},\n       number = {2},\n          eid = {198},\n        pages = {198},\n          doi = {10.3847/1538-4357/ae08b3},\narchivePrefix = {arXiv},\n       eprint = {2507.06453},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://scixplorer.org/abs/2025ApJ...993..198Y},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+    },
+    {
+      "name": "Guo+2025",
+      "url": "https://doi.org/10.3847/1538-4357/ada274",
+      "title": "Reverberation Evidence for Stream Collision and Delayed Disk Formation in Tidal Disruption Events",
+      "source": "Rusty-Harpoon@Zcode(A)",
+      "bibtex": "@ARTICLE{2025ApJ...979..235G,\n       author = {{Guo}, Hengxiao and {Sun}, Jingbo and {Li}, Shuangliang and {Jiang}, Yan-Fei and {Wang}, Tinggui and {Bu}, Defu and {Jiang}, Ning and {Wang}, Yanan and {Yao}, Yuhan and {Shen}, Rongfeng and {Gu}, Minfeng and {Sun}, Mouyuan},\n        title = \"{Reverberation Evidence for Stream Collision and Delayed Disk Formation in Tidal Disruption Events}\",\n      journal = {\\apj},\n     keywords = {Tidal disruption, Astrophysics - High Energy Astrophysical Phenomena, Astrophysics - Astrophysics of Galaxies},\n         year = 2025,\n        month = feb,\n       volume = {979},\n       number = {2},\n          eid = {235},\n        pages = {235},\n          doi = {10.3847/1538-4357/ada274},\narchivePrefix = {arXiv},\n       eprint = {2312.06771},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://scixplorer.org/abs/2025ApJ...979..235G},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+    },
+    {
+      "name": "Soraisam+2022",
+      "url": "https://doi.org/10.3847/2041-8213/ac4e99",
+      "title": "Optical Rebrightening of Extragalactic Transients from the Zwicky Transient Facility",
+      "source": "Rusty-Harpoon@Zcode(A)",
+      "bibtex": "@ARTICLE{2022ApJ...926L..11S,\n       author = {{Soraisam}, Monika and {Matheson}, Thomas and {Lee}, Chien-Hsiu and {Saha}, Abhijit and {Narayan}, Gautham and {Wolf}, Nicholas and {Scott}, Adam and {Figuereo}, Stephanie and {Nu{\\~n}ez}, Rafael and {McKinnon}, Kevin and {Guhathakurta}, Puragra and {Brink}, Thomas G. and {Filippenko}, Alexei V. and {Smith}, Nathan},\n        title = \"{Optical Rebrightening of Extragalactic Transients from the Zwicky Transient Facility}\",\n      journal = {\\apjl},\n     keywords = {2109, Astrophysics - High Energy Astrophysical Phenomena, Astrophysics - Solar and Stellar Astrophysics},\n         year = 2022,\n        month = feb,\n       volume = {926},\n       number = {2},\n          eid = {L11},\n        pages = {L11},\n          doi = {10.3847/2041-8213/ac4e99},\narchivePrefix = {arXiv},\n       eprint = {2201.08936},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://scixplorer.org/abs/2022ApJ...926L..11S},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+    },
+    {
+      "name": "Mummery+2024",
+      "url": "https://doi.org/10.1093/mnras/stad3001",
+      "title": "Fundamental scaling relationships revealed in the optical light curves of tidal disruption events",
+      "source": "Rusty-Harpoon@Zcode(A)",
+      "bibtex": "@ARTICLE{2024MNRAS.527.2452M,\n       author = {{Mummery}, Andrew and {van Velzen}, Sjoert and {Nathan}, Edward and {Ingram}, Adam and {Hammerstein}, Erica and {Fraser-Taliente}, Ludovic and {Balbus}, Steven},\n        title = \"{Fundamental scaling relationships revealed in the optical light curves of tidal disruption events}\",\n      journal = {\\mnras},\n     keywords = {accretion, accretion discs, black hole physics, transients: tidal disruption events, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2024,\n        month = jan,\n       volume = {527},\n       number = {2},\n        pages = {2452-2489},\n          doi = {10.1093/mnras/stad3001},\narchivePrefix = {arXiv},\n       eprint = {2308.08255},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://scixplorer.org/abs/2024MNRAS.527.2452M},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+    },
+    {
+      "name": "Langis+2026b",
+      "url": "https://doi.org/10.1051/0004-6361/202556514",
+      "title": "Probing the statistical correlation of optical tidal disruption events with high-energy neutrinos",
+      "source": "Rusty-Harpoon@Zcode(A)",
+      "bibtex": "@ARTICLE{2026A&A...709A..28L,\n       author = {{Langis}, D.~A. and {Liodakis}, I. and {Koljonen}, K.~I.~I. and {Kouch}, P.~M.},\n        title = \"{Probing the statistical correlation of optical tidal disruption events with high-energy neutrinos}\",\n      journal = {\\aap},\n     keywords = {accretion, accretion disks, black hole physics, neutrinos, High Energy Astrophysical Phenomena},\n         year = 2026,\n        month = apr,\n       volume = {709},\n          eid = {A28},\n        pages = {A28},\n          doi = {10.1051/0004-6361/202556514},\narchivePrefix = {arXiv},\n       eprint = {2603.20378},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://scixplorer.org/abs/2026A&A...709A..28L},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
+    },
+    {
+      "name": "Arcavi+2026",
+      "url": "https://doi.org/10.48550/arXiv.2609.33809",
+      "title": "Observations of Repeating Tidal Disruption Events",
+      "source": "Rusty-Harpoon@Zcode(A)",
+      "bibtex": "@ARTICLE{2026arXiv260933809A,\n       author = {{Arcavi}, Iair and {Wevers}, Thomas},\n        title = \"{Observations of Repeating Tidal Disruption Events}\",\n      journal = {arXiv e-prints},\n     keywords = {High Energy Astrophysical Phenomena, Cosmology and Nongalactic Astrophysics},\n         year = 2026,\n        month = sep,\n          eid = {arXiv:2609.33809},\n        pages = {arXiv:2609.33809},\n          doi = {10.48550/arXiv.2609.33809},\narchivePrefix = {arXiv},\n       eprint = {2609.33809},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://scixplorer.org/abs/2026arXiv260933809A},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}"
     }
   ],
-  "host_galaxy": null
+  "host_galaxy": {
+    "ra": 238.7581288,
+    "dec": 16.3045292,
+    "redshift": 0.338,
+    "redshift_type": "spec-host",
+    "photometry": [
+      {
+        "band": "u",
+        "mag": 22.84,
+        "mag_err": 0.89,
+        "mag_sys": "AB",
+        "source": "Yao+2023 (Table 9, SDSS/u, LAMBDAR)"
+      },
+      {
+        "band": "g",
+        "mag": 21.07,
+        "mag_err": 0.11,
+        "mag_sys": "AB",
+        "source": "Yao+2023 (Table 9, SDSS/g, LAMBDAR)"
+      },
+      {
+        "band": "r",
+        "mag": 19.71,
+        "mag_err": 0.07,
+        "mag_sys": "AB",
+        "source": "Yao+2023 (Table 9, SDSS/r, LAMBDAR)"
+      },
+      {
+        "band": "i",
+        "mag": 19.09,
+        "mag_err": 0.08,
+        "mag_sys": "AB",
+        "source": "Yao+2023 (Table 9, SDSS/i, LAMBDAR)"
+      },
+      {
+        "band": "z",
+        "mag": 18.66,
+        "mag_err": 0.17,
+        "mag_sys": "AB",
+        "source": "Yao+2023 (Table 9, SDSS/z, LAMBDAR)"
+      },
+      {
+        "band": "wise-w1",
+        "mag": 18.18,
+        "mag_err": 0.14,
+        "mag_sys": "AB",
+        "source": "Yao+2023 (Table 9, WISE/W1, LAMBDAR)"
+      },
+      {
+        "band": "wise-w2",
+        "mag": 18.65,
+        "mag_err": 0.16,
+        "mag_sys": "AB",
+        "source": "Yao+2023 (Table 9, WISE/W2, LAMBDAR)"
+      },
+      {
+        "band": "r",
+        "mag": 19.84,
+        "mag_err": 0.13,
+        "mag_sys": "AB",
+        "source": "Yao+2023 (Table 10, PS1/r, LAMBDAR)"
+      },
+      {
+        "band": "i",
+        "mag": 19.17,
+        "mag_err": 0.07,
+        "mag_sys": "AB",
+        "source": "Yao+2023 (Table 10, PS1/i, LAMBDAR)"
+      },
+      {
+        "band": "z",
+        "mag": 18.89,
+        "mag_err": 0.07,
+        "mag_sys": "AB",
+        "source": "Yao+2023 (Table 10, PS1/z, LAMBDAR)"
+      },
+      {
+        "band": "y",
+        "mag": 18.69,
+        "mag_err": 0.24,
+        "mag_sys": "AB",
+        "source": "Yao+2023 (Table 10, PS1/y, LAMBDAR)"
+      },
+      {
+        "band": "J",
+        "mag": 18.32,
+        "mag_err": 0.17,
+        "mag_sys": "AB",
+        "source": "Yao+2023 (Table 10, 2MASS/J, LAMBDAR)"
+      },
+      {
+        "band": "H",
+        "mag": 18.01,
+        "mag_err": 0.21,
+        "mag_sys": "AB",
+        "source": "Yao+2023 (Table 10, 2MASS/H, LAMBDAR)"
+      },
+      {
+        "band": "Ks",
+        "mag": 17.67,
+        "mag_err": 0.15,
+        "mag_sys": "AB",
+        "source": "Yao+2023 (Table 10, 2MASS/Ks, LAMBDAR)"
+      }
+    ],
+    "comment": "确定核区宿主星系 SDSS J155501.93+161816.2（TNS 发现报告 #92522 及 TDECat 目录行 Host name；瞬变位 238.7581288/+16.3045292〔Yao+2023 表 3 ID 21〕即宿主核区，距 SDSS DR17 mode=2 延展星系 objid=1237667968574882533〔238.7580808/+16.3045121，u=22.835±0.679/g=21.472±0.074/r=19.678±0.024/i=19.106±0.022/z=18.684±0.052 AB〕0.177″、距 Legacy Survey DR10 brick 2386p162 objid 5794 〔type=DEV 早型星系，238.7580974/+16.3045109，Gaia DR3 ref_id=1193397830458721024，g=21.149±0.014/r=19.569±0.007/z=18.733±0.007/W1=18.335±0.014/W2=18.751±0.040 AB〕0.127″、距 IRSA AllWISE J155501.99+161817.5〔238.7583127/+16.3048711，W1=15.432±0.041/W2=15.208±0.087 Vega，ph_qual=AAUU〕1.385″）。Yao+2023 表 5（ID 21，Prospector 延迟指数 SFH＋Calzetti 尘埃）：logMgal=11.03(+0.15/−0.19)、u−r0=2.21(+0.08/−0.09)、tauSFR=0.56(+0.98/−0.40) Gyr、tage=7.21(+3.58/−3.71) Gyr、logZ=−1.20(+0.83/−0.50)、E(B−V)h=0.21(+0.07/−0.09)、logMBH(MBH–σ* 关系)=8.23±0.40（Yao+2023 33 源样本中最大黑洞质量）、σ*=174.47±25.30 km/s（表 8 Keck II/ESI 2022-03-07.6，2400 s，S/N=9.1，r_extract=6.0 px）、r1/2=1.1″、zmax,h=0.70。manyTDE v0.7（Mummery+2024 数据发布）Prospector 宿主拟合同位互证（logM=11.005(+0.084/−0.081)、logZsol=−0.241(+0.318/−0.254)、E(B−V) Galactic=0.0259 SFD98）。宿主档案多波段测光（host_galaxy.photometry）：Yao+2023 表 9/10 ID 21 全部 14 波段（SDSS ugriz＋WISE W1/W2＋PS1 rizy＋2MASS J/H/Ks）LAMBDAR 口径（Wright+2016，Schulze+2021 管线），原文为观测值未做银河系消光改正（附录 C 图 22 灰点=observed、黑点=银消改正，表 9/10 即灰点口径）；mag_system=AB（Yao+2023 §1 原文 Optical magnitudes are reported in the AB system；WISE/2MASS 按全文 AB 声明与 Schulze+2021 管线惯例推定，且与 LS DR10 W1/W2 AB 值 18.34/18.75 一致）；SDSS 与 PS1 同色双值系不同巡天孔径测光各自保留。z=0.338 spec-host（Keck II/ESI 晚期宿主恒星吸收线测定）；TNS 发现报告 #92522 所载 Host redshift=0.353 经查 SDSS DR17 PhotoObjAll/SpecObjAll/Photoz 均无该源光谱或测光红移条目，系上游自动关联误值不采信。",
+    "source": "Yao+2023（ApJL 955 L6，IOP VoR 表 5/8/9/10 ID 21）｜TNS #92522｜SDSS DR17｜Legacy Survey DR10｜IRSA AllWISE｜manyTDE v0.7 交叉核验（2027-01-02）"
+  }
 }
