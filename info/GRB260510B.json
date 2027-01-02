@@ -1,28 +1,40 @@
 {
   "transient_id": "GRB260510B",
-  "alias": [],
-  "ra": 173.2168,
-  "dec": -34.5756,
-  "T0": "2026-05-10T12:23:54Z",
-  "T0_ref": null,
+  "alias": [
+    "GRB 260510B",
+    "sb26051001"
+  ],
+  "ra": 173.2323,
+  "dec": -34.5399,
+  "T0": "2026-05-10T12:19:20Z",
+  "T0_ref": "GCN 44515（SVOM/ECLAIRs 官方触发通告：At 2026-05-10T12:19:20 UTC (T0), SVOM/ECLAIRs triggered and located the gamma-ray burst GRB 260510B，SVOM burst-id sb26051001）；GCN 44518/44522/44524/44528/44550/44566 全部同锚互证（GCN 44528 明示 VT 起点 12:23:54 UTC 为触发后 274 s、GCN 44515 CRT 最佳信噪比 10.20 s 窗始于 12:19:15 UTC、GCN 44524 Fermi/GBM 亚阈值定向搜索 MET 800108363.27 s = 12:19:18.27 UTC、GCN 44550 精化时间平均谱 T0−4.87 至 T0+7.16 s、GCN 44566 EP-FXT 起点 13:15:11 UTC 约 55 min）；仓内 external/（19 目录）及在线均无 SVOM 亚秒目录快照（mpe_greiner trigger_time=null，Swift/Konus/LAT 均无探测，GBM 仅亚阈值定向搜索无在轨触发），按①级触发仪器官方通告整秒照录；bot 原 T0=2026-05-10T12:23:54Z 实为 SVOM/VT 后随观测起点（晚 274 s，Issue #84 家族），已修正",
   "T0_offset": null,
   "T0_offset_ref": null,
-  "Trigger_Instrument": "SVOM",
+  "Trigger_Instrument": "SVOM/ECLAIRs",
   "redshift": null,
-  "tag": [],
-  "pos_error": null,
-  "pos_ref": null,
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 10.0,
+  "pos_ref": "GCN 44566（EP-FXT 后随观测发现未编目衰减 X 射线对应体：R.A., Dec. = 173.2323, -34.5399，约 10 arcsec 半径，90% C.L. 统计与系统误差合并）",
   "redshift_type": null,
   "redshift_ref": null,
-  "comment": null,
-  "sub_tag": [],
+  "comment": "【身份、仪器规范化与别名】SVOM/ECLAIRs 于 2026-05-10T12:19:20 UTC 触发的长暴 GRB 260510B（SVOM burst-id sb26051001，GCN 44515；SVOM/GRM 同步探测显著度 7.40）；原 Trigger_Instrument=SVOM 按 GCN 44515 实证及库内 SVOM 源惯例规范化为 SVOM/ECLAIRs。别名证据（rule 15 裸名入 alias）：GRB 260510B ← GCN 44515/44518/44522/44524/44528/44550/44566 标题/正文及 eventId 原文用名、external/mpe_greiner name 字段原文用名；sb26051001 ← GCN 44515/44522/44528/44550/44566 原文用名（SVOM burst-id sb26051001 / SVOM/sb26051001）；另 GCN 44528 正文无空格写法 GRB260510B 与 transient_id 同形，不重复写入 alias。无 Fermi/GBM 在轨触发号（GCN 44524 明确无 onboard trigger，不伪造 bn/GRB 伪形别名）且无 EP 独立触发编号（EP-FXT 仅为后随观测，GCN 44566）。【T0 改锚与时间互证】bot 原 T0=2026-05-10T12:23:54Z（原 t0_basis=meta_trigger、原 t0_note=「t0 为 meta trigger-time（真实触发时刻）」失真）与 GCN 44528 中 SVOM/VT 自动后随观测起点 2026-05-10T12:23:54 UTC（274 seconds post trigger）逐秒吻合，属 Issue #84 家族（后随望远镜观测起点误作触发，晚 +274 s）。现改锚 SVOM/ECLAIRs 官方触发时刻 T0=2026-05-10T12:19:20Z（GCN 44515，δ=−274 s），7 篇通告全部互证：CRT 最佳信噪比 10.20 s 窗起 12:19:15 UTC（T0−5.0 s，GCN 44515）；LCO 起点 12:33:06 UT（T0+826 s=13.77 min，原文 about 14 min，GCN 44518）；GOTO 12:23:17 UT（T0+237 s=3.95 min，原文 t0 +4 min）与 13:30:27 UT（T0+4267 s=1.185 h，原文 t0 +1.19h，GCN 44522）；Fermi/GBM 亚阈值 Targeted Search MET 800108363.27 s 扣 5 闰秒换算为 2026-05-10T12:19:18.27 UTC（T0−1.73 s，距 CRT 12:19:15 为 +3.27 s，8 s 窗口，GCN 44524）；SVOM/VT 起点 12:23:54 UT（T0+274 s，GCN 44528）；ECLAIRs 逐光子精化时间平均谱窗 T0−4.87 至 T0+7.16 s（窗宽 12.03 s≈T90=12.05 s，属标准 T90 能谱提取区间、非爆发前兆，不设 T0_offset，GCN 44550）；EP-FXT 起点 13:15:11 UTC（T0+3351 s=55.85 min，原文 approximately 55 minutes，GCN 44566）。extra_data.t0_basis 由 meta_trigger 改为 gcn_trigger 并同步更新 t0_note（旧值留存于 t0_note）。【同日及邻日异源四证划界（rule 20）】① 同日 GRB 260510A（Fermi/GBM bn260510115 / trigger 800073984.34868，T0=02:46:19.349Z，RA=0.51°, Dec=−41.9°，GCN 44508/44511/44519/44569，库内未立源）：距本源 ECLAIRs/FXT 位角距 103.23°/103.27°，时差 −34380.651 s（−9.55 h），0 互引，独立异源；② 同日 GRB 260510C（SVOM/ECLAIRs sb26051004 + Fermi/GBM bn260510718 + MAXI/GSC + EP-FXT，T0=17:13:44Z，ECLAIRs 157.9595°, +2.8711°，SVOM/COLIBRÍ（FM-GFT）光学对应体 157.9394°, +2.83763°〔GCN 44530，0.5″〕，EP-FXT 157.9391°, +2.837°〔GCN 44541，10″〕，GCN 44520 等 13 篇，库内已审）：距本源角距 40.10°（ECLAIRs）/40.05°（光学/FXT），时差 +17664 s（+4.91 h），SVOM 触发号与 GBM 触发均异、0 互引，独立异源；③ 同日 GRB 260510D（Fermi/GBM bn260510860 + Glowbug，T0=20:38:08.771Z，RA=3.0°, Dec=+37.44°，短暴 T90=0.128 s，GCN 44523/44581；其中 Dec=+37.44° 与 T90=0.128 s 取自 external/fermi_gbm 目录 bn260510860 行，GCN 44523 原文 Dec=37.4、无 T90，Glowbug GCN 44581 报 0.13 s）：角距 171.59°，时差 +29928.771 s（+8.31 h），0 互引，独立异源；④ 邻日 UT 事件 EP260509a（EP/WXT 事件起点 2026-05-09T13:44:02Z，RA=239.4813°, Dec=−18.4328°，GCN 44517；EP-FXT 后随 2026-05-10T10:15:44 GCN 44539；另 GCN 44546 LCO r 观测起点 2026-05-10T08:04:39Z 非事件时刻）：角距 60.41°（ECLAIRs）/60.39°（FXT），时差 −81318 s（−22.59 h），0 互引，独立异源；⑤ 同日缺失编号 sb26051002/sb26051003 与 EP260510* 在仓内 gcn/archive、GCN 官网及 SciX 均 0 命中。【定位改判与并列备查】本源无光学/NIR/射电对应体探测，无 SVOM/MXT 定位通告，Swift/XRT 未观测（仓内 swift_xrt_live/swift_bat/swift_grb 及在线 UKSSDC 实时库与 SVOM 页均 0 命中）。按 §3.1 定位优先级（X 射线对应体精化位 > 触发仪器地面位），改采 GCN 44566 EP-FXT 未编目衰减 X 射线对应体位 ra=173.2323°, dec=−34.5399°（J2000，11h32m55.75s −34d32m23.64s），pos_error=10.0 arcsec、pos_error_confidence=90（原文 about 10 arcsec, radius, 90% C.L. statistical and systematic）、pos_ref=GCN 44566。旧值备查：bot 原坐标 173.2168°, −34.5756°（11h32m52.04s −34d34m32.07s）即 GCN 44515 SVOM/ECLAIRs 地面最佳告警位（90% C.L. 半径 8.18 arcmin = 490.8″，含 2′ 系统差平方合并），距新 EP-FXT 位 实算角距 136.49″（2.27′），完全位于 ECLAIRs 90% 误差圆内；external/mpe_greiner 截断位 173.216667°, −34.566667°（11h32m52s −34°34′，误差 8.2′）距 ECLAIRs 位 32.16″。【分类、红移与物理量备查】tag 补 grb；sub_tag 补 lgrb（GCN 44550 SVOM/ECLAIRs 逐光子精化分析测得 4–120 keV T90=12.05 −3.49/+2.22 s，68% C.L.，>2 s）。红移与宿主：全部 7 篇通告与检索均无红移及宿主测量，保持 null。瞬时与后随物理量备查（§3.9，均不入 lc）：ECLAIRs CRT 最佳告警 SNR=9.71（8–50 keV，10.20 s 窗起 12:19:15 UTC，GCN 44515）；SVOM/GRM 显著度 7.40（GCN 44515）；ECLAIRs 时间平均谱（T0−4.87 至 T0+7.16 s，5–120 keV，68% C.L.）最佳幂律光子指数 −1.43±0.12（原文记 −1.43 +/- 0.12），4–120 keV fluence=(4.604±0.481)e-7 erg/cm^2、photon flux=0.93±0.09 ph/cm^2/s（GCN 44550）；Fermi/GBM 亚阈值定向搜索（8 s 窗、normal Band 模板、FAR=1.1e-4 Hz、与 ECLAIRs 空间成协概率 98.6%，GCN 44524）；EP-FXT 0.5–10 keV 平均吸收幂律光子指数 2.24（−0.56/+0.60，固定银心 NH）、去吸收积分流量 1.17（−0.3/+1.7）e-12 erg/s/cm^2（起 13:15:11 UT，总曝 6.1 ks，GCN 44566；积分 X 射线流量按契约不入 lc）。【lc 行级修订与宽场限量不入库留证】原 lc 4 数据行（CSV 共 5 行、纯 CRLF，无 keV X 射线行）全部回原文逐行复核：GCN 44518（LCO 1m/Sinistro z>20.0、r>20.7 AB，DESI DR10 定标，原文明确 not corrected for Galactic extinction → Gext_corr=n）与 GCN 44528（SVOM/VT VT-B>23.0、VT-R>23.0 AB，Legacy Survey 比对，原文明确 not corrected for Galactic extinction → Gext_corr=n）数值与星等系统均无误，本次按真 T0=12:19:20Z 重锚至各通告明示 mid-time（19 min=1140.0 s、23.3 min=1398.0 s×2、1.9 hr=6840.0 s），补全半总曝光 time_err（300.0/1125.0/1125.0/200.0 s），mjd 全部按 T0+time 归一至恰 7 位小数并补行注与署名。未入库宽视场误差盒限量（rule 7b，2026-12-20 维护者裁定 1f6f7da7+94e83ea0）：GCN 44522 GOTO 2 条历元上限（2026-05-10 12:23:17 UT [t0+4 min] L>20.3 AB、13:30:27 UT [t0+1.19h] L>20.5 AB，5-sigma localised limit，覆盖 8.18′ ECLAIRs 全误差区、未给曝光时长且非已确认对应体单源位置测量）按 2026-12-20 裁定口径不入 lc（2 条）、不入 audit/unverified.tsv，留证于此。【测光与文献检索留证（2027-01-02）】① 仓内 gcn/archive（46,198 篇 JSON，编号 −4..46319 含 18448.5/18453.5，止 2026-11-18 GCN 46319）：正则 260510\\s*b 命中 7 篇（44515/44518/44522/44524/44528/44550/44566，其中 2 篇含可入库光学上限：44518/44528；44522 为宽场误差盒上限按 rule 7b 不入库），sb26051001 命中 5 篇（子集），260510 共 26 篇（余 19 篇为同日异源 260510A 4 篇、260510C 13 篇、260510D 2 篇），EP260510 0 篇；② 仓内 external/（19 子目录=17 个 normalized.jsonl + grbsn_webtool + swift_xrt_live）：external/rssgrbag（normalized.jsonl 304 行止 2011-04-28、lightcurve.jsonl 140 行/74 源止 2010-09-06）0 命中；external/grbsn_webtool/SourceData（62 子目录含 GoodXRTData〔33 txt〕=61 独立源 + README 共 63 项、791 文件）0 命中；external/fermi_gbm（4,345 行，止 2026-07-18T21:48:45.712Z）同日 3 条全为异源（bn260510115/718/860）；external/mpe_greiner（2,948 行，止 2026-05-27）命中 1 条本源元数据行（无测光）；external/swift_xrt_live（1,730 行=1,727 数据行含 1,725 GRB 行/1,721 唯一名 + 2 非 GRB 行，止 GRB 260127A）0 命中；其余 14 个 normalized.jsonl 目录（swift_bat/swiftgrbba/swift_grb/uvot_grb/konus_wind/fermi_lat/guidorzi2025/minaev2020/liang2023/wang2022/batse/saxgrbmgrb/agile_mcal/heasarc_grbcat）均 0 命中；③ 外部在线实查（2027-01-02）：GCN 官网（最新至 GCN 46652）query=\"260510B\"/260510B/\"GRB 260510B\" 各 7 篇、\"GRB260510B\" 1 篇（44528）、\"sb26051001\" 5 篇、\"GCN 44515\" 6 篇、\"173.2323\" 1 篇（44566）、\"EP260510\"/\"EP 260510\" 0 篇，事件页 grb-260510b 恰列同批 7 篇且在线 JSON 与仓内逐字段一致（键集与字段值全同，仅 JSON 键序不同，无新增）；SciX 官方 API（api.scixplorer.org HTTP 200）与 legacy ADS API（api.adsabs.harvard.edu HTTP 200）元数据+全文+ATel+引文域：\"260510B\"/260510B/full:\"260510B\" 各 7 篇、\"GRB260510B\" 1 篇、\"sb26051001\"/full:\"sb26051001\" 各 5 篇、full:\"173.2323\" 天体物理 1 篇（44566）、full:\"EP260510\" OR full:\"EP 260510\" 0 篇、bibstem:ATel 0 篇、-bibstem:GCN 各式 0 篇、7 篇联合 citations() 0 篇→ 确认 0 篇研究论文、articles=[]；arXiv API 各式 totalResults=0；UKSSDC Swift 官网实时 xrt_live_cat（止 GRB 261017A）、xrt_positions、xrt_curves、burst_analyser、SVOM/（32 源止 GRB 260204A）、EP/ 均 0 命中；TNS 匿名访问 HTTP 403、VizieR 主站 404 且镜像/TAP 25 s 超时，已按 §3.10 登记 audit/unverified.tsv（source_id=*、pr=2843、status=search-limited，不据此断言无 TNS/VizieR 条目，全部通告无 AT/SN 命名）。结论：本源可用光学测光共 4 行（全部已在库并逐行校正），本 PR 补录 0 行。",
+  "sub_tag": [
+    "lgrb"
+  ],
   "pos_error_unit": "arcsec",
-  "pos_error_confidence": null,
+  "pos_error_confidence": "90",
   "extra_data": {
     "bot_created": true,
     "src": "gcn_llm_extract",
-    "t0_basis": "meta_trigger",
-    "t0_note": "t0 为 meta trigger-time（真实触发时刻）"
+    "t0_basis": "gcn_trigger",
+    "t0_note": "2027-01-02 审核改锚：bot 原值 2026-05-10T12:23:54Z（原 t0_note「t0 为 meta trigger-time（真实触发时刻）」失真）实为 GCN 44528 SVOM/VT 自动后随观测起点（晚于触发 274 s），属 Issue #84 家族（后随望远镜观测起点误作触发）；现改锚 SVOM/ECLAIRs 官方触发时刻 2026-05-10T12:19:20Z（GCN 44515），δ=−274 s，详见 comment 与 T0_ref",
+    "audit": {
+      "status": "reviewed",
+      "auditor": "Rusty-Harpoon@Zcode(A)",
+      "date": "2027-01-02"
+    }
   },
   "articles": [],
   "host_galaxy": null
