@@ -1,10 +1,13 @@
 {
   "transient_id": "GRB141031B",
-  "alias": [],
-  "ra": 356.883,
-  "dec": 41.355,
-  "T0": "2014-10-31T14:56:45Z",
-  "T0_ref": null,
+  "alias": [
+    "GRB 141031B",
+    "BAT 617149"
+  ],
+  "ra": 356.90487,
+  "dec": 41.35227,
+  "T0": "2014-10-31T14:56:45.065320Z",
+  "T0_ref": "external/swift_bat trigger_time=2014-10-31T14:56:45.065320Z（Swift/BAT trigger 617149；仓内快照 2026-07-21）；GCN 16998 通告整秒值 14:56:45 UT 备查（亚秒差 δ=+0.065320 s<1 s、直接改进 T0 不写 T0_offset）",
   "T0_offset": null,
   "T0_offset_ref": null,
   "Trigger_Instrument": "Swift/BAT",
@@ -12,15 +15,38 @@
   "tag": [
     "grb"
   ],
-  "pos_error": 1.9,
-  "pos_ref": "GCN 17009",
+  "pos_error": 2.4,
+  "pos_ref": "UKSSDC Swift-XRT enhanced position（trigger 00617149；external/swift_xrt_live 快照 2026-07-21 给 ra=356.90487 dec=41.35227 err90=2.4″；2027-01-02 在线 xrt_positions 复核一致）",
   "redshift_type": null,
   "redshift_ref": null,
-  "comment": "由 UKSSDC Burst Analyser XRT 光变导入新建 (Evans+2007,2009)",
-  "sub_tag": [],
+  "comment": "身份：Swift/BAT 触发 GRB 141031B（trigger=617149、GCN 16998 整秒 14:56:45 UT）；同日 GRB 141031A 为另一 Swift 触发（trigger 617110、T0 07:18:26.698680Z、ra=128.61 dec=-59.17），与 B 坐标相距 >100°，external/swift_bat 与 fermi_gbm 目录逐对对表无混入（四证：时差 7.6 hr、角距 >100°、台址几何、GCN 通告互引各归各触发）。T0：原库整秒 14:56:45（swiftgrbba 目录 trigger_time=14:56:45.000 亦整秒截断）改为触发仪器目录 external/swift_bat trigger_time=2014-10-31T14:56:45.065320Z、δ=+0.065320 s<1 s 直接改进 T0（GCN 通告无亚秒）；全表 mjd 按 T0+time 重排恰 7 位小数：BA 7 行（time 本以 BAT 触发为纪元）保 time 重算 mjd、source 恒空，GCN 光学行保原文绝对 UT、time=UT−新T0。定位：原库 ra=356.883 dec=41.355（pos_ref 误标 GCN 17009）实为 BAT 地面位（GCN 17011、2.2′、90% containment）；升级为 UKSSDC XRT enhanced 终位 ra=356.90487 dec=41.35227、2.4″/90%（external/swift_xrt_live 快照 2026-07-21、2027-01-02 在线复核一致；GCN 17009 早期增强位 356.90499 +41.35253〔1.9″/90%、712 s PC 数据〕备查）。无任何光学/NIR/射电对应体探测、全部 GCN 跟随结果为上限 → 无红移无宿主（swift_xrt_live Redshift 列 N/A）。分类：sub_tag=lgrb（external/swift_bat 目录 t90=15.624±2.554846 s〔15-350 keV〕；GCN 17011 T90=16.0±3.6 s〔15-350 keV〕；均远大于 2 s）。alias 证据：「GRB 141031B」← GCN 16998 标题/正文用名；「BAT 617149」← external/swift_bat name_alt（GCN 16998 原文 trigger=617149）。检索留证（2027-01-02）：gcn/archive 全文 grep『141031B』命中 14 篇（16998/16999/17000/17006/17007/17009/17011/17012/17013/17014/17015/17017/17018/17029）全读；SciX 元数据 q=「GRB 141031B」命中 14 篇全为 GCN、q=「GRB141031B」命中 0 篇、body 全文「141031B」命中 1 篇（Ershova+2020 ARep 64,126 MASTER 130 源样本：结论段 130 源枚举与 Table 20〔MASTER 观测日志〕各含本源一行；Table 20 行内容为 GCN 16999 宽场误差盒限量〔Tunka 16.0 / Kislovodsk 15.5〕转引，按 2026-12-20 裁定不入 lc，无漏收）；SciX citations 十四篇 GCN bibcode 仅 GCN 17011 命中 1 篇（Wang+2020 ApJ 893,77 六千源参数汇编：Table 1 机读表实取含 141031B 行〔trigger 617149、T90=16.0 s〕）；两篇均为纯文献转引汇编/样本列表、无 GCN/目录检索拿不到的新测光 → 仅登记 articles、不开线索卡（§3.11.7）。本 PR 新增 10 行（GCN 17014 Bassano V>18 与 GCN 17017 UVOT 9 行上限）；GCN 16998 FC 行 discard=y（被 GCN 17017 white_FC>21.0 同曝光精测取代）；GCN 17029 R21.5 行 discard=y（与 GCN 17007 首图重复转引）；lc 21→31 行（XRT 10keV 7 行仅 mjd 平移、source 恒空）。MASTER（GCN 16999：Tunka 5σ UL~16.0、Kislovodsk ~15.5、BAT 误差盒扫描）为宽视场误差盒限量，按 2026-12-20 维护者裁定不入 lc、不入 unverified。TNS 例行通道（wis-tns.org 403 人机拦截、无 API key）按 search-limited 登记 audit/unverified.tsv（本源无光学对应体、非 AT/SN/CV 必查通道）。",
+  "sub_tag": [
+    "lgrb"
+  ],
   "pos_error_unit": "arcsec",
-  "pos_error_confidence": null,
-  "extra_data": null,
-  "articles": [],
+  "pos_error_confidence": "90",
+  "extra_data": {
+    "audit": {
+      "status": "reviewed",
+      "auditor": "Rusty-Harpoon@Zcode(A)",
+      "date": "2027-01-02"
+    }
+  },
+  "articles": [
+    {
+      "name": "Wang+2020",
+      "url": "https://doi.org/10.3847/1538-4357/ab0a86",
+      "title": "A Comprehensive Statistical Study of Gamma-Ray Bursts",
+      "bibtex": "@ARTICLE{2020ApJ...893...77W,\n       author = {{Wang}, Feifei and {Zou}, Yuan-Chuan and {Liu}, Fuxiang and {Liao}, Bin and {Liu}, Yu and {Chai}, Yating and {Xia}, Lei},\n        title = \"{A Comprehensive Statistical Study of Gamma-Ray Bursts}\",\n      journal = {\\apj},\n     keywords = {astronomical databases: miscellaneous, gamma-ray burst: general, methods: statistical, stars: statistics, Astrophysics - High Energy Astrophysical Phenomena},\n         year = 2020,\n        month = apr,\n       volume = {893},\n       number = {1},\n          eid = {77},\n        pages = {77},\n          doi = {10.3847/1538-4357/ab0a86},\narchivePrefix = {arXiv},\n       eprint = {1902.05489},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://scixplorer.org/abs/2020ApJ...893...77W},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "source": "Rusty-Harpoon@Zcode(A)"
+    },
+    {
+      "name": "Ershova+2020",
+      "url": "https://doi.org/10.1134/S1063772920020018",
+      "title": "Early Optical Observations of Gamma-Ray Bursts Compared with Their Gamma- and X-Ray Characteristics Using a MASTER Global Network of Robotic Telescopes from Lomonosov Moscow State University",
+      "bibtex": "@ARTICLE{2020ARep...64..126E,\n       author = {{Ershova}, O.~A. and {Lipunov}, V.~M. and {Gorbovskoy}, E.~S. and {Tyurina}, N.~V. and {Kornilov}, V.~G. and {Zimnukhov}, D.~S. and {Gabovich}, A. and {Gress}, O.~A. and {Budnev}, N.~M. and {Yurkov}, V.~V. and {Vladimirov}, V.~V. and {Kuznetsov}, A.~S. and {Balanutsa}, P.~V. and {Rebolo}, R. and {Serra-Ricart}, M. and {Buckley}, D. and {Podesta}, R. and {Levato}, H. and {Lopez}, C. and {Podesta}, F. and {Francile}, C. and {Mallamaci}, C. and {Yazev}, S.~A. and {Vlasenko}, D.~M. and {Tlatov}, A. and {Senik}, V. and {Grinshpun}, V. and {Chasovnikov}, A. and {Topolev}, V. and {Pozdnyakov}, A. and {Zhirkov}, K. and {Kuvshinov}, D. and {Balakin}, F.},\n        title = \"{Early Optical Observations of Gamma-Ray Bursts Compared with Their Gamma- and X-Ray Characteristics Using a MASTER Global Network of Robotic Telescopes from Lomonosov Moscow State University}\",\n      journal = {Astronomy Reports},\n         year = 2020,\n        month = feb,\n       volume = {64},\n       number = {2},\n        pages = {126-158},\n          doi = {10.1134/S1063772920020018},\n       adsurl = {https://scixplorer.org/abs/2020ARep...64..126E},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}",
+      "source": "Rusty-Harpoon@Zcode(A)"
+    }
+  ],
   "host_galaxy": null
 }
