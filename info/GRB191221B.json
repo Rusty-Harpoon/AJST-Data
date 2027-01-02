@@ -1,22 +1,26 @@
 {
   "transient_id": "GRB191221B",
-  "alias": [],
-  "ra": 154.833333,
-  "dec": -38.133333,
-  "T0": "2019-12-21T20:39:10.700000Z",
-  "T0_ref": null,
-  "T0_offset": null,
-  "T0_offset_ref": null,
-  "Trigger_Instrument": "Insight-HXMT",
+  "alias": [
+    "BAT 945521",
+    "MASTER OT J101919.24-380928.7",
+    "HEB191221860"
+  ],
+  "ra": 154.830104,
+  "dec": -38.157625,
+  "T0": "2019-12-21T20:39:13.151900Z",
+  "T0_ref": "Swift/BAT onboard trigger 945521: catalog trigger_time 2019-12-21T20:39:13.151900Z (MET 598653577.28; external/swift_bat snapshot + batgrbcat web report / batxrtfiles_00945521.tar.gz report.txt, fetched 2027-01-02; GCN 26534/26562 integer 20:39:13 UT consistent); multi-instrument trigger (Insight-HXMT/HE ground-search 20:39:10.70, Konus-Wind 20:39:09.647, AGILE/MCAL 20:39:11.42, CALET/CGBM 20:39:04.868, AstroSat/CZTI peak 20:39:12.0) resolved to Swift per §3.2/§3.8; UKSSDC Burst Analyser time axis keyed to this trigger (t0=598653577.28)",
+  "T0_offset": -15.28,
+  "T0_offset_ref": "Swift/BAT catalog (trigger 945521): T90=48±16 s measured from T0-15.28 s to T0+32.72 s (batgrbcat GRB191221B report + batxrtfiles_00945521.tar.gz report.txt, fetched 2027-01-02; T50 interval shares the same -15.28 s start); GCN 26562 (level-1 circular): 'The overall structure starts at ~T-10 s'; CALET/CGBM trigger 20:39:04.868 UT (GCN 26616, -8.28 s) and Konus-Wind trigger 20:39:09.647 (GCN 26576, -3.51 s) confirm real pre-trigger emission",
+  "Trigger_Instrument": "Swift/BAT",
   "redshift": 1.148,
   "tag": [
     "grb"
   ],
-  "pos_error": null,
-  "pos_ref": null,
-  "redshift_type": null,
+  "pos_error": 0.06,
+  "pos_ref": "GCN 26564 (ALMA 97.5 GHz, S/N>300): 10:19:19.225 (+/-0.005 s), -38:09:27.45 (+/-0.01 arcsec); RA axis error 0.059 arcsec (0.005 s x 15 x cos dec), quadrature with Dec 0.01 arcsec -> 0.06 arcsec; confidence level not stated by the source",
+  "redshift_type": "spec",
   "redshift_ref": "GCN 26553",
-  "comment": null,
+  "comment": "【T0/触发仪器】多仪器触发：Swift/BAT 星上触发 (trigger 945521) 2019-12-21T20:39:13.151900Z (MET 598653577.28；external/swift_bat 快照 trigger_time + batgrbcat GRB191221B 网页报告与 batxrtfiles_00945521.tar.gz 内 report.txt，2027-01-02 实取；GCN 26534 整秒 20:39:13 同值)；Insight-HXMT/HE 20:39:10.70 (trigger ID HEB191221860，GCN 26573 原文明言 'in a routine search of the data'——事后离线搜索检出，非星上实时触发，T90=8.85 s 自 T0-0.62 s 起算)；Konus-Wind 20:39:09.647 (GCN 26576)；AGILE/MCAL 20:39:11.42±0.01 s (GCN 26549；external/agile_mcal 目录 trigger_time=20:39:08Z 并录，相差 3.4 s，均非本库标准)；CALET/CGBM 20:39:04.868、光变起点 T+1.8 s (GCN 26616)；AstroSat/CZTI 最强峰 20:39:12.0 (GCN 26567)。多仪器冲突按 §3.2/§3.8 取 Swift：T0=Swift/BAT 目录亚秒值 20:39:13.151900Z (d8da5ea6 亚秒照录)。旧 T0=2019-12-21T20:39:10.700000Z 系触发仪器错取（HXMT 非触发设备，规则 11①家族）；UKSSDC Burst Analyser 804 条 X 射线行 time 轴以 BAT 触发为纪元（batxrtlc.log 't0=598653577.28'），bot 用 HXMT T0 推 mjd 使 804 行整体早 2.4519 s；Buckley+2021 补表 172 行以 CALET T0 (JD 2458839.360475) 为纪元，bot 同样错用 HXMT T0。本次：X 射线行保 time、mjd := BAT T0+time（该行 time 本就是新 T0 纪元，§3.8①）；Buckley 172 行保绝对时刻（JD 列）、time 平移 δ=-8.112 s；GCN 整秒行按通告时刻重锚。【T0_offset】-15.28 s：Swift/BAT 目录 T90=48±16 s 测量区间 T0-15.28→+32.72 s（batgrbcat 报告快照，2027-01-02；T50 区间同起于 T0-15.28 s）；GCN 26562 ①级原文 'The overall structure starts at ~T-10 s'；CALET 触发 -8.284 s、Konus 触发 -3.505 s 互证主暴前已有真实辐射，故记 T0_offset。【定位】采用 ALMA 97.5 GHz 射电对应体天测位（GCN 26564，S/N>300）：10:19:19.225±0.005 s，-38:09:27.45\"±0.01\" → RA=154.830104，Dec=-38.157625；RA 轴误差 0.005 s×15\"/s×cos(38.1576°)=0.059\"，与 Dec 轴 0.01\" 正交合成 0.06\"；来源未声明置信水平，pos_error_confidence 留空。角距逐对实算（球面公式）：Swift/UVOT GCN 26574 (154.83017,-38.15768; 0.42\" 90%): 0.27\"; MASTER OT GCN 26537/Buckley+2021 (10h19m19.24s,-38d09m28.7s): 1.26\"; Swift-XRT enhanced GCN 26540 (154.82992,-38.15759; 1.7\" 90%): 0.54\"; UKSSDC XRT catalogue final (154.83002,-38.15757; 2.0\" 90%; 2027-01-02 fetch): 0.31\"; Swift/BAT ground GCN 26562 (154.831,-38.152; 1.1' 90%): 20.41\"; SIMBAD GRB 191221B (154.829875,-38.157639): 0.65\"; BAT onboard GCN 26534 (154.832,-38.141; 3' 90%): 60.09\"; old bot value (154.833333,-38.133333; MPE Greiner coarse 10h19m20s -38d08'): 87.93\"。备查：Swift/UVOT 初位 0.42\"/90%（GCN 26574）与 ALMA 位差 0.06\"；UKSSDC XRT 终位与 GCN 26540 增强位一致（~0.1\"）。【红移】z=1.148 spec（VLT/X-shooter 吸收线，GCN 26553；Buckley+2021 FORS2 线表 FeII/MgII z=1.148 复认并录红移；intervening 系统 z=0.961 并录；Swift/UVOT 光栅初值 z=1.19（GCN 26538）被 X-shooter 精化取代）。【分类】tag=grb；sub_tag=lgrb（Swift/BAT 目录 t90_obs=48±16 s=swiftgrbba/external 值，GCN 26562 同值；Urata+2023 'typical long GRB'）。【alias】BAT 945521 ← external/swift_bat name_alt（trigger id）；MASTER OT J101919.24-380928.7 ← GCN 26537/Buckley+2021 §3 原文用名 + SIMBAD ids；HEB191221860 ← GCN 26573 原文 trigger ID（HXMT trigger-id alias 先例 GRB180925A HEB180925609 等）。【宿主】不建 host_galaxy：Buckley+2021 MeerKAT 1.28 GHz 于 30 d 与 444 d 在余辉位检出 69±12 与 47±11 μJy/beam（4.0σ/3.6σ），作者判断 444 d 流量 'stems mostly or completely from the host galaxy'（SFR~53 M⊙/yr）——此为候选宿主证据（射电持续源，束 6.91\"×4.44\"），无独立宿主天测位/光学测光/宿主谱红移；SIMBAD 60\" 锥搜无宿主星系条目。两历元 MeerKAT 测光已入 lc（Buckley2021 行）。【银消检索依据】lc 全行 Gext_corr 逐行有据：Buckley 172 行=n（全文检索无银消改正声明；W 星等经 Gaia DR2 G（Vega）定标）；GCN 光学行=n（GCN 26551/26552/26560/26561/26565 原文均明示未做银消改正；GCN 26553/26566/26574 同段明示 AB 或未改正；MASTER 各通告无改正声明）；Zhu+2024 85 行=y（Table B1 明示 AB 且做 E(B-V)=0.067 银消改正，comment 留证）；Chen+2024 2 行 I=n（Table 1 note b 明示未做银消改正）；ALMA/MeerKAT 射电行=n（物理上不适用）。bot 原派生消光列（193 行）已全部清空待后端重算。【测光检索留证 2027-01-02】① 仓内 gcn/archive 46,198 篇 python 正则扫描 (191221B|945521|bn191221861|191221\\.86|191221861) → 24 篇命中并逐篇通读；'191221(?!B)' 另 2 篇 = GRB 191221A（GCN 26532/26533，另源勿混，Fermi GBM 19:14:28.844Z）；② gcn.nasa.gov circulars?query=\"191221B\" → totalItems=24，与仓内集合一致（无更晚通告）；③ SciX api.scixplorer.org/v1（Bearer 实跑 200）：元数据 \"191221B\" 28 命中 = 24 GCN + 4 研究文献（Buckley/Urata/Zhu/Chen）；full:\"191221B\" -bibstem:GCN 29 命中，逐篇筛查后数据型 5 篇（Buckley/Urata/Zhu/Chen/Laskar2026）已实读入库，其余 24 篇为样本/模型/引用型（Greiner+2024 GROND 样本无本源 GROND 数据〔arXiv:2410.14441 实读，仅引 Zhu+2024 对比 plateau〕、Gupta+2026、Li+2026 ApJ 998,298 样本表行、Ghosh+2026、Mao+2021、Urata+2026 PASJ、Romanov 2022、Kuwata+2024、Qu+2025、Hasan+2024、Jordana-Mitjans+2021、Pedreira 2022/2023/2024、Medina2023、Brivio2022、Betancourt2025、Li J-D 2025、Barbosa Martins 2026、Mukazhanov 2026×2、Amelino-Camelia 2026、Abbott+2022 GW-GRB 检索样本等，均无本源测光表）；④ external/：swift_bat/swiftgrbba/agile_mcal/mpe_greiner/guidorzi2025/swift_xrt_live 有本源条目（konus_wind 快照止 2018-11-10、fermi_gbm 仅 191221A、rssgrbag lightcurve.jsonl 140 行 0 命中、grbsn_webtool SourceData 无本源）；⑤ TNS 403 → audit/unverified.tsv search-limited；⑥ Swift/UVOT 官方地面产品（swift.gsfc.nasa.gov/uvot_tdrss/945521 uproduct_lc.txt，2027-01-02 实取；30 binned 历元 7 滤光片）与 Zhu+2024 Table B1 72 行 UVOT 同源（Zhu 论文版优先入库），GCN 26574 六行被发表版取代置 discard=y。【lc 处置】原 1007 行（804 X 射线 + 203 光学）→ 1109 行。804 行 10keV X 射线行：与 UKSSDC batxrtfiles_00945521.tar.gz（2027-01-02 实取）xrt_flux_wt_DENSITY.qdp (714) + xrt_flux_pc_DENSITY_incbad.qdp (90) 逐行程序化对账 804/804 全中（全部 804 行相对差 ≤1e-6、0 行差异；xrt_flux_pc_DENSITY.qdp 含 88 行，其中 2 行不在 incbad、incbad 另 4 行不在 pc；10 个 WTSLEW bin 按 X 射线行不新增契约未入库）；仅重算 7 位小数 mjd=BAT T0+time，行数行序不变、其余 23 列逐字节不动、X 射线 804 行 source 恒空。全部 305 行非 X 射线修改/新增行（194 既有修改行 + 111 新增行）均按 §3.3 署 source=Rusty-Harpoon@Zcode(A)。光学 203 行：172 行 Dainotti 转引行回改初源 Buckley2021 并逐值对 Buckley+2021 Suppl. Table S1（arXiv:2009.14081 LaTeX 源）172/172 全中（time 平移保绝对时刻、time_err=半曝 2.5/90 s、bot 台址错标 20 行 OAFA→MASTER-SAAO 修正、仪器规范 VWF-2/Apogee-ALTA-U16M→VWFC/MASTER-II、派生列清空）；GCN 26574 六行→GCN26574+discard=y（被 Zhu/Chen 发表版取代）；GCN 26536 四行→discard=y（同曝 Buckley 定标值 14.70-15.04 取代）；GCN 26537 行值 14.0→14.4 笔误修正+discard=y（同曝 Buckley 14.70 取代）；GCN 26555 行 upperlimit y→n（原文为探测）band R→G；GCN 26553 行 t=34444.3→34441.73（Dec 22.2592 UT 实算）+ 台址补全；GCN 26551 行→ref GCN26552（更正版）+ 系列中点锚；GCN 26560 行 t 补窗口中点 15076.85/半窗 1230 s（R 行 discard=y：Zhu+2024 同 stack 16.27±0.01 AB 取代；I 行保留）；GCN 26561 行 t 19849.3→68940.0（'19 hours'+半曝实算）；GCN 26565 四行起点锚→起点+半曝中点；GCN 26566 行起点→中点；删 9 行 bot 双源重复（Dainotti 转引 GCN 26560/26551/26553/26565/26561 的 L846/847/938/980/982/984/986/925/993，其中 GCN 26553 转引行将 acq 图 17.13 错配光谱中点 t=35434.8，差 993 s）；新增 111 行：Zhu+2024 Table B1 85 行（UVOT 72〔含饱和 white 复原与 7 个 3σ 上限〕+VLT/FORS2 2 + VLT/X-shooter g/r/z 6 + SALTICAM r 1 + LCO R 4，AB+银消改正 y）；Urata+2023 ALMA 20 行（97.5GHz 13 历元 = Table 1 四历元 + ED Table 3 九历元〔至 33.4 d〕、145GHz 5、203GHz 2；0.476/1.458 d 两历元被 Laskar+2026 重测取代置 discard=y）；Laskar+2026 2 行（0.48/1.46 d 定制管线重测；preprint-only，Crossref/OpenAlex 无 VoR @2027-01-02）；Chen+2024 LCO I 2 行（1.08/2.35 d，仅 I 波段入库——其 R 行与 Zhu+2024 LCO R 行同曝）；Buckley+2021 MeerKAT 1.28GHz 2 行（2020-01-21 69±12 μJy 4.0σ 取代 GCN 26990 初步 <64 μJy 限量；2021-03-10 47±11 μJy 3.6σ）。Chen+2024 Table 1 UVOT 24 行系 GCN 26574 同批曝光的独立重测（仅首曝 u=12.30±0.02 与 GCN 26574 全同，b/v 差 0.01 mag，uvw2/uvm2/uvw1 差 0.22–0.26 mag），已由 Zhu+2024 更完整发表版覆盖，未重复入库；ATCA（GCN 26580）流量密度未发表（Buckley+2021 明言 'still to be published'）不入 lc。【旧值备查】T0 旧 2019-12-21T20:39:10.700000Z（X 射线 mjd +2.4519 s；Buckley 行 time -8.112 s；GCN 行按通告重锚）；Trigger_Instrument 旧 Insight-HXMT；ra/dec 旧 154.833333/-38.133333（mpe_greiner 粗位）；pos_error/pos_error_confidence 旧 null；redshift_type 旧 null→spec；alias 旧 []；host_galaxy 旧 null。【本源线索卡处置】audit/leads/GRB191221B.md（Laskar+2026 ALMA 4 历元）已随本 PR 删除：4 历元 Stokes I 全部入库（0.48/1.46 d 取 Laskar 重测值、2.52/5.48 d 取 Urata+2023 原值并经 Laskar Table 1 星标注明沿用），Q/U/P_L/Π_L 偏振量按卡内自述不属 lc 测光列不入库。",
   "sub_tag": [
     "lgrb"
   ],
@@ -65,7 +69,12 @@
         "v": 0.154
       }
     },
-    "params_computed": "2026-11-04"
+    "params_computed": "2026-11-04",
+    "audit": {
+      "status": "reviewed",
+      "auditor": "Rusty-Harpoon@Zcode(A)",
+      "date": "2027-01-02"
+    }
   },
   "articles": [
     {
@@ -97,11 +106,11 @@
       "url": "https://ui.adsabs.harvard.edu/abs/2024ApJ...972..158C"
     },
     {
-      "bibtex": "@ARTICLE{2024arXiv240502263D,\n       author = {M. G. Dainotti and B. De Simone and R. F. Mohideen Malik and V. Pasumarti and D. Levine and N. Saha and B. Gendre and D. Kido and A. M. Watson and R. L. Becerra and S. Belkin and S. Desai and A. C. C. do E. S. Pedreira and U. Das and L. Li and S. R. Oates and S. B. Cenko and A. Pozanenko and A. Volnova and Y. -D. Hu and A. J. Castro-Tirado and N. B. Orange and T. J. Moriya and N. Fraija and Y. Niino and E. Rinaldi and N. R. Butler and J. d. J. G. Gonzalez and A. S. Kutyrev and W. H. Lee and X. Prochaska and E. Ramirez-Ruiz and M. Richer and M. H. Siegel and K. Misra and A. Rossi and C. Lopresti and U. Quadri and L. Strabla and N. Ruocco and S. Leonini and M. Conti and P. Rosi and L. M. T. Ramirez and S. Zola and I. Jindal and R. Kumar and L. Chan and M. Fuentes and G. Lambiase and K. K. Kalinowski and W. Jamal},\n       title = {An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution},\n       journal = {arXiv e-prints},\n       year = {2024},\n       eprint = {2405.02263},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract},\n}",
+      "bibtex": "@ARTICLE{2024MNRAS.533.4023D,\n       author = {{Dainotti}, M.~G. and {De Simone}, B. and {Mohideen Malik}, R.~F. and {Pasumarti}, V. and {Levine}, D. and {Saha}, N. and {Gendre}, B. and {Kido}, D. and {Watson}, A.~M. and {Becerra}, R.~L. and {Belkin}, S. and {Desai}, S. and {Pedreira do E.~S.}, A.~C.~C. and {Das}, U. and {Li}, L. and {Oates}, S.~R. and {Cenko}, S.~B. and {Pozanenko}, A. and {Volnova}, A. and {Hu}, Y.-D. and {Castro-Tirado}, A.~J. and {Orange}, N.~B. and {Moriya}, T.~J. and {Fraija}, N. and {Niino}, Y. and {Rinaldi}, E. and {Butler}, N.~R. and {Gonz{\\'a}lez}, J. d. J.~G. and {Kutyrev}, A.~S. and {Lee}, W.~H. and {Prochaska}, X. and {Ramirez-Ruiz}, E. and {Richer}, M. and {Siegel}, M.~H. and {Misra}, K. and {Rossi}, A. and {Lopresti}, C. and {Quadri}, U. and {Strabla}, L. and {Ruocco}, N. and {Leonini}, S. and {Conti}, M. and {Rosi}, P. and {Ramirez}, L.~M.~T. and {Zola}, S. and {Jindal}, I. and {Kumar}, R. and {Chan}, L. and {Fuentes}, M. and {Lambiase}, G. and {Kalinowski}, K.~K. and {Jamal}, W.},\n        title = \"{An optical gamma-ray burst catalogue with measured redshift - I. Data release of 535 gamma-ray bursts and colour evolution}\",\n      journal = {\\mnras},\n     keywords = {Astrophysics - High Energy Astrophysical Phenomena, Astrophysics - Cosmology and Nongalactic Astrophysics},\n         year = 2024,\n        month = oct,\n       volume = {533},\n       number = {4},\n        pages = {4023-4043},\n          doi = {10.1093/mnras/stae1484},\narchivePrefix = {arXiv},\n       eprint = {2405.02263},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://scixplorer.org/abs/2024MNRAS.533.4023D},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}\n\n",
       "name": "Dainotti+2024",
-      "source": "bot",
-      "title": "An Optical Gamma-Ray Burst Catalogue with Measured Redshift PART I: Data Release of 535 Gamma-Ray Bursts and Colour Evolution",
-      "url": "https://ui.adsabs.harvard.edu/abs/2024arXiv240502263D/abstract"
+      "source": "Rusty-Harpoon@Zcode(A)",
+      "title": "An optical gamma-ray burst catalogue with measured redshift - I. Data release of 535 gamma-ray bursts and colour evolution",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.533.4023D/abstract"
     },
     {
       "bibtex": "@ARTICLE{2024A&A...690A.261G,\n       author = {C. Guidorzi and R. Maccary and A. Tsvetkova and S. Kobayashi and L. Amati and L. Bazzanini and M. Bulla and A. E. Camisasca and L. Ferro and D. Frederiks and F. Frontera and A. Lysenko and M. Maistrello and A. Ridnaia and D. Svinkin and M. Ulanov},\n       title = {New results on the gamma-ray burst variability-luminosity relation},\n       journal = {A&A, 690, A261 (2024)},\n       year = {2024},\n       doi = {10.1051/0004-6361/202451401},\n       eprint = {2409.01644},\n       archivePrefix = {arXiv},\n       adsurl = {https://ui.adsabs.harvard.edu/abs/2024A&A...690A.261G/abstract},\n}",
@@ -109,6 +118,13 @@
       "source": "bot",
       "title": "New results on the gamma-ray burst variability-luminosity relation",
       "url": "https://ui.adsabs.harvard.edu/abs/2024A&A...690A.261G/abstract"
+    },
+    {
+      "name": "Laskar2026",
+      "url": "https://arxiv.org/abs/2607.20604",
+      "title": "Revealing the Structure and Magnetization of GRB Jets with ALMA Polarization Observations",
+      "bibtex": "@ARTICLE{2026arXiv260720604L,\n       author = {{Laskar}, Tanmoy and {Christy}, Collin T. and {Franz}, Noah and {Farley}, Gavin and {Alexander}, Kate D. and {Granot}, Jonathan and {Gill}, Ramandeep and {Eftekhari}, Tarraneh and {Kobayashi}, Shiho and {van Eerten}, Hendrik and {Margutti}, Raffaella and {Berger}, Edo},\n        title = \"{Revealing the Structure and Magnetization of GRB Jets with ALMA Polarization Observations}\",\n      journal = {arXiv e-prints},\n     keywords = {High Energy Astrophysical Phenomena},\n         year = 2026,\n        month = jul,\n          eid = {arXiv:2607.20604},\n        pages = {arXiv:2607.20604},\n          doi = {10.48550/arXiv.2607.20604},\narchivePrefix = {arXiv},\n       eprint = {2607.20604},\n primaryClass = {astro-ph.HE},\n       adsurl = {https://scixplorer.org/abs/2026arXiv260720604L},\n      adsnote = {Provided by the SAO/NASA Astrophysics Data System}\n}\n\n",
+      "source": "Rusty-Harpoon@Zcode(A)"
     }
   ],
   "host_galaxy": null
