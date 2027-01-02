@@ -1,28 +1,41 @@
 {
   "transient_id": "GRB240824A",
-  "alias": [],
-  "ra": 213.203,
-  "dec": 63.737,
-  "T0": "2024-08-24T01:49:13Z",
-  "T0_ref": null,
+  "alias": [
+    "GRB 240824A",
+    "BAT 1250282",
+    "GRB240824.04"
+  ],
+  "ra": 213.1767,
+  "dec": 63.73446,
+  "T0": "2024-08-24T01:03:25.505660Z",
+  "T0_ref": "external/swift_bat trigger_time=2024-08-24T01:03:25.505660Z（summary_general.txt L72，trigger=1250282，Trig_time_met=746154239.552；与 GSFC batgrbcat GRB240824A report.txt 一致）；GCN 37254 整秒 01:03:25 UT 与 external/swiftgrbba 01:03:25 互证",
   "T0_offset": null,
   "T0_offset_ref": null,
-  "Trigger_Instrument": "Swift",
+  "Trigger_Instrument": "Swift/BAT",
   "redshift": null,
-  "tag": [],
-  "pos_error": 84.0,
-  "pos_ref": "GCN 37272",
+  "tag": [
+    "grb"
+  ],
+  "pos_error": 81.78,
+  "pos_ref": "external/swift_bat（Swift/BAT 第三版目录最终重处理精化地面位 summary_general.txt L72：RA_ground=213.1767, DEC_ground=63.73446，Image_position_err=1.363020'=81.78\"，90% 半径；与 GCN 37272 精化地面位 213.176, 63.735 ± 1.4' 差 2.24\"）",
   "redshift_type": null,
   "redshift_ref": null,
-  "comment": null,
-  "sub_tag": [],
+  "comment": "【审核（2027-01-02，Rusty-Harpoon@Zcode(A)，PR #2841）】【身份与同日/EP四证消歧】Swift/BAT rate trigger #1250282（GCN 37254；external/swift_bat L49/L72，Image_SNR=19.54，确认天体物理长暴）。EP/GRB双写法排查（rule 20）：仓内 gcn/archive（46,198篇，-4..46319，止2026-11-18）、GCN官网（至GCN 46652）、SciX/ADS、arXiv 均无 EP240824* 对应体；2024年8月最近 EP 事件为库内 EP240820a（2024-08-20T00:54:47Z，ΔT=-346118.51 s=-4.01 d，角距 149.15°），四证排除。同日/邻日他暴四证排除：① GRB 240824B（Fermi/GBM bn240824549+MAXI+BAT-GUANO，T0=2024-08-24T13:11:16.698742Z，ΔT=+43671.19 s=+12.13 h，RA=17.83675°/Dec=+2.60999°，角距 112.67°，短暴 T90=1.47 s，GCN 37260/37261/37267/37270；另注 GCN 37305 Ondrejov D50 标题与引文链均属 240824B，仅正文笔误作 GRB 240824A）；② GRB 240824C（库外，Fermi/GBM bn240824640，T0=2024-08-24T15:22:15.946Z，ΔT=+51530.44 s=+14.31 h，目录位 152.58°/-28.44° 角距 103.65°，GCN 37264 实时位 164.53°/-28.50° 角距 99.84°）；③ GRB 240825A（ΔT=+139774.33 s=+38.83 h，角距 106.05°）。【T0 与触发仪器】bot 原 T0=2024-08-24T01:49:13Z 实为 Skynet/RRRT 观测起点（GCN 37255，已由 GCN 37259 撤回），较真实触发晚 +2747.494340 s（+45.79 min）。改锚为触发仪器官方目录亚秒 2024-08-24T01:03:25.505660Z（external/swift_bat summary_general.txt L72，Trig_time_met=746154239.552，与 GSFC batgrbcat GRB240824A report.txt 一致；与 GCN 37254 整秒 01:03:25 UT、GCN 37253 MASTER-Net 反算 01:11:47-502 s=01:03:25 UT、external/swiftgrbba 01:03:25.000Z 整秒一致，差 +0.505660 s）；Fermi/GBM（external/fermi_gbm 止 2026-07-18 与 HEASARC 实时 fermigbrst）无触发。T100=-0.656..43.168 s（宽 43.824 s，external/swift_bat summary_burst_durations.txt L65；GCN 37272 约记 T-1..T+43 s、谱段 T-0.66..T+43.40 s），|T100_start|≤1 s 故 T0_offset=null；Trigger_Instrument 由 Swift 规范化为 Swift/BAT。【定位与误差】无光学/NIR/射电对应体，亦无确认 X 射线余辉：GCN 37269 报道 Swift/XRT 10.4 ks PC 模式（ObsID 01250282000 1.7 ks + 01250282001 8.7 ks，UKSSDC ToO_GRBs 2024-08-24T18:18:58 终版）内未编目源 Source 4（213.1710, +63.7283，5.4″ 90%，距 BAT 终位 23.96″）低于 RASS 限且无衰减，不能证认为余辉；HEASARC LSXPS 证实该源即 LSXPS J141240.9+634340（213.17063, +63.72805，5.6″，距 Source 4 仅 1.08″），2013-03-01 至 2025-06-21 共 32 次观测呈恒定源（prbcnst_fb=0.00601），UKSSDC xrt_positions/xrt_live_cat/burst_analyser 均无条目（404）。GCN 37255 Skynet 光学候选（14:12:43.899, +63:43:46.805）已被 GCN 37259 撤回为 RBI 伪源。故采用第③级触发仪器精化地面位：external/swift_bat 第三版 BAT 目录最终重处理精化位（summary_general.txt L72，2024-10-19 重处理，SNR=19.54）：ra=213.1767、dec=63.73446（14h12m42.4s, +63d44'04.1\"），pos_error=81.78（Image_position_err=1.363020'=81.78\"，90% 半径，pos_error_confidence=90）。旧值备查：bot 原混用 GCN 37254 星载位 213.203, 63.737（3'=180\" 90%，距终位 42.88\"）与 GCN 37272 误差半径 84.0\"；并列 GCN 37272 精化地面位 213.176, 63.735（1.4'=84.0\"，90%，SNR=19.13，距目录终位 2.24\"；external/swiftgrbba 与 Swift GRB Table 同值）；external/mpe_greiner 记 14h12m49s +63°44' ±3'。【分类、红移与物理量】tag=[grb]；sub_tag=[lgrb]（依据：GCN 37272 T90=39.47±3.44 s [15-350 keV]、external/swift_bat T90=39.44±3.43 s [15-350 keV]，远大于 2 s 长暴阈值）；redshift=null、host_galaxy=null。物理量：T90=39.44±3.43 s（15-350 keV，external/swift_bat；GCN 37272 39.47±3.44 s）；T50=23.604±2.921 s（external/swift_bat）；fluence=1.247±0.103×10^-6 erg/cm^2（15-150 keV，90%，PL，external/swift_bat；GCN 37272 (1.3±0.1)×10^-6 erg/cm^2；15-350 keV 2.481×10^-6 erg/cm^2）；peak_flux_1s=0.7±0.2 ph/cm^2/s（15-150 keV，90%，GCN 37272）；photon_index=1.316±0.138（PL，90%，external/swift_bat；GCN 37272 1.30±0.14）；E(B-V)=0.014（GCN 37254/37263；UKSSDC 0.0161、N_H=1.52×10^20 cm^-2）。【别名】GRB 240824A（GCN 37254 等 10 篇通告原文用名及 external/swift_bat、swiftgrbba、mpe_greiner 目录名；GCN 37258 标题连写作 GRB240824A）；BAT 1250282（external/swift_bat name_alt，对应 GCN 37254 trigger=1250282）；GRB240824.04（GCN 37253 标题原文用名「Swift GRB240824.04」，trigger No 1250282，按 §3.10 豁免）。【lc 处置与 2026-12-20 裁定留证】原 lc 5 行（CRLF）→新 lc 12 行（纯 CRLF；X 射线 keV 行 0 行）：① 删除原第 1 数据行（CSV 第 2 行，RRRT/GCN 37255，V=15.227±0.024，time=20.0 s 错锚且 GCN 37259 撤回为 RBI 非天体物理伪源）；② 新增 GCN 37263 Swift/UVOT 3σ 上限 7 行（white_FC/u_FC/white/u/v/b/w1，UVOT 系统 Breeveld+2011 为 Vega，原文明示未做银消改正 E(B-V)=0.014→Gext_corr=n；white/u 叠加窗含各自 FC 曝光但停时/总曝/深度不同非重复）；③ 新增 GCN 37256 KAIT 0.76m clear（roughly R→band=G）5×60 s 叠加 1 行（>18.5，未声明系统，全文无银消声明→n）；④ 修正原 GCN 37271 SVOM/C-GFT 1.2m 3 行（g>20.6/r>20.5/i>20.0，UCAC4 定标未声明系统，原 time=33222 s 锚于错 T0+起点→按新 T0 起点+半曝重算并补 time_err 与 7 位 mjd）及原 GCN 37312 GIT 0.7m 1 行（r'→r >21.4 AB，原 time=55396.0 s 锚于错 T0→按 JD(mid)=2460547.2170023 重算 time=58143.49 s、mjd=60546.7170023、time_err=900.0 s）；C-GFT 与 GIT 均测于未确认 XRT Source 4（213.1710,+63.7283，距 BAT 终位 23.96\"，仍在 81.8\" BAT 误差圆内），行注已如实标明。按 2026-12-20 裁定不入 lc（亦不入 unverified.tsv）：GCN 37253 MASTER-Tavrida 误差盒指向跟随上限 5 条（12.3-14.1 mag，P\\/P/，502-805 s）；GCN 37254 Swift/UVOT 典型深度 2 条（2.7'×2.7' 典型 3σ ~19.6 mag、8'×8' 典型完备 ~18 mag，已被 GCN 37263 实测上限取代）；GCN 37258 GRANDMA/TAROT-TCA（1.86°×1.86° 宽视场）3' 误差盒扫描上限 2 组（1-5 min G>17.0、15-150 min 每 30 min 窗 G>17.3）及针对已撤回 RBI 伪源坐标（213.183, 63.730，距 BAT 终位 18.94\"）1-150 min 粗粒度叠加强制测光 1 条（G>17.3 Vega 5σ）。【检索留证（2027-01-02）】仓内 gcn/archive（46,198 篇，-4..46319，止 2026-11-18）命中本源通告 11 篇（GCN 37253/37254/37255/37256/37258/37259/37263/37269/37271/37272/37312；另 37305 属 240824B 笔误），其中 4 篇入库共 12 行（37256/37263/37271/37312）、1 篇已撤回删除（37255）、3 篇按 2026-12-20 裁定不入库（37253/37254/37258）、3 篇纯高能/撤回通告（37259/37269/37272）；external/ 19 子目录全扫：swift_bat（1,668 行止 2025-06-05）、swiftgrbba（2,036 行止 2026-02-08）、mpe_greiner（2,948 行止 2026-05-27）各命中 1 条，swift_xrt_live（1,727 数据行止 2026-01-27）、fermi_gbm（4,345 行止 2026-07-18）、rssgrbag（304 行止 2011-04-28；lightcurve 140 行/74 源止 2010-09-06）、grbsn_webtool（62 源子目录）及余下 12 目录均 0 命中。外部：GCN 官网（至 GCN 46652）query=\"240824A\" 11 篇（含 37305 笔误）+ query=\"GRB240824.04\" 1 篇（37253）+ 事件页 9 篇，46319 后 0 新增（总 11 篇），query=\"EP240824\"/\"EP 240824\" 0 篇；SciX/ADS 官方 API（api.adsabs.harvard.edu 与 api.scixplorer.org 均 HTTP 200）：q=\"GRB 240824A\" 与 full:\"240824A\" 各 11 篇（全 2024 GCN）、full:\"240824A\" AND -bibstem:GCN 0 篇、full:\"1250282\" 9 篇（3 GCN+6 非天文误中）、full:\"EP240824\" 0 篇、11 篇精确 GCN bibcode 的 citations 0 篇、bibstem:ATel AND full:\"240824\" 0 篇、bibstem:yCat AND full:\"240824\" 0 篇；arXiv API 5 组检索均 0 篇；另实取并全文检索 4 篇 2025-2026 SVOM/机器人望远镜样本论文（arXiv:2511.06647/2604.24272/2606.28267/2607.01090）均 0 命中。Swift UKSSDC ToO_GRBs（10.4 ks 终版无确认余辉）与 GSFC BAT report.txt 已实开；HEASARC swiftuvlog 检出 ObsID 01250282001 另有 28 帧（02:57-12:26 UT，~8.6 ks）无已发表测光的原始 UVOT 曝光记录。TNS（wis-tns.org）HTTP 403、CDS 斯特拉斯堡主站 VizieR/SIMBAD HTTP 404/TAP 超时（VizieR-IDIA 镜像 HTTP 200 可达），已登记 audit/unverified.tsv（PR 2841）。结论：无已发表研究论文（articles=[]），lc 原 5→删 1→补 8→修 4→终 12 行（净增 7 行）。",
+  "sub_tag": [
+    "lgrb"
+  ],
   "pos_error_unit": "arcsec",
-  "pos_error_confidence": null,
+  "pos_error_confidence": "90",
   "extra_data": {
     "bot_created": true,
     "src": "gcn_llm_extract",
     "t0_basis": "meta_trigger",
-    "t0_note": "t0 为 meta trigger-time（真实触发时刻）"
+    "t0_note": "t0 为 meta trigger-time（真实触发时刻）；2027-01-02 审核更正：bot 原 T0=2024-08-24T01:49:13Z 实为 Skynet/RRRT 观测起点（GCN 37255，已由 GCN 37259 撤回），改锚为 Swift/BAT 触发目录亚秒 2024-08-24T01:03:25.505660Z（GCN 37254 整秒 01:03:25 UT；external/swift_bat trigger_time=2024-08-24T01:03:25.505660Z）",
+    "audit": {
+      "status": "reviewed",
+      "auditor": "Rusty-Harpoon@Zcode(A)",
+      "date": "2027-01-02"
+    }
   },
   "articles": [],
   "host_galaxy": null
